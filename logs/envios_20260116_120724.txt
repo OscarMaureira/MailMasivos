@@ -1,0 +1,126 @@
+=== LOG DE ENVÍOS MASIVOS (GMAIL API OAuth2) ===
+Inicio: 2026-01-16 12:07:24
+Planilla: BDMails.xlsx
+Remitente (alias): contacto@rpvconstrucciones.com
+HTML: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailBody.html
+OAuth credentials: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//credentials.json
+OAuth token: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//token.json
+Archivo conteo: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//config\countsMails.ini
+Máximo diario: 100
+Lock: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+Nombre Cliente | Correo | Estado | FechaHoraEnvio
+------------------------------------------------------------
+[LOCK] Lock adquirido: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+[INFO] Enviados hoy: 0/100. Restantes disponibles: 100.
+Camping Pintué | miguel.plaza.lopez@gmail.com | ENVIADO | 2026-01-16 12:07:30
+Cabañas Terra Pocuro | hotelcasakaiser1@gmail.com | ENVIADO | 2026-01-16 12:07:32
+Sami Atacama Lodge | turismoriohurtado@gmail.com | ENVIADO | 2026-01-16 12:07:35
+ETNICA LODGE | hospedajebeltran@gmail.com | ENVIADO | 2026-01-16 12:07:38
+Kompayantu Lodge SpA | isatiare@hotmail.com | ENVIADO | 2026-01-16 12:07:41
+VIVE NATIVA ECO LODGE | agroturismosanantonio@gmail.com | ENVIADO | 2026-01-16 12:07:44
+LA COLMENA ECO LODGE | residenciales.amanda@gmail.com | ENVIADO | 2026-01-16 12:07:46
+El Coo Lodge | gnperez21@gmail.com | ENVIADO | 2026-01-16 12:07:49
+RIVER LODGE | bbconchitaflores@gmail.com | ENVIADO | 2026-01-16 12:07:51
+Lodge Ancar Atacama | reservas@playalavirgen.cl | ENVIADO | 2026-01-16 12:07:54
+CASA BAGUA ASTROLODGE | reservas@misteriosdelelqui.cl | ENVIADO | 2026-01-16 12:07:57
+Lodge Honu Rapa Nui | paoahome@gmail.com | ENVIADO | 2026-01-16 12:08:00
+Maunga Roa Eco Lodge | rita@lro.cl | ENVIADO | 2026-01-16 12:08:03
+IPC LODGE | maitencillocontacto@gmail.com | ENVIADO | 2026-01-16 12:08:06
+Cabaña Vaitahi Lodge | contactoapfellodge@gmail.com | ENVIADO | 2026-01-16 12:08:09
+Lodgewinechile | crifacaro@gmail.com | ENVIADO | 2026-01-16 12:08:12
+Vichuquén Lodge y Marina | ivancast@hotmail.cl | ENVIADO | 2026-01-16 12:08:15
+Loncopangue Lodge | campingelporvenirsaltosdellaja@gmail.com | ENVIADO | 2026-01-16 12:08:17
+LEFTRARO LODGE URBANO | contacto@antea.cl | ENVIADO | 2026-01-16 12:08:20
+TOLTENLODGE | rukawechiloe@gmail.com | ENVIADO | 2026-01-16 12:08:23
+VIVE NATIVA ECO LODGE | c.sanchezsanmartin2@gmail.com | ENVIADO | 2026-01-16 12:08:26
+LODGE EL SARAO | recepcion@lomasdegamboa.cl | ENVIADO | 2026-01-16 12:08:29
+chasconas ecolodge | cabanaselmaiten@gmail.com | ENVIADO | 2026-01-16 12:08:31
+TERRA LUNA LODGE | heidyandrades999@gmail.com | ENVIADO | 2026-01-16 12:08:34
+Cabañas Los Coihues lodge | marcel@patagonian-basecamp.com | ENVIADO | 2026-01-16 12:08:37
+LAGO NEGRO LODGE | travelpatagoniachilena@gmail.com | ENVIADO | 2026-01-16 12:08:39
+Chelenko Lodge | urraclaudia@hotmail.com | ENVIADO | 2026-01-16 12:08:42
+Huella Patagonia Lodge | sponce@atuq.cl | ENVIADO | 2026-01-16 12:08:45
+Pitipalena marinalodge | turismoillahuapi@gmail.com | ENVIADO | 2026-01-16 12:08:48
+THE PATAGONIAN BASECAMP LODGE | sewalkerc@gmail.com | ENVIADO | 2026-01-16 12:08:50
+Lodge Cordillera | lesliejer@gmail.com | ENVIADO | 2026-01-16 12:08:53
+Wincarayen Lodge & Cabañas | eliacertahiti@hotmail.com | ENVIADO | 2026-01-16 12:08:56
+Cabañas Nordic Lodge | turismo@sofotur.com | ENVIADO | 2026-01-16 12:08:58
+Montaña Viva Lodge | phernandeza@ucn.cl | ENVIADO | 2026-01-16 12:09:01
+Lodge - Cabañas Doña Isidora SpA | casadelturista@molinatravel.cl | ENVIADO | 2026-01-16 12:09:04
+SOCIEDAD LODGE LOS COIHUES LTDA | achibuenolodge@gmail.com | ENVIADO | 2026-01-16 12:09:07
+Andes Nomads Desert Camp & Lodge | vicente.erbs@gmail.com | ENVIADO | 2026-01-16 12:09:09
+Espacio El Sol, Lodge Desierto de Atacama | laspircasdeolmue@gmail.com | ENVIADO | 2026-01-16 12:09:12
+CKAMUR ATACAMA ETHNO LODGE | contacto@infinitodomos.cl | ENVIADO | 2026-01-16 12:09:15
+Ckoi Atacama Lodge | reservas@antukuyen.cl | ENVIADO | 2026-01-16 12:09:18
+ECO LODGE EL ANDINISTA | contacto@turismoelroble.cl | ENVIADO | 2026-01-16 12:09:20
+Incahuasi Travelodge | turismolasaraucarias@gmail.com | ENVIADO | 2026-01-16 12:09:23
+LODGE AWASI | lospalafitos.carolina@gmail.com | ENVIADO | 2026-01-16 12:09:26
+Lodge Las Rocas | info@dondegilberto.cl | ENVIADO | 2026-01-16 12:09:28
+Lodge Quelana | contacto@hotelcolonialmaule.cl | ENVIADO | 2026-01-16 12:09:31
+LODGE RUKA ZEN | miradorlascanas@gmail.com | ENVIADO | 2026-01-16 12:09:34
+MAKTVB ECOLODGE | akelyherrera@gmail.com | ENVIADO | 2026-01-16 12:09:36
+NUEVA LODGE ESTACIÓN SAN PEDRO DE ATACAMA | reservas@turismofernandois.cl | ENVIADO | 2026-01-16 12:09:39
+Pan de Azucar Lodge | reservas@termasdepanimavida.cl | ENVIADO | 2026-01-16 12:09:42
+LODGE PUNTA DE DOMOS | guillermomunozf@gmail.com | ENVIADO | 2026-01-16 12:09:44
+Kona Koa Eco Lodge | elrosal.reservas@gmail.com | ENVIADO | 2026-01-16 12:09:47
+Maru Lodge | complejoturisticopucon@gmail.com | ENVIADO | 2026-01-16 12:09:50
+NEW SPRING BY CULTURIA LODGE | contactoilmiononno@gmail.com | ENVIADO | 2026-01-16 12:09:53
+OLMUE NATURA LODGE & SPA | jeferecepcion@corralco.cl | ENVIADO | 2026-01-16 12:09:55
+Takarua Lodge | reservas@foraneo.cl | ENVIADO | 2026-01-16 12:09:58
+Chanagua Lodge | reserva@hotelpuertopilar.cl | ENVIADO | 2026-01-16 12:10:01
+EASTER ISLAND ECO LODGE | lore_cano27@hotmail.com | ENVIADO | 2026-01-16 12:10:03
+San Francisco Lodge & Spa | info@refugioriocisnes.com | ENVIADO | 2026-01-16 12:10:06
+Santo Domingo Lodge | reservasrentalhouse@gmail.com | ENVIADO | 2026-01-16 12:10:09
+Tupuna Lodge | llanurasdediana@cajalosandes.cl | ENVIADO | 2026-01-16 12:10:11
+Isla Pacifico Eco Lodge | heidi@puertoborieshouse.com | ENVIADO | 2026-01-16 12:10:14
+Pao Pao Lodge | info@granjaelmolino.cl | ENVIADO | 2026-01-16 12:10:17
+TEREVAKA LODGE | recepcion@sanatoriosantaelisa.cl | ENVIADO | 2026-01-16 12:10:20
+Biosfera Lodge | montecarlolanco@gmail.com | ENVIADO | 2026-01-16 12:10:22
+Crusoe Island Lodge | complejoturisticoquintuman@gmail.com | ENVIADO | 2026-01-16 12:10:25
+Lodge Liquitay | chillan@nevadosdechillan.com | ENVIADO | 2026-01-16 12:10:28
+Rapa Nui Surf Lodge | valledelitata2009@hotmail.com | ENVIADO | 2026-01-16 12:10:30
+VAHINA PERA LODGE | reservas.jr@gmail.com | ENVIADO | 2026-01-16 12:10:33
+CUARZO LODGE | contacto@soldquillon.cl | ENVIADO | 2026-01-16 12:10:36
+Barrica Lodge | complejoturisticoreymar@yahoo.es | ENVIADO | 2026-01-16 12:10:39
+Buda Lodge Pichilemu | contacto@soldequillon.cl | ENVIADO | 2026-01-16 12:10:41
+ECO- LODGE SHANGRI- LA | contacto@altosdelnorte.cl | ENVIADO | 2026-01-16 12:10:44
+Lomatanzas Family lodge | cooperpropiedades@hotmail.com | ENVIADO | 2026-01-16 12:10:47
+NATURAL SURF LODGE | rm.propiedades.iquique@gmail.com | ENVIADO | 2026-01-16 12:10:50
+Quisquito Lodge | iquiqueviajeros@gmail.com | ENVIADO | 2026-01-16 12:10:52
+Safari Lodge | vicky_iqq@yahoo.com | ENVIADO | 2026-01-16 12:10:55
+TRIPANKO LODGE | torredelparque@vtr.net | ENVIADO | 2026-01-16 12:10:58
+TUMUÑAN LODGE | macunahotelera@gmail.com | ENVIADO | 2026-01-16 12:11:01
+Noi Puma Lodge | aparthotelmarsella@hotmail.com | ENVIADO | 2026-01-16 12:11:03
+ACHIBUENO LODGE | anacasasplaya@hotmail.com | ENVIADO | 2026-01-16 12:11:06
+LODGE CASA VIEJA | andrea@ckamur.cl | ENVIADO | 2026-01-16 12:11:09
+LODGE PAIHUEN | propiedadescabib@gmail.com | ENVIADO | 2026-01-16 12:11:12
+LOS QUEÑES RIVER LODGE & CABAÑAS | memorodrigueza@hotmail.com | ENVIADO | 2026-01-16 12:11:14
+MAPUYAMPAY LODGE GASTRONOMICO | info@elguanaquito.com | ENVIADO | 2026-01-16 12:11:17
+Pulmahue Lodge | nelidavarela@gmail.com | ENVIADO | 2026-01-16 12:11:20
+PURA LODGE | ceciliacuadra@vtr.net | ENVIADO | 2026-01-16 12:11:22
+Lodge Punta del Saco | loschaletdelmar1@gmail.com | ENVIADO | 2026-01-16 12:11:25
+San  Cristobal Lodge | balconesdepiscoelqui@yahoo.com | ENVIADO | 2026-01-16 12:11:28
+LIKEN LODGE PUCON | reservas@elsigno.cl | ENVIADO | 2026-01-16 12:11:30
+Ni-Newen Hotel & Lodge | vvegaluis1976@gmail.com | ENVIADO | 2026-01-16 12:11:33
+VORTICE CHILE ECOLODGE (DOMOS) | hildagarciasantander1@gmail.com | ENVIADO | 2026-01-16 12:11:36
+ANUENKI LODGE | hostalmimaravilla@gmail.com | ENVIADO | 2026-01-16 12:11:38
+ELEMENTOS Eco Lodge | qamawi1@gmail.com | ENVIADO | 2026-01-16 12:11:41
+KUY KUY LODGE | rentapartcoquimbo@gmail.com | ENVIADO | 2026-01-16 12:11:44
+LLAIMADOMO LODGE | contacto@veronicapropiedades.com | ENVIADO | 2026-01-16 12:11:46
+LODGE FUNDO LAGUNA BLANCA | lasterrazas@hotmail.com | ENVIADO | 2026-01-16 12:11:49
+ÑAMKU LODGE | elvizescobar@gmail.com | ENVIADO | 2026-01-16 12:11:52
+SUIZANDINA LODGE | franciscocerdad@gmail.com | ENVIADO | 2026-01-16 12:11:54
+LANDHAUS LODGE | medher.corretaje@gmail.com | ENVIADO | 2026-01-16 12:11:57
+LONQUIMAY LODGE | ma.olinda@hotmail.cl | ENVIADO | 2026-01-16 12:12:00
+[LOCK] Lock liberado: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+=== RESUMEN FINAL ===
+Inicio proceso: 2026-01-16 12:07:24
+Fin proceso: 2026-01-16 12:12:03
+Correctos (ENVIADO): 100
+Con error: 0
+Total procesados (OK+ERROR): 100
+Total enviados hoy (INI): 100/100 (2026-01-16)
+Archivo resultado planilla: BDMails_resultado.xlsx
+=== FIN ===

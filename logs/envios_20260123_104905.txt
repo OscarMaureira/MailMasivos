@@ -1,0 +1,124 @@
+=== LOG DE ENVÍOS MASIVOS (GMAIL API OAuth2) ===
+Inicio: 2026-01-23 10:49:05
+Planilla: BDMails.xlsx
+Remitente (alias): contacto@rpvconstrucciones.com
+HTML: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailBody.html
+OAuth credentials: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//credentials.json
+OAuth token: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//token.json
+Archivo conteo: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//config\countsMails.ini
+Máximo diario: 100
+Lock: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+Nombre Cliente | Correo | Estado | FechaHoraEnvio
+------------------------------------------------------------
+[LOCK] Lock adquirido: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+[INFO] Enviados hoy: 3/100. Restantes disponibles: 97.
+HOSTEL COSTANERA | contacto@costaneratortel.cl | ENVIADO | 2026-01-23 10:49:08
+Refugio y Camping Rio Ñadis | lillischindele@yahoo.de | ENVIADO | 2026-01-23 10:49:11
+CAMPAMENTO ÑANDU | campnandu@gmail.com | ENVIADO | 2026-01-23 10:49:14
+HOSTAL AUGUSTO GROSSE | hostalaugustogrosse@gmail.com | ENVIADO | 2026-01-23 10:49:16
+HOSTEL EL MOSCO | patagoniaelmosco@yahoo.es | ENVIADO | 2026-01-23 10:49:19
+HOSTEL PATAGON BACKPACKERS | info@patagonbackpackers.com | ENVIADO | 2026-01-23 10:49:21
+PATAGONIA HOSTEL | info@patagonia-hostel.com | ENVIADO | 2026-01-23 10:49:24
+RIMAYA HOSTEL | rimayahostel@gmail.com | ENVIADO | 2026-01-23 10:49:26
+ALMA PATAGONA HOSTEL COYHAIQUE | aphcoyhaique@gmail.com | ENVIADO | 2026-01-23 10:49:29
+HOSPEDAJE COCHRANE | pquintana13@gmail.com | ENVIADO | 2026-01-23 10:49:32
+HOSPEDAJE LA ARAUCARIA | cabalgatacastillo@gmail.com | ENVIADO | 2026-01-23 10:49:34
+HOSTEL KAMY | jorgev_2009@yahoo.es | ENVIADO | 2026-01-23 10:49:37
+Nordic Patagonia | diegofrias01@gmail.com | ENVIADO | 2026-01-23 10:49:39
+HOSTEL LA CABAÑITA | felidorcarrillorojas@gmail.com | ENVIADO | 2026-01-23 10:49:42
+ALMA PATAGONA HOSTEL | almapatagonahostel@gmail.com | ENVIADO | 2026-01-23 10:49:44
+Alto Castillo | carolinacerdal@gmail.com | ENVIADO | 2026-01-23 10:49:47
+Alto castillo Spa | infoaltocastillo@gmail.com | ENVIADO | 2026-01-23 10:49:50
+AUMKENK AIKE | faridhidalgo@hotmail.com | ENVIADO | 2026-01-23 10:49:52
+Hostal Sur y Magia | surymagia@gmail.com | ENVIADO | 2026-01-23 10:49:55
+HOSTEL MAÑIHUALES | ariscocl@gmail.com | ENVIADO | 2026-01-23 10:49:57
+KANSATUN | johannavidalr@gmail.com | ENVIADO | 2026-01-23 10:50:00
+Refugio | paredsur@paredsur.cl | ENVIADO | 2026-01-23 10:50:02
+Turismo al Galope | turismoalgalope@gmail.com | ENVIADO | 2026-01-23 10:50:05
+Turismo Puerto Cristal SpA | turismopuertocristal@hotmail.com | ENVIADO | 2026-01-23 10:50:08
+Puma House | info@pumahouse.com | ENVIADO | 2026-01-23 10:50:10
+CALETA UNION | sandra.union34@gmail.com | ENVIADO | 2026-01-23 10:50:13
+Maria Jose | patagoniamj@hotmail.com | ENVIADO | 2026-01-23 10:50:16
+Backpackers Paradise | backpackersparadisepuq@gmail.com | ENVIADO | 2026-01-23 10:50:18
+DONDE KIKE | hosteldondekike@gmail.com | ENVIADO | 2026-01-23 10:50:21
+El Paso del Chingue | elpasodelchingue@gmail.com | ENVIADO | 2026-01-23 10:50:23
+EL PATAGONICO - HOSTEL | info@elpatagonicohostel.com | ENVIADO | 2026-01-23 10:50:26
+Factoría | reservas@factoriapatagonia.com | ENVIADO | 2026-01-23 10:50:28
+Hostel 53 Sur | reservasturismopatagones@gmail.com | ENVIADO | 2026-01-23 10:50:31
+HOSTEL DANICAR | danicar789@hotmail.com | ENVIADO | 2026-01-23 10:50:34
+HOSTEL ICE CAP PATAGONIA | hostelicecap@rutaspatagonia.com | ENVIADO | 2026-01-23 10:50:36
+Hostel Keoken | keokenhostel.info@gmail.com | ENVIADO | 2026-01-23 10:50:39
+HOSTEL SAN AGUSTIN | sanagustin.hostal@gmail.com | ENVIADO | 2026-01-23 10:50:41
+REFUGIO EL CHILENO | marketing@cerropaine.com | ENVIADO | 2026-01-23 10:50:44
+REFUGIO EL PADRINO | ceciliamancillao@yahoo.com.ar | ENVIADO | 2026-01-23 10:50:47
+REFUGIO PINGO SALVAJE | contacto@pingosalvaje.com | ENVIADO | 2026-01-23 10:50:49
+VERTICE PATAGONIA - REFUGIO PAINE GRANDE | ventas@vertice.travel | ENVIADO | 2026-01-23 10:50:52
+Vertice Patagonia- Refugio Grey | ventas@vertice.travel | ENVIADO | 2026-01-23 10:50:54
+WILD HOSTEL | info@wildhostel.com | ENVIADO | 2026-01-23 10:50:57
+BACKPACKERS ARKYA | contacto@carfranpatagonia.com | ENVIADO | 2026-01-23 10:50:59
+HOSPEDAJE COSTANERA DEL ESTRECHO | hospedajecostanera2@gmail.com | ENVIADO | 2026-01-23 10:51:03
+HOSPEDAJE ESTRELLITA DEL SUR | hospedajeestrellita@hotmail.com | ENVIADO | 2026-01-23 10:51:05
+Hostel Anoka | margaritatorrespin@gmail.com | ENVIADO | 2026-01-23 10:51:08
+HOSTEL ENTRE VIENTOS | reservas@hostelentrevientos.cl | ENVIADO | 2026-01-23 10:51:10
+Hostel Last Hope | diego.angulo@hotmail.cl | ENVIADO | 2026-01-23 10:51:13
+JOSMAR II | josmarnatales@gmail.com | ENVIADO | 2026-01-23 10:51:15
+MIRAMAR | svivar@gmail.com | ENVIADO | 2026-01-23 10:51:18
+Red Point Patagonia | redpointpatagonia@gmail.com | ENVIADO | 2026-01-23 10:51:21
+REFUGIO LOS CUERNOS | marketing@cerropaine.com | ENVIADO | 2026-01-23 10:51:23
+THE SINGING LAMB | info@thesinginglamb.com | ENVIADO | 2026-01-23 10:51:26
+ZALTAXAR BACKPACKER | info@patagoniatourtravel.com | ENVIADO | 2026-01-23 10:51:28
+Alojamiento Emilia house | emilia.sanchez.agoni@hotmail.com | ENVIADO | 2026-01-23 10:51:31
+backpacker 644 | karinhellernessi@gmail.com | ENVIADO | 2026-01-23 10:51:33
+BARCA HOSTEL | barcahostelnatales@gmail.com | ENVIADO | 2026-01-23 10:51:36
+CORNER HOSTEL NATALES | cornerhostelnatales@gmail.com | ENVIADO | 2026-01-23 10:51:39
+HOSTEL CHUMA-GO | paraisoaustraleirl@gmail.com | ENVIADO | 2026-01-23 10:51:41
+HOSTEL EL FIORDO | hostelelfiordo@gmail.com | ENVIADO | 2026-01-23 10:51:44
+HOSTEL LA BITACORA | hostallabitacora@gmail.com | ENVIADO | 2026-01-23 10:51:46
+La Casa de Barro | lacasadebarronatales@gmail.com | ENVIADO | 2026-01-23 10:51:49
+LAGUNA AMARGA | contacto@refugiolagunaamarga.cl | ENVIADO | 2026-01-23 10:51:51
+Leynas Home | complejoturisticoleynaspa@gmail.com | ENVIADO | 2026-01-23 10:51:54
+Refugio Bulnes Hostel | refugiobulnes@gmail.com | ENVIADO | 2026-01-23 10:51:57
+refugio hoshken | refugiohoshken@gmail.com | ENVIADO | 2026-01-23 10:51:59
+REFUGIO LAGUNA AMARGA | contacto@refugiolagunaamarga.cl | ENVIADO | 2026-01-23 10:52:02
+RUSTIC HOME | rustichomepatagonia@gmail.com | ENVIADO | 2026-01-23 10:52:04
+Vertice Patagonia - Refugio Dickson | ventas@vertice.travel | ENVIADO | 2026-01-23 10:52:07
+BED AND BREAKFAST LOS ÑIRES | rosachacano@hotmail.com | ENVIADO | 2026-01-23 10:52:09
+HOSPEDAJE RURAL  ALMA GAUCHA | almagauchaturismo@gmail.com | ENVIADO | 2026-01-23 10:52:12
+ABRIGA BED AND BREAKFAST | contacto@abriga.cl | ENVIADO | 2026-01-23 10:52:14
+AGROTURISMO REFUGIO LA RINCONADA | amaliaalvarezsandoval@gmail.com | ENVIADO | 2026-01-23 10:52:17
+ALOJAMIENTO FAMILIAR CASA DE LOS ARTESANOS | casadelosartesanos@gmail.com | ENVIADO | 2026-01-23 10:52:19
+BED AND BREAKFAST COPIHUE PATAGON | ninondelpatagonia@gmail.com | ENVIADO | 2026-01-23 10:52:22
+BED AND BREAKFAST DON TITO | bedandbreakfastdontito@gmail.com | ENVIADO | 2026-01-23 10:52:25
+BED AND BREAKFAST DOÑA ELOISA | elimargot7@hotmail.com | ENVIADO | 2026-01-23 10:52:27
+BED AND BREAKFAST MARYLUZ | joyas.maryluz@gmail.com | ENVIADO | 2026-01-23 10:52:30
+EL GRINGO | tdirkx@gmail.com | ENVIADO | 2026-01-23 10:52:32
+HOSPEDAJE  RURAL VISTA ALEGRE | lissett.rph.183@gmail.com | ENVIADO | 2026-01-23 10:52:35
+HOSPEDAJE AIRE PATAGON | aire.patagon@gmail.com | ENVIADO | 2026-01-23 10:52:37
+HOSPEDAJE ANA LUZ | xxxxxxxx@xxxxxxx.xxxx | ENVIADO | 2026-01-23 10:52:40
+HOSPEDAJE BRISAS DEL LAGO | brisasdellago@gmail.com | ENVIADO | 2026-01-23 10:52:43
+HOSPEDAJE BUENA VISTA | cabanasbertrand@gmail.com | ENVIADO | 2026-01-23 10:52:45
+HOSPEDAJE CAMPOLINDO | campingcampolindo@yahoo.com | ENVIADO | 2026-01-23 10:52:48
+HOSPEDAJE EL GATO PATAGÓN | pamelavegaigor@hotmail.com | ENVIADO | 2026-01-23 10:52:51
+HOSPEDAJE FABIANA | lorenamolina73@yahoo.com.ar | ENVIADO | 2026-01-23 10:52:53
+HOSPEDAJE GUILLERMINA | guillermina.avaria.borquez@gmail.com | ENVIADO | 2026-01-23 10:52:56
+HOSPEDAJE LA CASCADA | asandovalr30@gmail.com | ENVIADO | 2026-01-23 10:52:58
+HOSPEDAJE MARTITA PATAGONIA | martacardenasvas@gmail.com | ENVIADO | 2026-01-23 10:53:01
+Kon - Aiken Turismo | jmerceguea@gmail.com | ENVIADO | 2026-01-23 10:53:03
+MIRADOR DEL RIO | contacto@miradordelrio.cl | ENVIADO | 2026-01-23 10:53:06
+BED AND BREAKSFAST  LA NORTEÑA | silvia_cuevas@live.cl | ENVIADO | 2026-01-23 10:53:08
+HOSPEDAJE ANDREITA | hospedaje_andreita@hotmail.com | ENVIADO | 2026-01-23 10:53:11
+HOSPEDAJE DON FRANCISCO | hospedajefrancisco@yahoo.com | ENVIADO | 2026-01-23 10:53:14
+HOSPEDAJE DON NIBA | yohnycalderon@gmail.com | ENVIADO | 2026-01-23 10:53:16
+[STOP] Se alcanzó el límite diario. Enviados en esta ejecución: 97.
+[LOCK] Lock liberado: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+=== RESUMEN FINAL ===
+Inicio proceso: 2026-01-23 10:49:05
+Fin proceso: 2026-01-23 10:53:19
+Correctos (ENVIADO): 97
+Con error: 0
+Total procesados (OK+ERROR): 97
+Total enviados hoy (INI): 100/100 (2026-01-23)
+Archivo resultado planilla: BDMails_resultado.xlsx
+=== FIN ===

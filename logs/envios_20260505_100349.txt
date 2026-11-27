@@ -1,0 +1,16 @@
+=== LOG DE ENVÍOS MASIVOS (GMAIL API OAuth2) ===
+Inicio: 2026-05-05 10:03:49
+Planilla: BDMails.xlsx
+Remitente (alias): contacto@rpvconstrucciones.com
+HTML: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailBody.html
+OAuth credentials: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//credentials.json
+OAuth token: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//token.json
+Archivo conteo: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//config\countsMails.ini
+Máximo diario: 770
+Lock: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+Nombre Cliente | Correo | Estado | FechaHoraEnvio
+------------------------------------------------------------
+[LOCK] Lock adquirido: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+[INFO] Enviados hoy: 0/770. Restantes disponibles: 770.
+[LOCK] Lock liberado: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock

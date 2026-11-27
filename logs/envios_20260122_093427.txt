@@ -1,0 +1,126 @@
+=== LOG DE ENVÍOS MASIVOS (GMAIL API OAuth2) ===
+Inicio: 2026-01-22 09:34:27
+Planilla: BDMails.xlsx
+Remitente (alias): contacto@rpvconstrucciones.com
+HTML: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailBody.html
+OAuth credentials: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//credentials.json
+OAuth token: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//token.json
+Archivo conteo: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//config\countsMails.ini
+Máximo diario: 100
+Lock: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+Nombre Cliente | Correo | Estado | FechaHoraEnvio
+------------------------------------------------------------
+[LOCK] Lock adquirido: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+[INFO] Enviados hoy: 0/100. Restantes disponibles: 100.
+Caulín Lodge Chiloé | saschannig@gmail.com | ENVIADO | 2026-01-22 09:34:31
+El Reflejo Lodge | elreflejofeaituy@gmail.com | ENVIADO | 2026-01-22 09:34:34
+Isla Bruja Lodge | info@islabrujalodge.com | ENVIADO | 2026-01-22 09:34:36
+PUMA FISHING YELCHO LODGE | fishhorsesjs@aol.com | ENVIADO | 2026-01-22 09:34:39
+CALAFATE LODGE PATAGONIA | lodgefuegospatagonia@gmail.com | ENVIADO | 2026-01-22 09:34:41
+CATEDRAL LODGE | r.agrobal@gmail.com | ENVIADO | 2026-01-22 09:34:44
+Mallin Colorado Ecolodge | paulach@mallincolorado.cl | ENVIADO | 2026-01-22 09:34:46
+Austral Patagonian Lodge | oscaraguilargallardo@gmail.com | ENVIADO | 2026-01-22 09:34:49
+EL PANGUE LODGE | info@elpangue.com | ENVIADO | 2026-01-22 09:34:51
+LA RESERVA LODGE | pablo.badilla.igualt@gmail.com | ENVIADO | 2026-01-22 09:34:54
+Lodge BordeBaker | contacto@bordebaker.cl | ENVIADO | 2026-01-22 09:34:56
+Lodge Pata Piedra | jemodinger@modinger.cl | ENVIADO | 2026-01-22 09:34:59
+LOS TORREONES LODGE | info@lostorreoneslodge.com | ENVIADO | 2026-01-22 09:35:01
+Melimoyu Lodge | vsegovia@altomelimoyu.cl | ENVIADO | 2026-01-22 09:35:04
+Monte Rio Lodge & Spa | jessica.leivab@gmail.com | ENVIADO | 2026-01-22 09:35:06
+Errante Ecolodge | contacto@errantecolodge.com | ENVIADO | 2026-01-22 09:35:09
+WESKAR PATAGONIAN LODGE | sales@weskar.cl | ENVIADO | 2026-01-22 09:35:11
+Lodge Cordillera Darwin | ventas@cordilleradarwin.cl | ENVIADO | 2026-01-22 09:35:14
+LODGE LAKUTAIA | gerencia@lakutaia.cl | ENVIADO | 2026-01-22 09:35:16
+MORRENA LODGE | marcelagrunert@gmail.com | ENVIADO | 2026-01-22 09:35:19
+ESTANCIA CAMERON LODGE | estanciacameronlodge@gmail.com | ENVIADO | 2026-01-22 09:35:21
+LODGE DESEADO | administracion@lodgedeseado.com | ENVIADO | 2026-01-22 09:35:24
+Pampa Lodge Quincho y Caballos | info@pampalodgepatagonia.com | ENVIADO | 2026-01-22 09:35:26
+Cajón del Maipo Lodge | luisduransaez@gmail.com | ENVIADO | 2026-01-22 09:35:29
+Cascada de las Animas (Lodge) | info@cascadadelasanimas.cl | ENVIADO | 2026-01-22 09:35:32
+Lodge del Maipo | lodgedelmaipo@gmail.com | ENVIADO | 2026-01-22 09:35:34
+LODGE EL MORADO | johanaprieto588@gmail.com | ENVIADO | 2026-01-22 09:35:37
+SEL LODGE SPA | loren@selchile.com | ENVIADO | 2026-01-22 09:35:39
+Andes Heli Lodge | jp@andeshelilodge.com | ENVIADO | 2026-01-22 09:35:42
+La Cornisa Lodge | info@lacornisa.cl | ENVIADO | 2026-01-22 09:35:44
+Montañita Lodge | montanitalodge@gmail.com | ENVIADO | 2026-01-22 09:35:47
+SEL LODGE | jbarahona@selchile.com | ENVIADO | 2026-01-22 09:35:49
+Amukan Lodge | reservas@amukanlodge.cl | ENVIADO | 2026-01-22 09:35:52
+BOCALAGO LODGE | info@bocalago.cl | ENVIADO | 2026-01-22 09:35:54
+FUTANGUE LODGE | contacto@futangue.com | ENVIADO | 2026-01-22 09:35:57
+Huilo Huilo Selva Patagónica Lodge | reservas@huilohuilo.com | ENVIADO | 2026-01-22 09:35:59
+Lophosoria Ecolodge conectando bosque y alma | reserva@lophosoria.com | ENVIADO | 2026-01-22 09:36:02
+Nawelpi Lodge | reservas@huilohuilo.com | ENVIADO | 2026-01-22 09:36:04
+Neltume Lodge | neltumelodge@gmail.com | ENVIADO | 2026-01-22 09:36:07
+PILOLCURA LODGE | reservas@pilolcuralodge.cl | ENVIADO | 2026-01-22 09:36:10
+RANCO LODGE | scarlett.bornemann@gmail.com | ENVIADO | 2026-01-22 09:36:12
+FUNDO CHOLLINCO LODGE | contacto@lodgechollinco.cl | ENVIADO | 2026-01-22 09:36:15
+TUNKELEN BOQUIAL LODGE | usotosilva@gmail.com | ENVIADO | 2026-01-22 09:36:17
+Welemu Ecolodge | welemuoncol@gmail.com | ENVIADO | 2026-01-22 09:36:20
+La Chakana Mountain Lodge | lachakanahotel@gmail.com | ENVIADO | 2026-01-22 09:36:22
+Lodge El Pedregan del Valle de Codpa | lilianromero.codpa@hotmail.com | ENVIADO | 2026-01-22 09:36:25
+Amarka Lodge Socoroma. | adelaidamarcagutierrez@gmail.com | ENVIADO | 2026-01-22 09:36:27
+TERRACE LODGE | info@terracelodge.com | ENVIADO | 2026-01-22 09:36:30
+Lodge Ana Iri | pukurangimanu@gmail.com | ENVIADO | 2026-01-22 09:36:32
+Kapai Central Lodge | kapaicentral@gmail.com | ENVIADO | 2026-01-22 09:36:35
+VICUÑA LODGE | vicunahostal@gmail.com | ENVIADO | 2026-01-22 09:36:37
+San Lorenzo EcoLodge | casadetelicana@gmail.com | ENVIADO | 2026-01-22 09:36:40
+ECOLODGE EL ARBOL | reservas@hostalelarbol.cl | ENVIADO | 2026-01-22 09:36:42
+Hostal Kahina Lodge | kahinalodge@gmail.com | ENVIADO | 2026-01-22 09:36:45
+Easter Island Lodge | tiareaguilera@yahoo.com | ENVIADO | 2026-01-22 09:36:47
+Atma Bosque Lodge | contacto@atmabosque.cl | ENVIADO | 2026-01-22 09:36:50
+Altos de Pichi mallay Lodge | altosdepichimallay@gmail.com | ENVIADO | 2026-01-22 09:36:52
+Entre Hielos Lodge Tortel | contacto@entrehielostortel.cl | ENVIADO | 2026-01-22 09:36:55
+LA CABAÑA FISHING LODGE | reservas@yelchoflyfishing.com | ENVIADO | 2026-01-22 09:36:58
+Matapiojo Lodge | info@matapiojoanglers.com | ENVIADO | 2026-01-22 09:37:00
+TERRANTAI LODGE ANDINO | info@terrantai.com | ENVIADO | 2026-01-22 09:37:03
+ATACAMA LODGE HOTEL | reservas@atacamalodge.cl | ENVIADO | 2026-01-22 09:37:05
+Organica Lodge Spa | organicalodgespa.tarifas@gmail.com | ENVIADO | 2026-01-22 09:37:08
+Hotel Rapa Nui Eco Lodge Hare Rapa Nui Chez Joseph | harerapanui@gmail.com | ENVIADO | 2026-01-22 09:37:10
+Colchagua Tiny Lodge | contacto@colchaguatinylodge.com | ENVIADO | 2026-01-22 09:37:13
+Lodge Caleta Gonzalo | reservas@lodgecaletagonzalo.cl | ENVIADO | 2026-01-22 09:37:16
+PATA LODGE | pata@pata.cl | ENVIADO | 2026-01-22 09:37:18
+UMAN LODGE | info@umanlodge.cl | ENVIADO | 2026-01-22 09:37:21
+El Pangue Lodge Spa | dan.salinas.carvajal@gmail.com | ENVIADO | 2026-01-22 09:37:23
+APART HOTEL LAS TINAJAS | margaritahermo@gmail.com | ENVIADO | 2026-01-22 09:37:26
+Apart Hotel y Cabañas Las Tinajas | margaritahermo@gmail.com | ENVIADO | 2026-01-22 09:37:28
+Tinajas del Mar | tinajasdelmar@gmail.com | ENVIADO | 2026-01-22 09:37:31
+Cabañas y Tinajas REFUGIO MAROYAN | contacto@refugiomaroyan.cl | ENVIADO | 2026-01-22 09:37:33
+CABAÑAS Y TINAJAS ENTRE LAGOS | roxana.vasquez.alvarez@gmail.com | ENVIADO | 2026-01-22 09:37:36
+TINAJAS CAMPING 9 PUMAS | tinajasn.9pumas@gmail.com | ENVIADO | 2026-01-22 09:37:38
+Wincarayen Cabañas & Tinajas | contacto@wincarayen.cl | ENVIADO | 2026-01-22 09:37:41
+Tinajas del Mar | tinajasdelmar@gamil.com | ENVIADO | 2026-01-22 09:37:43
+Domos Patagonia Nativa Rural | reservas@patagonianativarural.cl | ENVIADO | 2026-01-22 09:37:46
+Atacama Domos | l.calderon.a@domosaparthotel.com | ENVIADO | 2026-01-22 09:37:48
+Domos Dream | domosdreamlaserena@gmail.com | ENVIADO | 2026-01-22 09:37:51
+DOMOS KUNZA KAMANCHACOS | auro91@hotmail.com | ENVIADO | 2026-01-22 09:37:53
+DOMOS SOL Y ESTRELLAS | juanmicheac@gmail.com | ENVIADO | 2026-01-22 09:37:56
+Domos Andalhue | vic_cardiaz@hotmail.com | ENVIADO | 2026-01-22 09:37:58
+Domos Ocoa | alvaro@alegria.me | ENVIADO | 2026-01-22 09:38:01
+RetroDomos Glamping Coinco | retrodomos@gmail.com | ENVIADO | 2026-01-22 09:38:04
+PICHILEMU DOMOS | info@pichilemudomos.cl | ENVIADO | 2026-01-22 09:38:06
+PATAGONIA DOMOS | sales@patagoniadomos.com | ENVIADO | 2026-01-22 09:38:09
+DOMOS CUYINCO | cuyincodomos@gmail.com | ENVIADO | 2026-01-22 09:38:11
+DOMO CAMPING | subnatura@gmail.com | ENVIADO | 2026-01-22 09:38:14
+COMPLEJO TURISTICO ECODOMO LOS ABUELOS | domos.sanpedrodeatacama@gmail.com | ENVIADO | 2026-01-22 09:38:16
+HOTEL DOMOS DREAM | domosdreamlaserena@gmail.com | ENVIADO | 2026-01-22 09:38:19
+ELQUI DOMOS | reservas@elquidomos.cl | ENVIADO | 2026-01-22 09:38:21
+B&B Rocas Santo Domingo | bbrocasantodomingo@gmail.com | ENVIADO | 2026-01-22 09:38:24
+Novaqua Bed and Breakfast | novaqua.olmue@gmail.com | ENVIADO | 2026-01-22 09:38:26
+Kaimana Inn | hotelkaimanainnrapanui@gmail.com | ENVIADO | 2026-01-22 09:38:29
+B & B EL MIRADOR | elmiradordevalparaiso@yahoo.com | ENVIADO | 2026-01-22 09:38:31
+B&B LA NONA | bblanona@gmail.com | ENVIADO | 2026-01-22 09:38:34
+ByB CasaMoro Viña del Mar | bybcasamoro@gmail.com | ENVIADO | 2026-01-22 09:38:36
+Casa California | cataatria@gmail.com | ENVIADO | 2026-01-22 09:38:39
+COMARCA VALPARAISO | comarcavalparaiso@gmail.com | ENVIADO | 2026-01-22 09:38:41
+[LOCK] Lock liberado: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+=== RESUMEN FINAL ===
+Inicio proceso: 2026-01-22 09:34:27
+Fin proceso: 2026-01-22 09:38:44
+Correctos (ENVIADO): 100
+Con error: 0
+Total procesados (OK+ERROR): 100
+Total enviados hoy (INI): 100/100 (2026-01-22)
+Archivo resultado planilla: BDMails_resultado.xlsx
+=== FIN ===

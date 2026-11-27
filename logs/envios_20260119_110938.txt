@@ -1,0 +1,126 @@
+=== LOG DE ENVÍOS MASIVOS (GMAIL API OAuth2) ===
+Inicio: 2026-01-19 11:09:38
+Planilla: BDMails.xlsx
+Remitente (alias): contacto@rpvconstrucciones.com
+HTML: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailBody.html
+OAuth credentials: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//credentials.json
+OAuth token: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//token.json
+Archivo conteo: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//config\countsMails.ini
+Máximo diario: 100
+Lock: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+Nombre Cliente | Correo | Estado | FechaHoraEnvio
+------------------------------------------------------------
+[LOCK] Lock adquirido: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+[INFO] Enviados hoy: 0/100. Restantes disponibles: 100.
+CABAÑAS EL QUINCHO | alejara0503@gmail.com | ENVIADO | 2026-01-19 11:09:44
+Cabañas buena vista Pelluhue | yasna_1822@hotmail.cl | ENVIADO | 2026-01-19 11:09:47
+CABAÑAS VILLA VERDE | ilocana22@hotmail.com | ENVIADO | 2026-01-19 11:09:49
+Cabañas Casa blanca | gibanez@axioma.cl | ENVIADO | 2026-01-19 11:09:52
+CABAÑAS LA PALMA | cabanaspirates@gmail.com | ENVIADO | 2026-01-19 11:09:54
+Cabañas La Tatao | pvelizmaluenda@gmail.com | ENVIADO | 2026-01-19 11:09:57
+Cabañas Lovel-Van | e-braf@hotmail.com | ENVIADO | 2026-01-19 11:09:59
+Cabañas Místicas | lacaseeco@gmail.com | ENVIADO | 2026-01-19 11:10:02
+CABAÑAS PAIHUEN | refugio.tricahue@yahoo.fr | ENVIADO | 2026-01-19 11:10:05
+CABAÑAS SANDY POINT | yeyipofu@hotmail.com | ENVIADO | 2026-01-19 11:10:07
+KOMUTUN SPA99 | cabanaslaslagunas@gmail.com | ENVIADO | 2026-01-19 11:10:10
+Vuelo de Gaviotas | alomarvalenzuela@gmail.com | ENVIADO | 2026-01-19 11:10:12
+Cabañas Los Sauces | comercial@hcdl.cl | ENVIADO | 2026-01-19 11:10:15
+Cabañas Mares del Sur | epo@hotelpuertopilar.cl | ENVIADO | 2026-01-19 11:10:17
+Cabañas Los Abedules | diego.turin.vagnieres@gmail.com | ENVIADO | 2026-01-19 11:10:20
+DEPARTAMENTOS TURÍSTICOS SOLYMAR | teresard@live.cl | ENVIADO | 2026-01-19 11:10:22
+Deptos Pleamar E.I.R.L. | florogonzalezmoreno@gmail.com | ENVIADO | 2026-01-19 11:10:25
+Departamentos Mar del Maule | hotelreinadelmar@gmail.com | ENVIADO | 2026-01-19 11:10:28
+Cabaña y Departamentos Rosita | mireya_urra@live.cl | ENVIADO | 2026-01-19 11:10:30
+Vivo el Sur Departamento | residencialalemana@yahoo.es | ENVIADO | 2026-01-19 11:10:33
+Hostal Puerto Madera Pelluhue | hostalpicadadecarlitos@gmail.com | ENVIADO | 2026-01-19 11:10:35
+Hostería Pelluhue | trujillocecilia4@gmail.com | ENVIADO | 2026-01-19 11:10:38
+HOSTERÍA CURANIPE | rondovina@gmail.com | ENVIADO | 2026-01-19 11:10:40
+A HOTEL BOUTIQUE PELLUHUE | info@hotelamapola.cl | ENVIADO | 2026-01-19 11:10:43
+HOTEL BLANCA REYES | agipspa.1@gmail.com | ENVIADO | 2026-01-19 11:10:45
+HOTEL DE PIEDRA | hotel@fraunora.cl | ENVIADO | 2026-01-19 11:10:48
+HOTEL SANDY POINT | reservas@hotelamericano.cl | ENVIADO | 2026-01-19 11:10:51
+CABAÑAS ECOTURISMO LEMUNANTU | info@hotelherrera.cl | ENVIADO | 2026-01-19 11:10:53
+CABAÑAS HERRERA | maria_concha@outlook.es | ENVIADO | 2026-01-19 11:10:56
+RIVERA DEL MAULE | turismobordelago@gmail.com | ENVIADO | 2026-01-19 11:10:58
+Cabañas Jardines de Quivolgo | limec2010@hotmail.com | ENVIADO | 2026-01-19 11:11:01
+Mirador Las Cañas | yanetmarisolhernandezmunoz@gmail.com | ENVIADO | 2026-01-19 11:11:03
+DEPARTAMENTOS TURISTICOS ECOTURISMO LEMUNANTU | tuyyoresidencialrestaurant@gmail.com | ENVIADO | 2026-01-19 11:11:06
+Hospedaje Ahumada | janettecay@gmail.com | ENVIADO | 2026-01-19 11:11:08
+TIA LLAQUE | hostalparaiso2014@gmail.com | ENVIADO | 2026-01-19 11:11:11
+HOSTAL REFUGIO DE LA COSTA | hostalquintanormal@gmail.com | ENVIADO | 2026-01-19 11:11:14
+Residencial Fabricio Constitucion | hostalycafeteriavm@gmail.com | ENVIADO | 2026-01-19 11:11:16
+PICAPIEDRAS HOSTAL | hostalbuenaestancia@gmail.com | ENVIADO | 2026-01-19 11:11:19
+HOSTAL ALAMEDA | carlitosresidencial@gmail.com | ENVIADO | 2026-01-19 11:11:21
+HOSTAL BOULEVARD | mensajes@hostalcoloane.cl | ENVIADO | 2026-01-19 11:11:24
+HOSTAL CASA MUTRUN | saidaleuy@gmail.com | ENVIADO | 2026-01-19 11:11:26
+HOSTAL EL MAUCHO | reservas@hostallabarca.cl | ENVIADO | 2026-01-19 11:11:29
+HOSTAL MAULE | hostalmelissa@yahoo.es | ENVIADO | 2026-01-19 11:11:31
+HOSTAL TAHITI NUI | contacto@hostalventisqueros.com | ENVIADO | 2026-01-19 11:11:34
+HOSTAL TIA HERMINDA | reservas@jchotel.cl | ENVIADO | 2026-01-19 11:11:36
+HOTEL BOUTIQUE SWEET DREAMS | reservas@genrooms.cl | ENVIADO | 2026-01-19 11:11:39
+NUEVO HOTEL CONSTITUCION | marketinglovaldes@dav.cl | ENVIADO | 2026-01-19 11:11:41
+Posada la Piedra | info@residencialuniversitario.cl | ENVIADO | 2026-01-19 11:11:44
+Casa Hotel Trocha Angosta | moteltujardinsecreto@gmail.com | ENVIADO | 2026-01-19 11:11:46
+HOTEL BOUTIQUE LAS AZUCENAS | aromaverdehotel@gmail.com | ENVIADO | 2026-01-19 11:11:49
+HOTEL DEL RIO | contacto@hotel381.com | ENVIADO | 2026-01-19 11:11:52
+HOTEL MONTT PLAZA | reservas@trecarupan.com | ENVIADO | 2026-01-19 11:11:54
+HOTEL NOGAL | arica@antayhoteles.cl | ENVIADO | 2026-01-19 11:11:57
+HOTEL PLAYA EL CABLE | administracion@hotelsamana.cl | ENVIADO | 2026-01-19 11:11:59
+Cabañas Kainga | quebradadelcolibri@gmail.com | ENVIADO | 2026-01-19 11:12:02
+Cabañas Kaituoe Isla de Pascua | cabanasrau@gmail.com | ENVIADO | 2026-01-19 11:12:04
+Cabañas Kiri Hoi | raupa.reservas@gmail.com | ENVIADO | 2026-01-19 11:12:07
+Cabañas Kitai | nancyislanegra@hotmail.com | ENVIADO | 2026-01-19 11:12:10
+Cabañas Krava Inn | vatamupate@gmail.com | ENVIADO | 2026-01-19 11:12:12
+cabañas mana nui inn | hostalcampingmihinoa@gmail.com | ENVIADO | 2026-01-19 11:12:15
+Cabañas Mana Ora | domoselllano@gmail.com | ENVIADO | 2026-01-19 11:12:17
+Cabañas Manatea | hangatau@gmail.com | ENVIADO | 2026-01-19 11:12:20
+Cabañas Manuara | reservas.hareisolate@gmail.com | ENVIADO | 2026-01-19 11:12:22
+Cabañas Manuto | alojamiento.harekaimoa@gmail.com | ENVIADO | 2026-01-19 11:12:25
+CABAÑAS MANUTO PIATARO | titi_nui@hotmail.com | ENVIADO | 2026-01-19 11:12:27
+Cabañas Manuto Tahai | hareomini@gmail.com | ENVIADO | 2026-01-19 11:12:30
+Cabañas Maria Hau | tamatour9@gmail.com | ENVIADO | 2026-01-19 11:12:32
+Cabañas Moai Inn | henuaiti@hotmail.com | ENVIADO | 2026-01-19 11:12:35
+Cabañas Moana Nui | v_riroroko@hotmail.com | ENVIADO | 2026-01-19 11:12:37
+Cabañas moeVarua en Tahai | info@marae.cl | ENVIADO | 2026-01-19 11:12:40
+Cabañas Pua Vaenga | sergiojimenez78@gmail.com | ENVIADO | 2026-01-19 11:12:42
+Cabañas Puna Poho | anapuakatiki@gmail.com | ENVIADO | 2026-01-19 11:12:45
+Cabañas Rau | cristina.pradenasch@gmail.com | ENVIADO | 2026-01-19 11:12:47
+Cabañas Raupa | cowanlya@gmail.com | ENVIADO | 2026-01-19 11:12:50
+Cabañas Teanive | contacto@paraisorapanui.cl | ENVIADO | 2026-01-19 11:12:52
+Cabañas Teave | hostalpuahaumea@gmail.com | ENVIADO | 2026-01-19 11:12:55
+Cabañas Tongariki | gisselle.l.v@gmail.com | ENVIADO | 2026-01-19 11:12:58
+Cabañas Torupoki | rcannoni@hotmail.com | ENVIADO | 2026-01-19 11:13:00
+CABAÑAS VAI HA´ARI | info@thalassus.com | ENVIADO | 2026-01-19 11:13:03
+Cabañas Vai Here | silemo@hotmail.com | ENVIADO | 2026-01-19 11:13:07
+CAMPING MIHINOA | tokerauconsultores@gmail.com | ENVIADO | 2026-01-19 11:13:09
+Habitación Ka Ara | maoritea.rapanui@gmail.com | ENVIADO | 2026-01-19 11:13:12
+Hare Isolate | mmarciassilva@gmail.com | ENVIADO | 2026-01-19 11:13:14
+Hare Kai Moa | r.osseszarate@gmail.com | ENVIADO | 2026-01-19 11:13:17
+Hare Kare | paduranmatrona@gmail.com | ENVIADO | 2026-01-19 11:13:19
+Hare o Mini | jesusruiz@vtr.net | ENVIADO | 2026-01-19 11:13:22
+HARE TAMA | panchaluna44@hotmail.com | ENVIADO | 2026-01-19 11:13:25
+Henua Iti | mahatutavi@gmail.com | ENVIADO | 2026-01-19 11:13:27
+Hospedaje Akivi Nui | rmarklund@gmail.com | ENVIADO | 2026-01-19 11:13:30
+Marae Cabañas Premium | cabanashitirau@gmail.com | ENVIADO | 2026-01-19 11:13:32
+Merahi House Cabañas | pisiaraki@gmail.com | ENVIADO | 2026-01-19 11:13:35
+Mikas House | reservasuka@gmail.com | ENVIADO | 2026-01-19 11:13:37
+Ngahu Bungalows | mary.eric@hotmail.com | ENVIADO | 2026-01-19 11:13:40
+O Nei | patfloresl@hotmail.com | ENVIADO | 2026-01-19 11:13:42
+Pacific Bungalows | lnunez@sasipa.cl | ENVIADO | 2026-01-19 11:13:45
+PARAÍSO Sunset Bungallows | info.cabanasalmar@gmail.com | ENVIADO | 2026-01-19 11:13:48
+Pua Hau Mea | francisco_mora1971@hotmail.com | ENVIADO | 2026-01-19 11:13:50
+Puna Pau | domosisladepascua@gmail.com | ENVIADO | 2026-01-19 11:13:53
+Pureva | carlosatanm@gmail.com | ENVIADO | 2026-01-19 11:13:55
+TIERRAS DE ROBINSON | hc.aorangi.icka@gmail.com | ENVIADO | 2026-01-19 11:13:58
+[LOCK] Lock liberado: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+=== RESUMEN FINAL ===
+Inicio proceso: 2026-01-19 11:09:38
+Fin proceso: 2026-01-19 11:14:01
+Correctos (ENVIADO): 100
+Con error: 0
+Total procesados (OK+ERROR): 100
+Total enviados hoy (INI): 100/100 (2026-01-19)
+Archivo resultado planilla: BDMails_resultado.xlsx
+=== FIN ===

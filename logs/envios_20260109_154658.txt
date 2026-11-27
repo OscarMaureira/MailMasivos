@@ -1,0 +1,116 @@
+=== LOG DE ENVÍOS MASIVOS (GMAIL API OAuth2) ===
+Inicio: 2026-01-09 15:46:58
+Planilla: BDMails.xlsx
+Remitente (alias): contacto@rpvconstrucciones.com
+HTML: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailBody.html
+OAuth credentials: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//credentials.json
+OAuth token: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//token.json
+Archivo conteo: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//config\countsMails.ini
+Máximo diario: 100
+Lock: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+Nombre Cliente | Correo | Estado | FechaHoraEnvio
+------------------------------------------------------------
+[LOCK] Lock adquirido: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+[INFO] Enviados hoy: 10/100. Restantes disponibles: 90.
+APART HOTEL LAS TINAJAS | margaritahermo@gmail.com | ENVIADO | 2026-01-09 15:47:02
+Apart Hotel y Cabañas Las Tinajas | margaritahermo@gmail.com | ENVIADO | 2026-01-09 15:47:05
+Tinajas del Mar | tinajasdelmar@gmail.com | ENVIADO | 2026-01-09 15:47:08
+Cabañas Las Tinajas | tinajasdeiloca@gmail.com | ENVIADO | 2026-01-09 15:47:11
+CABAÑAS LAS TINAJAS | casfumar@gmail.com | ENVIADO | 2026-01-09 15:47:14
+Cabañas y Tinajas REFUGIO MAROYAN | contacto@refugiomaroyan.cl | ENVIADO | 2026-01-09 15:47:17
+CABAÑAS Y TINAJAS ENTRE LAGOS | roxana.vasquez.alvarez@gmail.com | ENVIADO | 2026-01-09 15:47:19
+TINAJAS CAMPING 9 PUMAS | tinajasn.9pumas@gmail.com | ENVIADO | 2026-01-09 15:47:22
+Wincarayen Cabañas & Tinajas | contacto@wincarayen.cl | ENVIADO | 2026-01-09 15:47:25
+Tinajas del Mar | tinajasdelmar@gamil.com | ENVIADO | 2026-01-09 15:47:27
+Hostal Las Tinajas | anitamarinnavarro@gmail.com | ENVIADO | 2026-01-09 15:47:30
+HOSTAL LAS TINAJAS | luisbelmar77@hotmail.com | ENVIADO | 2026-01-09 15:47:33
+tio valentin | ca3ahv@gmail.com | ENVIADO | 2026-01-09 15:47:35
+La Piedra Patagonica | susanadelcanto@gmail.com | ENVIADO | 2026-01-09 15:47:38
+HAIKU CABAÑAS PANORAMICAS | finanzas@cabanasdelmaipo.cl | ENVIADO | 2026-01-09 15:47:41
+Posada del Jinete | benveliz@gmail.com | ENVIADO | 2026-01-09 15:47:43
+EL MONTAÑES | hosteria.el.montanes@gmail.com | ENVIADO | 2026-01-09 15:47:46
+Haiku Cabañas Panoramicas | contacto@cabanasdelmaipo.cl | ENVIADO | 2026-01-09 15:47:49
+Mirador del Maipo | turismoelcaleuchechile@gmail.com | ENVIADO | 2026-01-09 15:47:51
+Cabañas de Turismo Quintruy Isla de Maipo | turiscabislademaipo@gmail.com | ENVIADO | 2026-01-09 15:47:54
+Camping Isoterma | info@isoterma.cl | ENVIADO | 2026-01-09 15:47:57
+Parque Oasis | contacto@parqueoasis.cl | ENVIADO | 2026-01-09 15:47:59
+Camping El Trebol de isla de maipo | info@campingeltrebol.cl | ENVIADO | 2026-01-09 15:48:02
+Camping Laguna del Maipo | reservas@lagunadelmaipo.cl | ENVIADO | 2026-01-09 15:48:05
+CAMPING MILLANTU | contacto@campingmillantu.cl | ENVIADO | 2026-01-09 15:48:07
+Don Yayo | reservas@donyayo.cl | ENVIADO | 2026-01-09 15:48:10
+LOS NOGALES DE ROAN JASE | roanjase@hotmail.com | ENVIADO | 2026-01-09 15:48:13
+VISTA AL CERRO | paulina.ug@hotmail.com | ENVIADO | 2026-01-09 15:48:15
+CAMPING LOS PUENTES | leogonzalco@gmail.com | ENVIADO | 2026-01-09 15:48:18
+Centro turístico vista al cerro | vistaalcerro@hotmail.com | ENVIADO | 2026-01-09 15:48:21
+El Eden | campingeleden@campingeleden.cl | ENVIADO | 2026-01-09 15:48:23
+Serrania Maipo | info@serraniapark.cl | ENVIADO | 2026-01-09 15:48:26
+Centro recreacional San Jose de Maipo | parquesanjose@recreactiva.cl | ENVIADO | 2026-01-09 15:48:29
+INESITA | rosaines19321@gmail.com | ENVIADO | 2026-01-09 15:48:31
+RESIDENCIAL FUENTES VALL | k.cornejofuentes@gmail.com | ENVIADO | 2026-01-09 15:48:34
+RESTAURANT Y RESIDENCIAL ESPAÑA | ingmach153@gmail.com | ENVIADO | 2026-01-09 15:48:37
+Hostal De Antaño | info@hostaldeantano.cl | ENVIADO | 2026-01-09 15:48:39
+HOSTAL GRAN RESERVA | margarita.montalva@gmail.com | ENVIADO | 2026-01-09 15:48:42
+HOSTAL VALLE VERDE | valleverde.isla@gmail.cl | ENVIADO | 2026-01-09 15:48:45
+HOSTERIA MILLAHUE | info@hosteriamillahue.com | ENVIADO | 2026-01-09 15:48:47
+Casona San Jose de Las Vertientes | daniel@casonasanjose.cl | ENVIADO | 2026-01-09 15:48:50
+Hostal Kunalka | reservas@kunalka.cl | ENVIADO | 2026-01-09 15:48:53
+HOTEL EL ALMENDRO | contacto@elalmendro.cl | ENVIADO | 2026-01-09 15:48:55
+Oro Raa Cabaña | cristina.pradenasch@gmail.com | ENVIADO | 2026-01-09 15:48:58
+Cabañas El Galeón | argentina.labellacasa@hotmail.com | ENVIADO | 2026-01-09 15:49:00
+Refugio Rivarahi | vaalentinapb92@gmail.com | ENVIADO | 2026-01-09 15:49:03
+Rosa Agustina Conference | losorio@rosaagustina.cl | ENVIADO | 2026-01-09 15:49:06
+Rosa Agustina Resort | info@rosaagustina.cl | ENVIADO | 2026-01-09 15:49:08
+HOSTAL RELOJ DE FLORES | cristina.terrile.a@gmail.com | ENVIADO | 2026-01-09 15:49:11
+Rosa Agustina Club | losorio@rosaagustina.cl | ENVIADO | 2026-01-09 15:49:14
+Hostel Voyage | hostelvoyagevalpo@gmail.com | ENVIADO | 2026-01-09 15:49:16
+La casa piola | gm.lucile@gmail.com | ENVIADO | 2026-01-09 15:49:19
+La Valija Hostel | mjosefapalomerom@gmail.com | ENVIADO | 2026-01-09 15:49:22
+Lemuria Hostel | lemuriahostel@gmail.com | ENVIADO | 2026-01-09 15:49:24
+Maki Hostel Valparaiso | valparaiso@makihostels.com | ENVIADO | 2026-01-09 15:49:27
+PEPE HOSTEL | pepe@pepehostel.cl | ENVIADO | 2026-01-09 15:49:30
+Refugio Cumbres de Rio Blanco | refugio.cumbres@hotmail.com | ENVIADO | 2026-01-09 15:49:32
+UniHome | unihome@unihome.cl | ENVIADO | 2026-01-09 15:49:35
+Hostal Casa Valparaíso | casavalparaisohostel@gmail.com | ENVIADO | 2026-01-09 15:49:38
+LATINOAMERICANOHOSTEL | latinoamericanohostal@gmail.com | ENVIADO | 2026-01-09 15:49:40
+Travel International | travelinternationalchile@gmail.com | ENVIADO | 2026-01-09 15:49:43
+R&F Alojamientos | felipegonu@gmail.com | ENVIADO | 2026-01-09 15:49:46
+B&B Rocas Santo Domingo | bbrocasantodomingo@gmail.com | ENVIADO | 2026-01-09 15:49:48
+Novaqua Bed and Breakfast | novaqua.olmue@gmail.com | ENVIADO | 2026-01-09 15:49:51
+Kaimana Inn | hotelkaimanainnrapanui@gmail.com | ENVIADO | 2026-01-09 15:49:53
+B & B EL MIRADOR | elmiradordevalparaiso@yahoo.com | ENVIADO | 2026-01-09 15:49:56
+B&B LA NONA | bblanona@gmail.com | ENVIADO | 2026-01-09 15:49:59
+ByB CasaMoro Viña del Mar | bybcasamoro@gmail.com | ENVIADO | 2026-01-09 15:50:02
+Casa California | cataatria@gmail.com | ENVIADO | 2026-01-09 15:50:04
+HOSPEDAJE FAMILIAR HARE NEHE NEHE | isatiare@hotmail.com | ENVIADO | 2026-01-09 15:50:07
+LITTLE CASTLE | littlecastlechile@gmail.com | ENVIADO | 2026-01-09 15:50:09
+Alojamiento Familiar Monica | sramonicavenegas@hotmail.com | ENVIADO | 2026-01-09 15:50:12
+B&B Cariño Porteño | info@carinoporteno.cl | ENVIADO | 2026-01-09 15:50:15
+B&B LA CASA DE HENAO | contacto@lacasadehenao.cl | ENVIADO | 2026-01-09 15:50:18
+B&B La Casa de Henao | lacasadehenao@yahoo.es | ENVIADO | 2026-01-09 15:50:20
+B&B Patio Ferreiro | adolfoaranda@gmail.com | ENVIADO | 2026-01-09 15:50:23
+B&B Pontoval | pontovalredes@gmail.com | ENVIADO | 2026-01-09 15:50:25
+Blanca Rosa Valparaíso | felipe.chaparrof@gmail.cl | ENVIADO | 2026-01-09 15:50:28
+Camila 109 B&B | info@camila109.cl | ENVIADO | 2026-01-09 15:50:31
+Casa Kreyenberg | casakreyenberg@gmail.com | ENVIADO | 2026-01-09 15:50:33
+Casa Litoral | contacto@litoral18.cl | ENVIADO | 2026-01-09 15:50:36
+Castilla | rentavip.cl@gmail.com | ENVIADO | 2026-01-09 15:50:39
+Castillo del Mar | elary@yandex.ru | ENVIADO | 2026-01-09 15:50:41
+CINQUE COLORI | yolanda@5colori.cl | ENVIADO | 2026-01-09 15:50:44
+Costa Azul Limitada | info@costaazulvalparaiso.com | ENVIADO | 2026-01-09 15:50:46
+Garivalpo Bed&Breakfast | garivalpo@gmail.com | ENVIADO | 2026-01-09 15:50:49
+Hospedaje Familiar La Figue | hostallafigue@gmail.com | ENVIADO | 2026-01-09 15:50:52
+Hostal Escalera al Puerto | hostal@escaleraalpuerto.cl | ENVIADO | 2026-01-09 15:50:54
+Hostal Familiar Patricia | jagattoni@hotmail.com | ENVIADO | 2026-01-09 15:50:57
+HOTEL CASA NEGRA | casanegra.reservas@gmail.com | ENVIADO | 2026-01-09 15:51:00
+[LOCK] Lock liberado: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+=== RESUMEN FINAL ===
+Inicio proceso: 2026-01-09 15:46:58
+Fin proceso: 2026-01-09 15:51:02
+Correctos (ENVIADO): 90
+Con error: 0
+Total procesados (OK+ERROR): 90
+Total enviados hoy (INI): 100/100 (2026-01-09)
+Archivo resultado planilla: BDMails_resultado.xlsx
+=== FIN ===

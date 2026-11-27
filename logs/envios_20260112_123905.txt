@@ -1,0 +1,28 @@
+Cabañas Donde La Deidamia | deidajr@hotmail.com | ENVIADO | 2026-01-12 12:42:29
+CABANAS EL CANELO | info@cabanaselcanelo.cl | ENVIADO | 2026-01-12 12:42:31
+CABAÑAS EL QUISCO FRENTE AL MAR | humbertodolz@gmail.com | ENVIADO | 2026-01-12 12:42:34
+Cabañas Eri Rapa Nui | inga.riroz@gmail.com | ENVIADO | 2026-01-12 12:42:36
+CABAÑAS FAMILIARES PUNTA DE TRALCA | detralca@gmail.com | ENVIADO | 2026-01-12 12:42:39
+Cabañas Hati Vave | hati.vave@gmail.com | ENVIADO | 2026-01-12 12:42:42
+Cabañas Hatutini | hatutini.rapanui@gmail.com | ENVIADO | 2026-01-12 12:42:45
+CABAÑAS HONU ITI | cabanashonuiti@gmail.com | ENVIADO | 2026-01-12 12:42:48
+Cabañas Honu Nui | artehonunui@hotmail.com | ENVIADO | 2026-01-12 12:42:51
+Cabañas Iris | renegadeb2200@gmail.com | ENVIADO | 2026-01-12 12:42:53
+Cabañas Isla de Pascua | isladepascua@gmail.com | ENVIADO | 2026-01-12 12:42:56
+Cabañas Kaiheke | albornozsilva@gmail.com | ENVIADO | 2026-01-12 12:42:59
+CABAÑAS LA PLAYA | arriendoslaplaya@gmail.com | ENVIADO | 2026-01-12 12:43:01
+Cabañas Maea Poro | rakellyta@hotmail.com | ENVIADO | 2026-01-12 12:43:04
+Cabañas Maheva | contacto@mahevarapanui.cl | ENVIADO | 2026-01-12 12:43:07
+Cabañas Maitencillo Ltda. | reservas@maitencillo.cl | ENVIADO | 2026-01-12 12:43:09
+Cabañas Mana Hetuu | manahetuurapanui@gmail.com | ENVIADO | 2026-01-12 12:43:12
+[LOCK] Lock liberado: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+=== RESUMEN FINAL ===
+Inicio proceso: 2026-01-12 12:39:05
+Fin proceso: 2026-01-12 12:43:15
+Correctos (ENVIADO): 95
+Con error: 0
+Total procesados (OK+ERROR): 95
+Total enviados hoy (INI): 100/100 (2026-01-12)
+Archivo resultado planilla: BDMails_resultado.xlsx
+=== FIN ===

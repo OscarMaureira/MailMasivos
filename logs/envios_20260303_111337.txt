@@ -1,0 +1,105 @@
+=== LOG DE ENVÍOS MASIVOS (GMAIL API OAuth2) ===
+Inicio: 2026-03-03 11:13:37
+Planilla: BDMails.xlsx
+Remitente (alias): contacto@rpvconstrucciones.com
+HTML: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailBody.html
+OAuth credentials: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//credentials.json
+OAuth token: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//token.json
+Archivo conteo: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//config\countsMails.ini
+Máximo diario: 970
+Lock: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+Nombre Cliente | Correo | Estado | FechaHoraEnvio
+------------------------------------------------------------
+[LOCK] Lock adquirido: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+[INFO] Enviados hoy: 670/970. Restantes disponibles: 300.
+Casa Suecia | info@casasuecia.cl | ENVIADO | 2026-03-03 11:13:40
+Hostal Chile Chico | info@chilechico.net | ENVIADO | 2026-03-03 11:13:43
+Chile Lindo Hostel | info@chilelindohostel.cl | ENVIADO | 2026-03-03 11:13:45
+Chilhotel | info@chilhotel.cl | ENVIADO | 2026-03-03 11:13:48
+Costa Azul Limitada | info@costaazulvalparaiso.com | ENVIADO | 2026-03-03 11:13:50
+Dei Templi Apart Hotel | info@deitempli.cl | ENVIADO | 2026-03-03 11:13:53
+DSP SPA | info@dspchile.com | ENVIADO | 2026-03-03 11:13:55
+Eco Hostel | info@ecohostel.cl | ENVIADO | 2026-03-03 11:13:58
+EASTER ISLAND ECO LODGE | info@eiecolodge.com | ENVIADO | 2026-03-03 11:14:01
+casaferrari 406 | info@ferrari406.cl | ENVIADO | 2026-03-03 11:14:03
+GRAN PISO | info@granpiso.cl | ENVIADO | 2026-03-03 11:14:06
+Cabañas Hinariru | info@hinariru.cl | ENVIADO | 2026-03-03 11:14:08
+H Ocaranza | info@hocarnaza.com | ENVIADO | 2026-03-03 11:14:11
+Holitel | info@holitel.cl | ENVIADO | 2026-03-03 11:14:14
+HOMEY | info@homey.cl | ENVIADO | 2026-03-03 11:14:16
+Hostal Casa Aborigen | info@hostalaborigen.com | ENVIADO | 2026-03-03 11:14:19
+Hostal De Antaño | info@hostaldeantano.cl | ENVIADO | 2026-03-03 11:14:21
+HOSTAL DEL GATO | info@hostaldelgato.cl | ENVIADO | 2026-03-03 11:14:24
+Hostal Yungay | info@hostalyungay.com | ENVIADO | 2026-03-03 11:14:26
+hosteladventure | info@hosteladventure.com | ENVIADO | 2026-03-03 11:14:29
+Hosteria Aire Puro | info@hosteriaairepuro.cl | ENVIADO | 2026-03-03 11:14:32
+HOSTERIA MILLAHUE | info@hosteriamillahue.com | ENVIADO | 2026-03-03 11:14:34
+HOTEL AGORA | info@hotelagora.cl | ENVIADO | 2026-03-03 11:14:37
+BHB Hotel Boutique | info@hotelbueras.cl | ENVIADO | 2026-03-03 11:14:39
+HOTEL CARMENERE | info@hotelcarmenere.com | ENVIADO | 2026-03-03 11:14:42
+HOTEL  LIBERTADOR | info@hotellibertador.cl | ENVIADO | 2026-03-03 11:14:44
+HOTEL MAGNOLIA | info@hotelmagnolia.cl | ENVIADO | 2026-03-03 11:14:47
+HOTEL MARINA AZUL | info@hotelmarinaazul.cl | ENVIADO | 2026-03-03 11:14:49
+HOTEL MILLARAY | info@hotelmillaray.com | ENVIADO | 2026-03-03 11:14:52
+HOTEL MOUNT ROYAL | info@hotelmountroyal.cl | ENVIADO | 2026-03-03 11:14:55
+OPORTO HOTEL BOUTIQUE | info@hoteloporto.cl | ENVIADO | 2026-03-03 11:14:57
+Hotel Palmeras | info@hotelpalmeras.cl | ENVIADO | 2026-03-03 11:15:00
+HOTEL PLAZA LONDRES | info@hotelplazalondres.cl | ENVIADO | 2026-03-03 11:15:02
+Hotel Puerto Mayor | info@hotelpuertomayor.cl | ENVIADO | 2026-03-03 11:15:05
+Hotel San Esteban | info@hotelsanesteban.cl | ENVIADO | 2026-03-03 11:15:07
+Hotel Boutique Patrimonial Somerscales | info@hotelsomerscales.cl | ENVIADO | 2026-03-03 11:15:10
+TERRA MIA | info@hotelterramia.cl | ENVIADO | 2026-03-03 11:15:13
+HOTEL ICON | info@iconchile.com | ENVIADO | 2026-03-03 11:15:15
+INTIWASI HOTEL | info@intiwasihotel.com | ENVIADO | 2026-03-03 11:15:18
+Isla Pacifico Eco Lodge | info@islapacifico.com | ENVIADO | 2026-03-03 11:15:20
+Camping Isoterma | info@isoterma.cl | ENVIADO | 2026-03-03 11:15:23
+JT DEPARTAMENTOS AMOBLADOS | info@jtsuites.cl | ENVIADO | 2026-03-03 11:15:25
+Turismo y Eventos La Bella Durmiente | info@labelladurmiente.cl | ENVIADO | 2026-03-03 11:15:28
+LA CASA DEL ALMIRANTE | info@lacasadelalmirante.com | ENVIADO | 2026-03-03 11:15:31
+LA CASA DEL KORI | info@lacasadelkori.cl | ENVIADO | 2026-03-03 11:15:33
+LA CASA ROJA HOSTEL | info@lacasaroja.cl | ENVIADO | 2026-03-03 11:15:36
+La Chimba Hostel | info@lachimba.com | ENVIADO | 2026-03-03 11:15:38
+La Cornisa Lodge | info@lacornisa.cl | ENVIADO | 2026-03-03 11:15:41
+LANDAY BARCELO | info@landay.cl | ENVIADO | 2026-03-03 11:15:44
+Casa Bueras Boutique Hotel | info@lastarriahotel.com | ENVIADO | 2026-03-03 11:15:46
+LivinnX Santiago | info@livinnxsantiago.com | ENVIADO | 2026-03-03 11:15:49
+Los Cuernos del Toro | info@loscuernosdeltoro.cl | ENVIADO | 2026-03-03 11:15:52
+Camping Manantiales de Panquehue | info@losmanantoiales.cl | ENVIADO | 2026-03-03 11:15:54
+Marae Cabañas Premium | info@marae.cl | ENVIADO | 2026-03-03 11:15:57
+MEDIO MUNDO | info@mediomundo.cl | ENVIADO | 2026-03-03 11:15:59
+LAS MONTAÑAS DE OLMUE | info@montanasdeolmue.cl | ENVIADO | 2026-03-03 11:16:02
+Hotel Pacifico | info@pacificohotel.cl | ENVIADO | 2026-03-03 11:16:04
+parque almendro | info@parquealmendro.com | ENVIADO | 2026-03-03 11:16:07
+Hotel Piemonte | info@piemontehotel.cl | ENVIADO | 2026-03-03 11:16:10
+PINGÜINO EN LA ROCA | info@pinguinoenlaroca.com | ENVIADO | 2026-03-03 11:16:12
+Plaza San Isidro | info@plazasanisidro.com | ENVIADO | 2026-03-03 11:16:15
+PUERTO ENCANTADO | info@puertoencantado.cl | ENVIADO | 2026-03-03 11:16:17
+Quilatours | info@quilatours.com | ENVIADO | 2026-03-03 11:16:20
+Hotel Railef | info@railef.cl | ENVIADO | 2026-03-03 11:16:23
+HOSTAL RECUERDOS DE FAMILIA | info@recuerdosdefamilia.com | ENVIADO | 2026-03-03 11:16:25
+Residencia de Max | info@residenciademax.cl | ENVIADO | 2026-03-03 11:16:28
+Residencial Universitaria | info@residencialuniversitario.cl | ENVIADO | 2026-03-03 11:16:30
+RESIDENCIAL UNIVERSITARIO | info@resindencialuniversitario.cl | ENVIADO | 2026-03-03 11:16:33
+ROOM APART | info@roomapart.cl | ENVIADO | 2026-03-03 11:16:35
+Rosa Agustina Resort | info@rosaagustina.cl | ENVIADO | 2026-03-03 11:16:38
+APARTAMENTOS SANTA MAGDALENA | info@santamagdalena.cl | ENVIADO | 2026-03-03 11:16:41
+Santiago Backpackers | info@santiagobackpackers.com | ENVIADO | 2026-03-03 11:16:43
+Santo Domingo Lodge | info@sdlodge.cl | ENVIADO | 2026-03-03 11:16:46
+Selva Negra | info@selvanegra.cl | ENVIADO | 2026-03-03 11:16:48
+Serrania Maipo | info@serraniapark.cl | ENVIADO | 2026-03-03 11:16:51
+Hotel Posada Farellones | info@skifarellones.com | ENVIADO | 2026-03-03 11:16:53
+Su Merced Hotel | info@sumercedhotel.com | ENVIADO | 2026-03-03 11:16:56
+CABAÑAS TAUTIRA | info@tautira.cl | ENVIADO | 2026-03-03 11:16:59
+aaa | oscar.maureira.galvez@gmail.com | ENVIADO | 2026-03-03 11:17:02
+[LOCK] Lock liberado: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+=== RESUMEN FINAL ===
+Inicio proceso: 2026-03-03 11:13:37
+Fin proceso: 2026-03-03 11:17:04
+Correctos (ENVIADO): 79
+Con error: 0
+Total procesados (OK+ERROR): 79
+Total enviados hoy (INI): 749/970 (2026-03-03)
+Archivo resultado planilla: BDMails_resultado.xlsx
+=== FIN ===

@@ -1,0 +1,526 @@
+=== LOG DE ENVÍOS MASIVOS (GMAIL API OAuth2) ===
+Inicio: 2026-01-28 12:10:41
+Planilla: BDMails.xlsx
+Remitente (alias): contacto@rpvconstrucciones.com
+HTML: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailBody.html
+OAuth credentials: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//credentials.json
+OAuth token: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//token.json
+Archivo conteo: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//config\countsMails.ini
+Máximo diario: 500
+Lock: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+Nombre Cliente | Correo | Estado | FechaHoraEnvio
+------------------------------------------------------------
+[LOCK] Lock adquirido: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+[INFO] Enviados hoy: 0/500. Restantes disponibles: 500.
+HOSTEL COUNTRY HOUSE | carla.riquelme@live.cl | ENVIADO | 2026-01-28 12:10:46
+Hostel Notro | notrovaldivia@gmail.com | ENVIADO | 2026-01-28 12:10:49
+UMANTU HOSTEL | umantuhostel@gmail.com | ENVIADO | 2026-01-28 12:10:52
+HOSPEDAJE GYSELLE | giselletortel@gmail.com | ENVIADO | 2026-01-28 12:10:54
+HOSPEDAJE MARY | mariachodil@hotmail.com | ENVIADO | 2026-01-28 12:10:57
+HOSPEDAJE MARY | bahamondedomingo@gmail.com | ENVIADO | 2026-01-28 12:11:00
+HOSPEDAJE PATAGONIA | melianmaria221@gmail.com | ENVIADO | 2026-01-28 12:11:02
+Casa Samtours | info@samtours.cl | ENVIADO | 2026-01-28 12:11:05
+Casita Ancestral | rodrigo.huechan@gmail.com | ENVIADO | 2026-01-28 12:11:07
+Aluen | aluenbandb@gmail.com | ENVIADO | 2026-01-28 12:11:10
+Anita Hostal | anitahostalpatagonia@gmail.com | ENVIADO | 2026-01-28 12:11:13
+BACKPACKERS HOSTEL LAPPARENT | f.calderon.sadoval@gmail.com | ENVIADO | 2026-01-28 12:11:15
+Hospedaje Alejandria | donaguty@hotmail.com | ENVIADO | 2026-01-28 12:11:18
+HOSPEDAJE EL AMIGO | arielahermosillae@gmail.com | ENVIADO | 2026-01-28 12:11:20
+HOSPEDAJE EL CANELO | tsilvasoto@yahoo.es | ENVIADO | 2026-01-28 12:11:23
+HOSPEDAJE EL CASTILLO | mlschv@hotmail.com | ENVIADO | 2026-01-28 12:11:25
+Hospedaje Gemita | hospedajegemita@gmail.com | ENVIADO | 2026-01-28 12:11:28
+HOSPEDAJE LA GILBERTA | blanky_barr@hotmail.cl | ENVIADO | 2026-01-28 12:11:31
+HOSPEDAJE LA MELITA | sitavane43@gmail.com | ENVIADO | 2026-01-28 12:11:33
+HOSPEDAJE SOTITO | fernando60.pasaje@gmail.com | ENVIADO | 2026-01-28 12:11:36
+Hospedaje Tapera Austral | marcelaparravejar@gmail.com | ENVIADO | 2026-01-28 12:11:38
+Hospedaje, Sierra Almenada | sierra.almenada@gmail.com | ENVIADO | 2026-01-28 12:11:41
+Patagon Beef | phsantiagoh@gmail.com | ENVIADO | 2026-01-28 12:11:43
+HOSPEDAJE CAROLYN | elenageywitz@gmail.com | ENVIADO | 2026-01-28 12:11:46
+Hospedaje Casa Ranco | casaranco218@gmail.com | ENVIADO | 2026-01-28 12:11:49
+HOSPEDAJE CRUZ DEL SUR VALDIVIA | cruzdelsurhostal.valdivia@gmail.com | ENVIADO | 2026-01-28 12:11:51
+HOSPEDAJE FUTRONHUE | hospedajefutronhue@gmail.com | ENVIADO | 2026-01-28 12:11:54
+Hospedaje La casa de la Nonna | rosbenti@gmail.com | ENVIADO | 2026-01-28 12:11:56
+HOSPEDAJE LOS CANELOS | caneloschoshuenco@gmail.com | ENVIADO | 2026-01-28 12:11:59
+RUMBO SUR APARTHOTEL | info@rumbosuraparthotel.com | ENVIADO | 2026-01-28 12:12:02
+APART HOTEL KALFU PATAGONIA | reservaskalfupatagonia@gmail.com | ENVIADO | 2026-01-28 12:12:04
+APART HOTEL QUEITAO PATAGONIA | reservas@queitaopatagonia.cl | ENVIADO | 2026-01-28 12:12:07
+APART HOME | contacto@apart-home.cl | ENVIADO | 2026-01-28 12:12:11
+APART HOTEL VALLE EXPLORADORES | admn.exploradores@gmail.com | ENVIADO | 2026-01-28 12:12:14
+CALAFATE APART HOTEL | info@calafateaparthotel.com | ENVIADO | 2026-01-28 12:12:30
+CERROS APART HOTEL | contacto@cerrosapart.cl | ENVIADO | 2026-01-28 12:12:46
+COSTANERA APART | reservas@costanera-apart.cl | ENVIADO | 2026-01-28 12:12:48
+Entre Cumbres Apart Hotel | reservas@entrecumbres.cl | ENVIADO | 2026-01-28 12:12:51
+MADERO AYSEN APARTHOTEL | contacto@maderoaysenaparthotel.cl | ENVIADO | 2026-01-28 12:12:54
+Apart Hotel JC | jcaparthotel@gmail.com | ENVIADO | 2026-01-28 12:12:56
+Cabañas maureK | cabanas.maurek@gmail.com | ENVIADO | 2026-01-28 12:12:59
+Costanera Apart y resto | costanerachilechico@gmail.com | ENVIADO | 2026-01-28 12:13:02
+Terrazas | marceloarrosc@gmail.com | ENVIADO | 2026-01-28 12:13:04
+APART HOTEL CASABLANCA | aparthotelcasablanca@gmail.com | ENVIADO | 2026-01-28 12:13:07
+APART HOTEL RAITUE | reservas@raitue.cl | ENVIADO | 2026-01-28 12:13:09
+APART HOTEL CARAMPANGUE | reservas@ahc.cl | ENVIADO | 2026-01-28 12:13:12
+Apart Hotel Mi Casa | hotelmicasacontacto@gmail.com | ENVIADO | 2026-01-28 12:13:15
+APART-HOTEL COLONIA | aparthotelcolonia@gmail.com | ENVIADO | 2026-01-28 12:13:17
+EL TECHO ROJO | reservatecho@gmail.com | ENVIADO | 2026-01-28 12:13:20
+CABAÑAS EL TROPERO | eltroperohospedaje@gmail.com | ENVIADO | 2026-01-28 12:13:23
+CABAÑAS KATENKE | kattavg@gmail.com | ENVIADO | 2026-01-28 12:13:25
+CABAÑAS LAS RUEDAS | marc_campos11@hotmail.com | ENVIADO | 2026-01-28 12:13:28
+CABAÑAS SHANGRI-LA | complejoshangri.la@gmail.com | ENVIADO | 2026-01-28 12:13:31
+PATAGONIA INDÓMITA | patagoniaindomitachile@gmail.com | ENVIADO | 2026-01-28 12:13:33
+Rys Patagonia Aventura | ryspatagoniaaventura@gmail.com | ENVIADO | 2026-01-28 12:13:36
+AYSEN RUTA PATAGONIA | contacto@aysenrutapatagonia.cl | ENVIADO | 2026-01-28 12:13:38
+Base Patagonia | sbierle@alzar.org | ENVIADO | 2026-01-28 12:13:41
+CABAÑA COYHAIQUE | apartamentocoyhaique@gmail.com | ENVIADO | 2026-01-28 12:13:44
+CABAÑA RUKA AIKE | vanina2508@hotmail.com | ENVIADO | 2026-01-28 12:13:47
+CABAÑAS  LOS VALDES | contacto@losvaldes.cl | ENVIADO | 2026-01-28 12:13:49
+cabañas abuela lucha | claudiadomke123@gmail.com | ENVIADO | 2026-01-28 12:13:52
+CABAÑAS ALIN PATAGONIA | alin.patagonia@gmail.com | ENVIADO | 2026-01-28 12:13:56
+CABAÑAS ALUEN | patagonia.aluen@gmail.com | ENVIADO | 2026-01-28 12:13:58
+CABAÑAS ANA LUZ | hospedaje_analuz@hotmail.com | ENVIADO | 2026-01-28 12:14:01
+CABAÑAS ANAIS | anitalepio@hotmail.com | ENVIADO | 2026-01-28 12:14:03
+CABAÑAS ANCESTROS | golondrina_patagonica@hotmail.com | ENVIADO | 2026-01-28 12:14:06
+CABAÑAS BELLAVISTA | cabanas_bellavista@gmail.com | ENVIADO | 2026-01-28 12:14:09
+CABAÑAS BORDELUNA | bordeluna@gmail.com | ENVIADO | 2026-01-28 12:14:11
+CABAÑAS CHOFITA | chofitapatagonia@hotmail.com | ENVIADO | 2026-01-28 12:14:14
+CABAÑAS DANY MAR | rigallar@gmail.com | ENVIADO | 2026-01-28 12:14:17
+Cabañas de Montaña | damary_jocabed@hotmail.com | ENVIADO | 2026-01-28 12:14:19
+CABAÑAS DON JOAQUÍN | donjoaquinchile@hotmail.com | ENVIADO | 2026-01-28 12:14:22
+CABAÑAS ECA | eca_cochrane@hotmail.com | ENVIADO | 2026-01-28 12:14:24
+CABAÑAS EL CONDOR | juan.aldea.tranquilo@gmail.com | ENVIADO | 2026-01-28 12:14:27
+Cabañas El Leñador | cabanasellenador@gmail.com | ENVIADO | 2026-01-28 12:14:30
+CABAÑAS EL MIRADOR | bertaferradaaldea@hotmail.com | ENVIADO | 2026-01-28 12:14:32
+Cabañas El Pampita | cab.elpampita@gmail.com | ENVIADO | 2026-01-28 12:14:35
+CABAÑAS EL PIONERO ROBERTO BECERRA | gricemirharo@hotmail.com | ENVIADO | 2026-01-28 12:14:38
+CABAÑAS EL REFUGIO | ana.mari.amd@hotmail.com | ENVIADO | 2026-01-28 12:14:40
+CABAÑAS EL TRIANGULO | lovi@hotmail.com | ENVIADO | 2026-01-28 12:14:43
+CABAÑAS ELENA | nenamansilla50@hotmail.com | ENVIADO | 2026-01-28 12:14:46
+Cabañas Es-tero | magmari.henriquez@gmail.com | ENVIADO | 2026-01-28 12:14:48
+CABAÑAS FERNY | fernycabanas@gmail.com | ENVIADO | 2026-01-28 12:14:51
+CABAÑAS FRANCISCA | anamariamunozgonzales577@gmail.com | ENVIADO | 2026-01-28 12:14:53
+CABAÑAS FRANCISCA | yoselin.miranda@gmail.com | ENVIADO | 2026-01-28 12:14:56
+CABAÑAS FRAU SCHUSTER | schusteraravena@yahoo.com | ENVIADO | 2026-01-28 12:14:59
+CABAÑAS HERVILA | violetavaja@hotmail.com | ENVIADO | 2026-01-28 12:15:01
+CABAÑAS HORTENCIA | hberrocalj@gmail.com | ENVIADO | 2026-01-28 12:15:04
+Cabañas Huimpalay | carlosivancid@yahoo.es | ENVIADO | 2026-01-28 12:15:06
+CABAÑAS ISLA DEL PALENA | isladelpalena@hotmail.es | ENVIADO | 2026-01-28 12:15:09
+CABAÑAS IZ SNOVA | myriam.chilechico@gmail.com | ENVIADO | 2026-01-28 12:15:12
+CABAÑAS JAVI | javi.cabana@gmail.com | ENVIADO | 2026-01-28 12:15:14
+CABAÑAS KELA | livechii@hotmail.com | ENVIADO | 2026-01-28 12:15:17
+CABAÑAS LA ESTRELLA | mirta.alvarez1966@gmail.com | ENVIADO | 2026-01-28 12:15:20
+Cabañas La Foresta | cabanaslaforesta.coyhaique@gmail.com | ENVIADO | 2026-01-28 12:15:22
+CABAÑAS LA HERRADURA | miguelpradooyarzun@hotmail.com | ENVIADO | 2026-01-28 12:15:25
+CABAÑAS LA RUKA | egcaro@hotmail.es | ENVIADO | 2026-01-28 12:15:27
+CABAÑAS LAFKEN | claudiolafken@gmail.com | ENVIADO | 2026-01-28 12:15:30
+CABAÑAS LO DE CARLO | rubenfigueroa018@gmail.com | ENVIADO | 2026-01-28 12:15:33
+CABAÑAS LOS COLONOS | carlosvaldesa@yahoo.es | ENVIADO | 2026-01-28 12:15:35
+Cabañas Los Ñadis | cabanas.nadis@gmail.com | ENVIADO | 2026-01-28 12:15:38
+Cabañas Los Pinos | lospinoscoyhaique@gmail.com | ENVIADO | 2026-01-28 12:15:41
+Cabañas Maria Ines | ines.maria.soto@gmail.com | ENVIADO | 2026-01-28 12:15:43
+CABAÑAS MARISEL | supermarisel1986@gmail.com | ENVIADO | 2026-01-28 12:15:46
+Cabañas Martina | pilar.patagonia@gmail.com | ENVIADO | 2026-01-28 12:15:49
+Cabañas Mely | olgariosulloa@hotmail.com | ENVIADO | 2026-01-28 12:15:51
+CABAÑAS MI RUCA | lisveth_hellriegel@hotmail.com | ENVIADO | 2026-01-28 12:15:54
+CABAÑAS NATHALY | tienda.nathaly@gmail.com | ENVIADO | 2026-01-28 12:15:56
+CABAÑAS NIEVES DEL SUR | cabanas.contacto.1056@gmail.com | ENVIADO | 2026-01-28 12:15:59
+Cabañas Ninoska | contacto@cabanasninoska.com | ENVIADO | 2026-01-28 12:16:02
+CABAÑAS NÓMADA | frida.f2010@hotmail.com | ENVIADO | 2026-01-28 12:16:04
+CABAÑAS OLICER | evaoliva123@hotmail.com | ENVIADO | 2026-01-28 12:16:07
+Cabañas Parque turístico Piedra del Indio | piedradelindio@gmail.com | ENVIADO | 2026-01-28 12:16:09
+CABAÑAS PATAGON EXPLORADOR | toya_jara@yahoo.es | ENVIADO | 2026-01-28 12:16:12
+CABAÑAS PATAGONIA DOVE | patagoniadove@gmail.com | ENVIADO | 2026-01-28 12:16:15
+CABAÑAS PATAGONIA OHIGGINS | feliyuna@hotmail.com | ENVIADO | 2026-01-28 12:16:17
+CABAÑAS PATAGONIA PARAISO | contacto@patagoniaparaiso.cl | ENVIADO | 2026-01-28 12:16:20
+CABAÑAS PIE DE MONTE | caropiemont@hotmail.com | ENVIADO | 2026-01-28 12:16:23
+Cabañas Portal del Mar | teresa.montiel@gmail.com | ENVIADO | 2026-01-28 12:16:25
+CABAÑAS PUENTE ROSSELOT | hospedajerosselot@yahoo.es | ENVIADO | 2026-01-28 12:16:28
+CABAÑAS QUEULAT | contacto@descubrepatagonia.cl | ENVIADO | 2026-01-28 12:16:31
+CABAÑAS QUIYANGO | diosagape@hotmail.com | ENVIADO | 2026-01-28 12:16:33
+CABAÑAS R y C | cabanas.rc@gmail.com | ENVIADO | 2026-01-28 12:16:36
+CABAÑAS RINCON PATAGONICO | ennafuentes1@hotmail.com | ENVIADO | 2026-01-28 12:16:38
+CABAÑAS RINCON SOLEADO | rinconsoleado@hotmail.com | ENVIADO | 2026-01-28 12:16:41
+CABAÑAS RINCON SUREÑO | rinconsur7@gmail.com | ENVIADO | 2026-01-28 12:16:44
+CABAÑAS RIO BAGUALES | riobaguales.patagonia@gmail.com | ENVIADO | 2026-01-28 12:16:46
+CABAÑAS RÍO EXPLORADORES | normaurrutiac@gmail.com | ENVIADO | 2026-01-28 12:16:49
+CABAÑAS RIO PASCUA | riopascuacabanas@gmail.com | ENVIADO | 2026-01-28 12:16:51
+CABAÑAS ROGERI | rogeri3@hotmail.com | ENVIADO | 2026-01-28 12:16:54
+CABAÑAS ROSSBACH | marisolpuyuhuapi@gmail.com | ENVIADO | 2026-01-28 12:16:57
+CABAÑAS RUSTICAS | cabanasrusticas_coyhaique@hotmail.com | ENVIADO | 2026-01-28 12:16:59
+CABAÑAS SAN GABRIEL | ele-2@hotmail.com | ENVIADO | 2026-01-28 12:17:02
+Cabañas Sin Limites | hilux_carrasco@hotmail.com | ENVIADO | 2026-01-28 12:17:05
+Cabañas Sueño Patagón | cabanassuenopatagon@gmail.com | ENVIADO | 2026-01-28 12:17:07
+Cabañas Sur Austral | berta_hell@hotmail.com | ENVIADO | 2026-01-28 12:17:10
+CABAÑAS TURISMO SEGUEL | turismoseguel@hotmail.com | ENVIADO | 2026-01-28 12:17:13
+CABAÑAS TURISMO VIENTOS DEL SUR | lorenzodiazzapata@gmail.com | ENVIADO | 2026-01-28 12:17:15
+Cabañas Valle Exploradores | rvalleexploradores@explorandopatagonia.cl | ENVIADO | 2026-01-28 12:17:18
+CABAÑAS VENTISQUEROS | ventisqueros.patagonia@gmail.com | ENVIADO | 2026-01-28 12:17:20
+CABAÑAS Y QUINCHO CERRO GILBERTO | roloriffo@hotmail.com | ENVIADO | 2026-01-28 12:17:23
+CHAYA-MAPU | luciahvar38@gmail.com | ENVIADO | 2026-01-28 12:17:26
+DON ROBERTO | marcianomunoz67@hotmail.com | ENVIADO | 2026-01-28 12:17:28
+EL GUAIRAO | elguairao@yahoo.com | ENVIADO | 2026-01-28 12:17:31
+EL PIONERO ROBERTO BECERRA II | griceismirharo@gmail.com | ENVIADO | 2026-01-28 12:17:33
+ENSUEÑOS PATAGONICOS | contactopatagonicos@gmail.com | ENVIADO | 2026-01-28 12:17:36
+HOSTAL SALAMANDRAS | info@hostalsalamandras.com | ENVIADO | 2026-01-28 12:17:39
+HOTEL DIEGO DE ALMAGRO | gerencia-gxq@dahoteles.com | ENVIADO | 2026-01-28 12:17:41
+MAR-LUC | chodilmartin@gmail.com | ENVIADO | 2026-01-28 12:17:44
+My Techo | mybra59@gmail.com | ENVIADO | 2026-01-28 12:17:46
+PATAGONIA GREEN | patagoniagreen@gmail.com | ENVIADO | 2026-01-28 12:17:49
+PATAGONIA RÚSTICA ALOJAMIENTOS | millapindamaria@gmail.com | ENVIADO | 2026-01-28 12:17:52
+Turismo El Engaño | elengano.spa@gmail.com | ENVIADO | 2026-01-28 12:17:54
+Turismo La Cascada | contacto@turismolacascada.cl | ENVIADO | 2026-01-28 12:17:58
+CABAÑA LOS ALAMOS | jaramilloevaristo@gmail.com | ENVIADO | 2026-01-28 12:18:00
+CABAÑA SCARLETT | cabana_scarlett@hotmail.com | ENVIADO | 2026-01-28 12:18:03
+CABAÑAS ANTUÉ | fernandosolarguadal@gmail.com | ENVIADO | 2026-01-28 12:18:05
+CABAÑAS BOPP HOUSE | pertha_bopp@hotmail.com | ENVIADO | 2026-01-28 12:18:08
+CABAÑAS BORDELAGO | patagoniabordelago.info@gmail.com | ENVIADO | 2026-01-28 12:18:11
+CABAÑAS CAHUELCHE | turismocahuelche@gmail.com | ENVIADO | 2026-01-28 12:18:13
+Cabañas Cerro Gilberto EIRL | cabanascerrogilberto@hotmail.com | ENVIADO | 2026-01-28 12:18:16
+CABAÑAS COYHAIQUE ALTO KM 7 | contacto@coyhaiquealto.cl | ENVIADO | 2026-01-28 12:18:18
+CABAÑAS CUEVA DEL INDIO | ccuevadelindio@gmail.com | ENVIADO | 2026-01-28 12:18:21
+CABAÑAS DENDAL | dendal_cabanas@hotmail.com | ENVIADO | 2026-01-28 12:18:23
+CABAÑAS ELIZABETH | fuentesleontina56@gmail.com | ENVIADO | 2026-01-28 12:18:26
+CABAÑAS LA CASCADA | info@empresaslacascada.cl | ENVIADO | 2026-01-28 12:18:29
+CABAÑAS LA RINCONADA | larinconadaguadal@gmail.com | ENVIADO | 2026-01-28 12:18:31
+Cabañas La Rinconada | cabanaslarinconada@gmail.com | ENVIADO | 2026-01-28 12:18:34
+CABAÑAS LAGO ELIZALDE | dlv@loberiasdelsur.cl | ENVIADO | 2026-01-28 12:18:36
+CABAÑAS LOS ARRAYANES | losarrayanes@gmail.com | ENVIADO | 2026-01-28 12:18:39
+CABAÑAS MARLO | loreto.hn@gmail.com | ENVIADO | 2026-01-28 12:18:42
+CABAÑAS PARCELA DOÑA LEO | parceladonaleo@gmail.com | ENVIADO | 2026-01-28 12:18:44
+CABAÑAS PATAGONIA DRU | patagoniadru@hotmail.com | ENVIADO | 2026-01-28 12:18:47
+CABAÑAS RIO AYSEN | contacto.cabanasrioaysen@gmail.com | ENVIADO | 2026-01-28 12:18:49
+Cabañas Rústica | alibhm@hotmail.com | ENVIADO | 2026-01-28 12:18:52
+Cabañas Siempre Verde | omar.ruiz.edu@gmail.com | ENVIADO | 2026-01-28 12:18:54
+CABAÑAS SOL Y LUNA | contacto@turismosolyluna.cl | ENVIADO | 2026-01-28 12:18:57
+Hijos De Pioneros | carlosolivareset@gmail.com | ENVIADO | 2026-01-28 12:19:00
+HOSTERIA PUERTO BERTRAND | alegriaosses@hotmail.com | ENVIADO | 2026-01-28 12:19:02
+LA POSADA DEL CARPINTERO CABAÑAS | veronicaherrerarivera@gmail.com | ENVIADO | 2026-01-28 12:19:05
+Loft Peugo | contacto@peugo.cl | ENVIADO | 2026-01-28 12:19:07
+Ruta del Sur Pto. Puyuhuapi Patagonia Chilena | nahuelquin-velasquez-marino@hotmail.com | ENVIADO | 2026-01-28 12:19:10
+Cabañas Ecoturismo La Pancha | quincholapancha@gmail.com | ENVIADO | 2026-01-28 12:19:13
+Cabañas Ribera Cochrane | patagoniawulf@gmail.com | ENVIADO | 2026-01-28 12:19:15
+refugio macales spa | refugiomacales@gmail.com | ENVIADO | 2026-01-28 12:19:18
+Turismo río blanco | leidysanros1@gmail.com | ENVIADO | 2026-01-28 12:19:20
+CABAÑAS ELISA | contacto@cabanaselisa.cl | ENVIADO | 2026-01-28 12:19:23
+Bahía Catalina | contacto@bahiacatalina.com | ENVIADO | 2026-01-28 12:19:25
+Bordeaiken | bordeaiken@gmail.com | ENVIADO | 2026-01-28 12:19:28
+Cabaña Ambar | cabanatortel@gmail.com | ENVIADO | 2026-01-28 12:19:30
+Cabaña cavernas austral | cavernasaustral@gmail.com | ENVIADO | 2026-01-28 12:19:33
+cabaña cony | bcasanovar@gmail.com | ENVIADO | 2026-01-28 12:19:36
+CABAÑA FAMILIAR EL CALAFATE | terepatagonia@gmail.com | ENVIADO | 2026-01-28 12:19:38
+CABAÑA POSADA DE COYHAIQUE | pdiazmv@gmail.com | ENVIADO | 2026-01-28 12:19:41
+CABAÑA VENTISCA SUR | ventiscasur2020@gmail.com | ENVIADO | 2026-01-28 12:19:43
+CABAÑAS AIKE AUSTRAL | balvarezaldea@gmail.com | ENVIADO | 2026-01-28 12:19:46
+Cabañas Ayelen | lidialopezarteaga@gmail.com | ENVIADO | 2026-01-28 12:19:48
+CABAÑAS BRISAS DEL RESBALON | eliabello52@gmail.com | ENVIADO | 2026-01-28 12:19:51
+Cabañas Casa Blanca | a.casablanca.2017@gmail.com | ENVIADO | 2026-01-28 12:19:53
+CABAÑAS CAVIAHUE | caviahuecoyhaique@gmail.com | ENVIADO | 2026-01-28 12:19:56
+CABAÑAS CERRO HUEMULES | angehsch@gmail.com | ENVIADO | 2026-01-28 12:19:59
+CABAÑAS CRISTAL | cristalchilechico@gmail.com | ENVIADO | 2026-01-28 12:20:01
+CABAÑAS DONDE JOAQUIN | contacto@cabanasdondejoaquin.cl | ENVIADO | 2026-01-28 12:20:04
+CABAÑAS EL DIAMANTE | marianela3103@outlook.es | ENVIADO | 2026-01-28 12:20:06
+CABAÑAS EL SALTO | cabanaelsalto533@gmail.com | ENVIADO | 2026-01-28 12:20:09
+CABAÑAS EL SALTO DE LA PATAGONIA | sylvia.aguilar.solis@gmail.com | ENVIADO | 2026-01-28 12:20:11
+Cabañas Elicar | minimercadoelicar@gmail.com | ENVIADO | 2026-01-28 12:20:14
+Cabañas José Santos | cabanasjosesantos@gmail.com | ENVIADO | 2026-01-28 12:20:17
+Cabañas Küyen | carrascoinesdelc@gmail.com | ENVIADO | 2026-01-28 12:20:19
+CABAÑAS LA ARAUCARIA | lb45coroamaro@hotmail.com | ENVIADO | 2026-01-28 12:20:22
+CABAÑAS LA GILBERTA | blanky_barr@hotmail.com | ENVIADO | 2026-01-28 12:20:24
+CABAÑAS LA VERTIENTE | rosa.vera.h.1964@gmail.com | ENVIADO | 2026-01-28 12:20:27
+cabañas lago tamango | info@lagotamango.com | ENVIADO | 2026-01-28 12:20:29
+CABAÑAS LOS EXPLORADORES | cabanaslosexploradores@gmail.com | ENVIADO | 2026-01-28 12:20:32
+CABAÑAS LOS NOTROS | marcodorner@hotmail.com | ENVIADO | 2026-01-28 12:20:35
+Cabañas Maju | juanhueitra1@gmail.com | ENVIADO | 2026-01-28 12:20:37
+CABAÑAS MARÍA LUISA | ijofre23@gmail.com | ENVIADO | 2026-01-28 12:20:40
+Cabañas Migel | migelramirezcaceres2@gmaill.com | ENVIADO | 2026-01-28 12:20:42
+CABAÑAS RINCONDEL SUR | cabanasrincondelsur@gmail.com | ENVIADO | 2026-01-28 12:20:45
+CABAÑAS RÍO CISNES | ericu_sanros@hotmail.com | ENVIADO | 2026-01-28 12:20:48
+CABAÑAS RIO TRANQUILO | hernanpintoandrade@hotmail.com | ENVIADO | 2026-01-28 12:20:50
+CABAÑAS RUTA DEL SUR | turismo.rutadelsur@gmail.com | ENVIADO | 2026-01-28 12:20:53
+CABAÑAS VALLES DEL MAÑIHUALES SPA | ptejos@hotmail.com | ENVIADO | 2026-01-28 12:20:55
+Cabañas Vista al Mackay | sissirosas@hotmail.com | ENVIADO | 2026-01-28 12:20:58
+Cabañasrc | cabanasrcpcisnes@gmail.com | ENVIADO | 2026-01-28 12:21:01
+Complejo Turistico Valentina | hph_titin@hotmail.com | ENVIADO | 2026-01-28 12:21:03
+Departamentos Don Yulio | donyulio.figueroa@hotmail.com | ENVIADO | 2026-01-28 12:21:06
+Dreamcatcher Lago Caro | dreamcatchercl@yahoo.de | ENVIADO | 2026-01-28 12:21:09
+ECOCABAÑAS WANDERLUST | wanderlust.puyuhuapi@gmail.com | ENVIADO | 2026-01-28 12:21:11
+Patagonia47g | patagonia47g@gmail.com | ENVIADO | 2026-01-28 12:21:14
+PECHE PATAGONIE | contact@pechepatagonie.com | ENVIADO | 2026-01-28 12:21:17
+RANCHO MURTA | cabanas.ranchomurta@gmail.com | ENVIADO | 2026-01-28 12:21:19
+Senderos Puyuhuapi | senderospuyuhuapi@gmail.com | ENVIADO | 2026-01-28 12:21:22
+SUIZAIKE | ninoska_540@hotmail.com | ENVIADO | 2026-01-28 12:21:24
+Ventisqueros | luisgerman.ventisqueros@gmail.com | ENVIADO | 2026-01-28 12:21:27
+Cabañas Pixel Llifén | pixel.llifen@gmail.com | ENVIADO | 2026-01-28 12:21:29
+El Robledal | parcelaelrobledal@gmail.com | ENVIADO | 2026-01-28 12:21:32
+CABAÑAS 608 | reservas608@gmail.com | ENVIADO | 2026-01-28 12:21:35
+CABAÑAS EL JARDIN | cabanaseljardinvaldivia@gmail.com | ENVIADO | 2026-01-28 12:21:37
+CABAÑAS ISLA TEJA | islatejac@gmail.com | ENVIADO | 2026-01-28 12:21:40
+CABAÑAS JANEQUEO | aaessmann@hotmail.com | ENVIADO | 2026-01-28 12:21:42
+CABAÑAS JAOS TINAS QUINCHO FUTRONO | turismojaos@gmail.com | ENVIADO | 2026-01-28 12:21:45
+CABAÑAS LAHUENCO | cabanaslahuenco@gmail.com | ENVIADO | 2026-01-28 12:21:48
+CABAÑAS MUAL | yanyalvarezg@gmail.com | ENVIADO | 2026-01-28 12:21:50
+CABAÑAS OVALADAS LOS CIPRES RIO BUENO | alvarobarra@gmail.com | ENVIADO | 2026-01-28 12:21:53
+CABAÑAS PEUMAYEN | cabanaspeumayen@gmail.com | ENVIADO | 2026-01-28 12:21:55
+CABAÑAS PLAYA CURIÑANCO | orianaweber.valdivia@gmail.com | ENVIADO | 2026-01-28 12:21:58
+Cabañas Puel Antu | cabanaspuelantu@gmail.com | ENVIADO | 2026-01-28 12:22:01
+Cabañas Rimü | tramontospa@gmail.com | ENVIADO | 2026-01-28 12:22:03
+CABAÑAS RUKA LEUFU | rukaleufuchile@gmail.com | ENVIADO | 2026-01-28 12:22:06
+CABAÑAS RUSTICA | cabrusticasfutvald@gmail.com | ENVIADO | 2026-01-28 12:22:09
+CABAÑAS TOTY | crespo.contabilidad@gmail.com | ENVIADO | 2026-01-28 12:22:11
+Huairavo Cabañas y Ecoturismo | contacto.huairavo@gmail.com | ENVIADO | 2026-01-28 12:22:14
+Turismo Pewma Futrono | reservas@turismopewma.cl | ENVIADO | 2026-01-28 12:22:16
+AGROTURISMO  LOS ULMOS | agroturismolosulmos@gmail.com | ENVIADO | 2026-01-28 12:22:19
+CABAÑA FELISA | hospedajefelisa@hotmail.com | ENVIADO | 2026-01-28 12:22:21
+CABAÑAS  ALICIA | alycia.miranda@hotmail.com | ENVIADO | 2026-01-28 12:22:24
+CABAÑAS A ORILLAS DEL BOSQUE | cabanasorillasdelbosque@gmail.com | ENVIADO | 2026-01-28 12:22:27
+CABAÑAS AGROTURISMO LOS LEONES | herman.pr@hotmail.com | ENVIADO | 2026-01-28 12:22:29
+Cabañas Amalen | pacheco.arias.22@gmail.com | ENVIADO | 2026-01-28 12:22:32
+Cabañas Amatista | turismo.amatista@gmail.com | ENVIADO | 2026-01-28 12:22:34
+CABAÑAS ANTU-MAJEN | elirebodiaz@gmail.com | ENVIADO | 2026-01-28 12:22:37
+CABAÑAS ARIELA | ariela_2365@hotmail.com | ENVIADO | 2026-01-28 12:22:39
+CABANAS CASAS AMUNANTU | casasamunantu@hotmail.com | ENVIADO | 2026-01-28 12:22:42
+CABAÑAS CASONA ITALIANA | casonaitaliana@hotmail.com | ENVIADO | 2026-01-28 12:22:45
+Cabañas Centro | mireya.sanhuezam@gmail.com | ENVIADO | 2026-01-28 12:22:47
+CABAÑAS CHOSHUENCO | reservas@choshuenco.cl | ENVIADO | 2026-01-28 12:22:50
+Cabañas Cruz del Sur | ma.laura.sandoval26@gmail.com | ENVIADO | 2026-01-28 12:22:52
+CABAÑAS CUMORAH | cabanascumorah@yahoo.com | ENVIADO | 2026-01-28 12:22:55
+CABAÑAS DE MADERA | jpcaracotch@gmail.com | ENVIADO | 2026-01-28 12:22:58
+Cabañas Del Castillo | jc8115@hotmail.com | ENVIADO | 2026-01-28 12:23:00
+CABAÑAS DEL RANCO | plabbe7@gmail.com | ENVIADO | 2026-01-28 12:23:03
+CABAÑAS DIOLON | alonsoprietosolis@gmail.com | ENVIADO | 2026-01-28 12:23:05
+CABAÑAS DON GASPAR | reservas@dongaspar.cl | ENVIADO | 2026-01-28 12:23:08
+CABAÑAS EL ALAMO | alamo_valdivia@hotmail.com | ENVIADO | 2026-01-28 12:23:10
+CABAÑAS EL ARRAYAN | soniagonzalezc@gmail.com | ENVIADO | 2026-01-28 12:23:13
+Cabañas el Arrayan Neltume | gutierrezvictor4@gmail.com | ENVIADO | 2026-01-28 12:23:15
+CABAÑAS EL CANDIL | candil.cabanas17@gmail.com | ENVIADO | 2026-01-28 12:23:18
+CABAÑAS EL DESCANSO DEL QUIJOTE | reservas@descansoquijote.cl | ENVIADO | 2026-01-28 12:23:21
+CABAÑAS EL GALO | yolandabelmar@gmail.com | ENVIADO | 2026-01-28 12:23:23
+CABAÑAS EL SAUCE 2 | cabanassauce2@hotmail.com | ENVIADO | 2026-01-28 12:23:26
+CABAÑAS ELSA | cabanaselsa@gmail.com | ENVIADO | 2026-01-28 12:23:28
+CABAÑAS ENCANTO DEL RIO | sonia.turismo.16@gmail.com | ENVIADO | 2026-01-28 12:23:31
+Cabañas Entre Montañas | osvaldomellab@hotmail.com | ENVIADO | 2026-01-28 12:23:33
+Cabañas Epulafquen | c.epulafquen@gmail.com | ENVIADO | 2026-01-28 12:23:36
+CABAÑAS FAMILIARES RUCA PIRUCO | cabanasrukapiruco@gmail.com | ENVIADO | 2026-01-28 12:23:39
+CABAÑAS FRANCISCA | claudia.miranda.pavie@gmail.com | ENVIADO | 2026-01-28 12:23:41
+Cabañas Huenehue | cabanas@huenehue.com | ENVIADO | 2026-01-28 12:23:44
+CABAÑAS HUINCA QUIÑAY | sur_huinca@hotmail.com | ENVIADO | 2026-01-28 12:23:46
+CABAÑAS KALFVGEN | info@kalfvgen.cl | ENVIADO | 2026-01-28 12:23:49
+CABAÑAS LA MISION | cabanaslamision@gmail.com | ENVIADO | 2026-01-28 12:23:51
+CABAÑAS LA PIEDRA | cabanaslapiedra1124@gmail.com | ENVIADO | 2026-01-28 12:23:54
+CABAÑAS LAGO NELTUME | juancarlos@kearsly.cl | ENVIADO | 2026-01-28 12:23:57
+CABAÑAS LAS PUERTAS DE ASQUE | dtampeb30@hotmail.com | ENVIADO | 2026-01-28 12:23:59
+CABAÑAS LAUQUEN | reservascabanaslauquen@gmail.com | ENVIADO | 2026-01-28 12:24:02
+CABAÑAS LEUFUCADE | turismo.leufucade@gmail.com | ENVIADO | 2026-01-28 12:24:04
+cabañas lliu llico | lilian.medina.machmar@hotmail.com | ENVIADO | 2026-01-28 12:24:07
+CABAÑAS LOS NOTROS | v.carrascol@hotmail.com | ENVIADO | 2026-01-28 12:24:09
+CABAÑAS LOS NOTROS | jparra_80@yahoo.es | ENVIADO | 2026-01-28 12:24:12
+Cabañas Donde El Beli | diegoloo@live.com | ENVIADO | 2026-01-28 12:24:15
+CABAÑAS DUHATAO | angellamuz@hotmail.com | ENVIADO | 2026-01-28 12:24:17
+CABAÑAS EL PASO | reservas@elpasovaldivia.cl | ENVIADO | 2026-01-28 12:24:20
+Cabañas Flores de Coñaripe | rigo_manu@hotmail.com | ENVIADO | 2026-01-28 12:24:23
+CABAÑAS JANO | reservas@cabanasjano.com | ENVIADO | 2026-01-28 12:24:25
+CABAÑAS JOSE | nancyalmarzanunez@gmail.com | ENVIADO | 2026-01-28 12:24:28
+CABAÑAS KUTRAL | reservascabanaskutral@gmail.com | ENVIADO | 2026-01-28 12:24:30
+Cabañas Los Cerezos | ricardoalejandroh@gmail.com | ENVIADO | 2026-01-28 12:24:33
+CABAÑAS MIRADOR | marcevecchi_1@hotmail.com | ENVIADO | 2026-01-28 12:24:35
+cabañas Portal del Rio | monicaabdons@gmail.com | ENVIADO | 2026-01-28 12:24:38
+Cabañas Refugio Quiman | reservas@refugioquiman.com | ENVIADO | 2026-01-28 12:24:41
+CABAÑAS RENASUR | miriamsotog07@hotmail.com | ENVIADO | 2026-01-28 12:24:43
+CABAÑAS RINCONADA | hilda.randt@gmail.com | ENVIADO | 2026-01-28 12:24:46
+Cabañas Rucalaf | javier.berrocalcofre20@gmail.com | ENVIADO | 2026-01-28 12:24:48
+CABAÑAS SAN IGNACIO | margarita160@live.cl | ENVIADO | 2026-01-28 12:24:51
+CABAÑAS TURISMO NIEBLA | cabaturisniebla@hotmail.com | ENVIADO | 2026-01-28 12:24:53
+CABAÑAS VAPOR ENCO | nora.pincheira@hotmail.com | ENVIADO | 2026-01-28 12:24:56
+Hostal Nuestro Sur | betito.reyes@gmail.com | ENVIADO | 2026-01-28 12:24:58
+PLAVA | carlanarbona@hotmail.com | ENVIADO | 2026-01-28 12:25:01
+REGENBOGEN | info@regenbogengg.com | ENVIADO | 2026-01-28 12:25:04
+CABAÑAS AGROTURISMO CALKIN | susanamiguelina1976@gmail.com | ENVIADO | 2026-01-28 12:25:06
+Cabañas Chabranco | cabanas.chabranco@gmail.com | ENVIADO | 2026-01-28 12:25:09
+Cabañas Los Castaños | jmarizolcatalan@gmail.com | ENVIADO | 2026-01-28 12:25:11
+CABAÑAS VISTA AL MAR | vistamarniebla975@gmail.com | ENVIADO | 2026-01-28 12:25:14
+CABAÑAS Y CAMPING MI PARAÍSO NATURAL | lriffo65@gmail.com | ENVIADO | 2026-01-28 12:25:17
+Cabañas Aliwen | victorflawer@hotmail.com | ENVIADO | 2026-01-28 12:25:19
+CABAÑAS ALTO DEL LAGO | mariaveloso2011@gmail.com | ENVIADO | 2026-01-28 12:25:22
+CABAÑAS DON PEDRO | jalarconcisterna@gmail.com | ENVIADO | 2026-01-28 12:25:25
+CABAÑAS FISCHER SPA | cecifischer@hotmail.com | ENVIADO | 2026-01-28 12:25:27
+CABAÑAS MELITA | agrocampingmelita@gmail.com | ENVIADO | 2026-01-28 12:25:30
+Cabañas Mirmar | reservas@turismoneltume.com | ENVIADO | 2026-01-28 12:25:32
+CABAÑAS ORLANDO ARANDA | orlandoab71@gmail.com | ENVIADO | 2026-01-28 12:25:35
+CAMPING Y CABAÑAS DAMIAN | mirtavillanueva12@gmail.com | ENVIADO | 2026-01-28 12:25:38
+CASA DEL LAGO | alberto.novoa@molinolinderos.cl | ENVIADO | 2026-01-28 12:25:40
+Complejo Turistico La Comarca Panguipulli | lacomarcapanguipulli@gmail.com | ENVIADO | 2026-01-28 12:25:43
+el arenal | richardrodrigo@hotmail.com | ENVIADO | 2026-01-28 12:25:45
+FranMon | perez.soledad.viviana@hotmail.com | ENVIADO | 2026-01-28 12:25:48
+Katru Lafken | caraanca@hotmail.com | ENVIADO | 2026-01-28 12:25:51
+MARBAEZ | fontanesbaez@gmail.com | ENVIADO | 2026-01-28 12:25:53
+Parque Borde Río de Santo Domingo | parqueborderio@gmail.com | ENVIADO | 2026-01-28 12:25:56
+Camping Ecoturismo La Pancha | contacto@ecoturismolapancha.com | ENVIADO | 2026-01-28 12:25:58
+Servicios turísticos Cariblanco´s | odettebahamonde@hotmail.com | ENVIADO | 2026-01-28 12:26:01
+Camping Adhonai | nahuelquinvioleta@gmail.com | ENVIADO | 2026-01-28 12:26:03
+CAMPING AQUASOL | joletlore@hotmail.com | ENVIADO | 2026-01-28 12:26:06
+CAMPING DE DON NOÉ | miryannavarroj@gmail.com | ENVIADO | 2026-01-28 12:26:08
+CAMPING DOÑA DORA | dorapradines2016@gmail.com | ENVIADO | 2026-01-28 12:26:11
+CAMPING EL CARRO | eugenioolivares@hotmail.com | ENVIADO | 2026-01-28 12:26:13
+CAMPING EMANUEL | elbamariayanez@gmail.com | ENVIADO | 2026-01-28 12:26:16
+CAMPING LA PARAMELA | laparamela@gmail.com | ENVIADO | 2026-01-28 12:26:19
+CAMPING LA PENINSULA | bernardoramon@hotmail.com | ENVIADO | 2026-01-28 12:26:21
+CAMPING LAGO TRANQUILO | campinglagotranquilo@gmail.com | ENVIADO | 2026-01-28 12:26:24
+CAMPING LAS TONINAS | campinglastoninas@gmail.com | ENVIADO | 2026-01-28 12:26:26
+CAMPING LOS ÑIRES | camping.losnires.villaohiggins@gmail.com | ENVIADO | 2026-01-28 12:26:29
+CAMPING RÍO CHIRIFO | campingriochirifo@gmail.com | ENVIADO | 2026-01-28 12:26:31
+CAMPING RÍO MAR | pilartoledo56@gmail.com | ENVIADO | 2026-01-28 12:26:34
+CAMPING VENTISQUERO LEÓN | elida.aguirrepinilla59@gmail.com | ENVIADO | 2026-01-28 12:26:36
+EL CAMPING | jorguearangua1@gmail.com | ENVIADO | 2026-01-28 12:26:39
+EL PARQUE DEL RÍO BAKER | elparquebaker@gmail.com | ENVIADO | 2026-01-28 12:26:41
+EL SALMON | alicia.cardenasf@hotmail.com | ENVIADO | 2026-01-28 12:26:44
+Kon - Aiken Turismo | jmercegue7@hotmail.com | ENVIADO | 2026-01-28 12:26:47
+Refugio Choiols | seba.lopez.leiva@gmail.com | ENVIADO | 2026-01-28 12:26:49
+AREA DE CAMPING PUDU | campingpudu@gmail.com | ENVIADO | 2026-01-28 12:26:52
+CAMPING CONDOR VIAJERO | campingcondorviajero@gmail.com | ENVIADO | 2026-01-28 12:26:54
+Camping Don Omar | omarpapp@gmail.com | ENVIADO | 2026-01-28 12:26:57
+Camping las margaritas | vargascofremargarita@gmail.com | ENVIADO | 2026-01-28 12:26:59
+CAMPING MINGA ALEGRE | mingalegre@gmail.com | ENVIADO | 2026-01-28 12:27:02
+CAMPING RÍO GRANDE | marta.gallardovidal@gmail.com | ENVIADO | 2026-01-28 12:27:05
+CAMPING TORTEL | campingtortel@gmail.com | ENVIADO | 2026-01-28 12:27:07
+Centro Las Lengas | centro.laslengas@gmail.com | ENVIADO | 2026-01-28 12:27:10
+Camping BordeRio Villa Mañihuales | patytorreslanino@gmail.com | ENVIADO | 2026-01-28 12:27:12
+Agrocamping Saltos del Huemules | saltosdelhuemules@gmail.com | ENVIADO | 2026-01-28 12:27:15
+Camping Cerro Color | nilda.soto@hotmail.com | ENVIADO | 2026-01-28 12:27:17
+Camping Chabela | albertinahueitra@gmail.com | ENVIADO | 2026-01-28 12:27:20
+CAMPING EL PROGRESO | soto_barrales@hotmail.com | ENVIADO | 2026-01-28 12:27:22
+CAMPING EL SILENCIO | fogonelsilencioaysen@gmail.cl | ENVIADO | 2026-01-28 12:27:25
+CAMPING FUNDO LOS LAURELES | moldenhauer.paola@gmail.com | ENVIADO | 2026-01-28 12:27:28
+CAMPING GRAN ABUELO | turismo.patagonia@hotmail.com | ENVIADO | 2026-01-28 12:27:30
+Camping L Carretera Austral Km 116 Ruta 7 Norte | aseconvsr@gmail.com | ENVIADO | 2026-01-28 12:27:33
+CAMPING LA BRISA | calu_29176@hotmail.com | ENVIADO | 2026-01-28 12:27:35
+CAMPING LA NUTRIA | r.rojas.delpino@gmail.com | ENVIADO | 2026-01-28 12:27:38
+CAMPING LAS CASCADAS | fidelisacaballero@gmail.com | ENVIADO | 2026-01-28 12:27:41
+CAMPING LAS TORRES DEL SIMPSON | nachosrg@hotmail.com | ENVIADO | 2026-01-28 12:27:43
+Camping Onde Paulino | albasegovia57@gmail.com | ENVIADO | 2026-01-28 12:27:46
+Camping Tierra Paraíso | tierraparaisocamping@gmail.com | ENVIADO | 2026-01-28 12:27:48
+CAMPING TRONADOR | fundolosalamosmarilyn@gmail.com | ENVIADO | 2026-01-28 12:27:51
+CAMPING TURISMO MELIKINA | melikina_rio@hotmail.com | ENVIADO | 2026-01-28 12:27:54
+CENTRO ECO FAMILIAR LAGUNA ESMERALDA | kalinarouss@gmail.com | ENVIADO | 2026-01-28 12:27:56
+ECO CAMPING LERUN | turismo.lerun@gmail.com | ENVIADO | 2026-01-28 12:27:59
+El Caldero Patagon Reserva Nacional Rio Simpson | elcaldero401@gmail.com | ENVIADO | 2026-01-28 12:28:02
+Indomable Sur | ulloajaratomas@gmail.com | ENVIADO | 2026-01-28 12:28:04
+La productiva | silviavillanueva298@gmail.com | ENVIADO | 2026-01-28 12:28:07
+RANCHO TRES CRUCES | ingridh05@hotmail.com | ENVIADO | 2026-01-28 12:28:09
+TRES MANANTIALES CAMPING | varaneda1967@hotmail.com | ENVIADO | 2026-01-28 12:28:12
+Camping El Canto de Chucao | contacto@elcantodelchucao.cl | ENVIADO | 2026-01-28 12:28:15
+CAMPING LA PUNTILLA | rojasmartinezjorge@gmail.com | ENVIADO | 2026-01-28 12:28:17
+CAMPING LOS COPIHUES DE CASA BLANCA | mario-fierro@hotmail.com | ENVIADO | 2026-01-28 12:28:20
+Camping y Cabañas  Agua de la Piedra | aguadelapiedra12@gmail.com | ENVIADO | 2026-01-28 12:28:22
+AGROCAMPING EL VIEJO ROBLE | agroturismoelviejoroble@gmail.com | ENVIADO | 2026-01-28 12:28:25
+AGROCAMPING LOS LILES | agrocampinglosliles@gmail.com | ENVIADO | 2026-01-28 12:28:28
+CAMPING ARENA Y SOL | contacto@campingarenaysol.cl | ENVIADO | 2026-01-28 12:28:30
+Camping Aventura Camp | cabanadelbosque@huilohuilo.com | ENVIADO | 2026-01-28 12:28:33
+CAMPING CHAUQUEN | campingchauquen@gmail.com | ENVIADO | 2026-01-28 12:28:35
+CAMPING COÑARIPE | fresiadv@gmail.com | ENVIADO | 2026-01-28 12:28:38
+CAMPING CORDILLERA | reservascampingcordillera@gmail.com | ENVIADO | 2026-01-28 12:28:40
+CAMPING COSTANERA | gerda.delgado@gmail.com | ENVIADO | 2026-01-28 12:28:43
+CAMPING DANIA | campingdania@gmail.com | ENVIADO | 2026-01-28 12:28:46
+CAMPING DON AGUSTIN | campingdonagustin@yahoo.es | ENVIADO | 2026-01-28 12:28:48
+CAMPING DON MARIO | campingdonmario@yahoo.com | ENVIADO | 2026-01-28 12:28:51
+CAMPING EL ARROYO | aliciameragarcia@gmail.com | ENVIADO | 2026-01-28 12:28:53
+CAMPING EL FUERTE | camilaasenjoqueulo@gmail.com | ENVIADO | 2026-01-28 12:28:56
+Camping El Manzano | maria.romaz@gmail.com | ENVIADO | 2026-01-28 12:28:58
+Camping La Candelaria | yessica.llanquiman@solmec.cl | ENVIADO | 2026-01-28 12:29:01
+CAMPING LAS ARAUCARIAS | angelicatoroz@gmail.com | ENVIADO | 2026-01-28 12:29:03
+CAMPING LOS HUALLES | roxana_baq@hotmail.com | ENVIADO | 2026-01-28 12:29:06
+CAMPING MAQUEO | campingmaqueofutrono@gmail.com | ENVIADO | 2026-01-28 12:29:09
+Camping Nalcahue | turismonalcahuechile@gmail.com | ENVIADO | 2026-01-28 12:29:11
+CAMPING PEUMAYEN | cinthiakatherine.cartes@hotmail.com | ENVIADO | 2026-01-28 12:29:14
+CAMPING PLAYA PUCURA | ayenray@gmail.com | ENVIADO | 2026-01-28 12:29:17
+CAMPING PUNULAF | termaspunulaf@hotmail.com | ENVIADO | 2026-01-28 12:29:19
+CAMPING RENACER | avedecristal_70@hotmail.com | ENVIADO | 2026-01-28 12:29:22
+CAMPING RUCAHUE | oriedemann@surnet.cl | ENVIADO | 2026-01-28 12:29:25
+CAMPING SALTOS DEL NILAHUE | saltos.nilahue@gmail.com | ENVIADO | 2026-01-28 12:29:27
+JUAN DOMINGO | campinglascavernas@gmail.com | ENVIADO | 2026-01-28 12:29:30
+AGROCAMPING CUESTA DE ARENA | teolindadiaz1967@gmail.com | ENVIADO | 2026-01-28 12:29:32
+CAMPING BAHÍA COIQUE | camping@bahiacoique.cl | ENVIADO | 2026-01-28 12:29:35
+CAMPING CASA BLANCA | camping.casablanca@gmail.com | ENVIADO | 2026-01-28 12:29:37
+CAMPING FLOR DEL LAGO | margarita.ulloa.torres@hotmail.com | ENVIADO | 2026-01-28 12:29:40
+CAMPING LOS ALAMOS | campinglosalamos@outlook.com | ENVIADO | 2026-01-28 12:29:43
+CAMPING MARINITA | angelatfer01@educarchile.cl | ENVIADO | 2026-01-28 12:29:45
+CAMPING RIO FUY | yessi_brakant@hotmail.com | ENVIADO | 2026-01-28 12:29:48
+CAMPING VISTA HERMOSA | vistahermosamantilhue@gmail.com | ENVIADO | 2026-01-28 12:29:50
+La Escondida | silviaaquinoes@gmail.com | ENVIADO | 2026-01-28 12:29:53
+Camping Arenas del Nilahue | camping.arenasdelnilahue@gmail.com | ENVIADO | 2026-01-28 12:29:56
+CAMPING CALCURRUPE | quinchocalcurrupe@gmail.com | ENVIADO | 2026-01-28 12:29:58
+CAMPING CHANLELFU | armandoaltamirano63@gmail.com | ENVIADO | 2026-01-28 12:30:01
+Camping Don Jose | josealirotropa@gmail.com | ENVIADO | 2026-01-28 12:30:03
+CAMPING EL DESCANSO | campingeldescanso@gmail.com | ENVIADO | 2026-01-28 12:30:06
+Camping el Mirador | jorgeduhaldesoto@gmail.com | ENVIADO | 2026-01-28 12:30:09
+CAMPING EL VIAJERO | gloriapavezv@gmail.com | ENVIADO | 2026-01-28 12:30:11
+CAMPING LA CHECHY | adrianairurietavalverde@gmail.com | ENVIADO | 2026-01-28 12:30:14
+CAMPING LA ISLITA | campinglaislita@gmail.com | ENVIADO | 2026-01-28 12:30:16
+CAMPING LAS BANDURRIAS | ipc-valdivia@hotmail.com | ENVIADO | 2026-01-28 12:30:19
+Camping Los Arrayanes | nelsoneduardo.huequelef@gmail.com | ENVIADO | 2026-01-28 12:30:22
+Camping Los Arrayanes de Caunahue | anabasthi@gmail.com | ENVIADO | 2026-01-28 12:30:24
+CAMPING LOS COPIHUES | marisol.garrido.a@hotmail.com | ENVIADO | 2026-01-28 12:30:27
+Camping Melita | apucura@yahoo.com | ENVIADO | 2026-01-28 12:30:29
+CAMPING WECHUALMAY | emelinacaripan@gmail.com | ENVIADO | 2026-01-28 12:30:32
+ECO CAMPING Y RESTAURANTE LAGO PELLAIFA | claudiapir2011@yahoo.com | ENVIADO | 2026-01-28 12:30:35
+PATAGONIA BAY | gerencia@patagoniabay.cl | ENVIADO | 2026-01-28 12:30:37
+Picacho Adventures, Flywise Anglers | picachoadventure@gmail.com | ENVIADO | 2026-01-28 12:30:40
+Hacienda Tres Lagos | ventas@haciendatreslagos.cl | ENVIADO | 2026-01-28 12:30:43
+Magic Waters Patagonia | magicwaterspatagonia@gmail.com | ENVIADO | 2026-01-28 12:30:45
+PATAGONIA EXPEDITIONS CHILE SPA | israel@agtax.cl | ENVIADO | 2026-01-28 12:30:48
+POSADA QUEULAT | exploraqueulat@gmail.com | ENVIADO | 2026-01-28 12:30:50
+Reserva Elemental Melimoyu | esteban@reservaelemental.cl | ENVIADO | 2026-01-28 12:30:53
+CENTRO TURISTICO LOS ROBLES | turismolosrobles@gmail.com | ENVIADO | 2026-01-28 12:30:55
+Parque Ilihue | contacto@secretosdelsur.cl | ENVIADO | 2026-01-28 12:30:58
+Patagoniamawida | reservas@patagoniamawida.cl | ENVIADO | 2026-01-28 12:31:01
+REFUGIO BAHIA DEL INGLES SPA | jorge@bahiadelingles.cl | ENVIADO | 2026-01-28 12:31:03
+Complejo Turístico Isla Teja | islateja@islateja.com | ENVIADO | 2026-01-28 12:31:06
+Borgolafquen Cabañas Panguipulli | contacto@borgolafquen.com | ENVIADO | 2026-01-28 12:31:08
+DEPARTAMENTOS RUTAKAIKEN | reservas@rutakaiken.cl | ENVIADO | 2026-01-28 12:31:11
+CABAÑAS ,HOSTAL SAN SEBASTIAN | cabsansebastian@gmail.com | ENVIADO | 2026-01-28 12:31:13
+Cabañas de Montaña | damaryespinozam@gmail.com | ENVIADO | 2026-01-28 12:31:16
+DEPARTAMENTOS LOS VALDES | rvaldesv2000@yahoo.es | ENVIADO | 2026-01-28 12:31:19
+DEPARTAMENTOS TURISTICOS LOS CIPRECES | jarabar@hotmail.com | ENVIADO | 2026-01-28 12:31:21
+APARTHOME COSTAENRA 269 | aparthomecostaenra@gmail.com | ENVIADO | 2026-01-28 12:31:24
+DEPARTAMENTOS BACARIS | administracion@bacaris.cl | ENVIADO | 2026-01-28 12:31:26
+DEPARTAMENTOS TURISTICOS EL COLONO | elcolonoltda@gmail.com | ENVIADO | 2026-01-28 12:31:29
+casa negra | contacto@toritour.cl | ENVIADO | 2026-01-28 12:31:31
+aiken ayun departamentos | aikenayun@gmail.com | ENVIADO | 2026-01-28 12:31:34
+DEPARTAMENTO TURISTICO NARDIA | jlcastilla59@yahoo.com | ENVIADO | 2026-01-28 12:31:37
+HOTEL DI TORLASCHI | reservas@hotelditorlaschi.cl | ENVIADO | 2026-01-28 12:31:39
+CABAÑAS LOS CANELOS | loscanelos@wechuntu.cl | ENVIADO | 2026-01-28 12:31:42
+CLarriendos | departamentocentral.cl@gmail.com | ENVIADO | 2026-01-28 12:31:44
+DEPARTAMENTO LA POSADA DEL TURISTA | schana48@hotmail.com | ENVIADO | 2026-01-28 12:31:47
+DEPARTAMENTOS ISLA GRANDE | departamentosislagrande@gmail.com | ENVIADO | 2026-01-28 12:31:49
+DEPARTAMENTOS ISLA TEJA | caislateja1962@gmail.com | ENVIADO | 2026-01-28 12:31:52
+DEPARTAMENTOS TURÍSTICOS ARLENNE | arlenne00@hotmail.com | ENVIADO | 2026-01-28 12:31:55
+Departamentos Turisticos Du Lac | dulacfutrono@gmail.com | ENVIADO | 2026-01-28 12:31:57
+DEPARTAMENTOS TURISTICOS MI CASA | hostalmicasa_futrono@hotmail.com | ENVIADO | 2026-01-28 12:32:00
+DEPARTAMENTOS CAR LUIS | pf.ivan.asenjo@gmail.com | ENVIADO | 2026-01-28 12:32:02
+DEPARTAMENTOS TIO CARLOS | carlos.tejo.alvarado@gmail.com | ENVIADO | 2026-01-28 12:32:05
+DEPARTAMENTOS TURíSTICOS  LOS LAURELES | lhormazabal7@gmail.com | ENVIADO | 2026-01-28 12:32:07
+DEPARTAMENTOS TURISTICOS ENCANTO DEL RIO | sonia.turismo@hotmail.com | ENVIADO | 2026-01-28 12:32:10
+DEPARTAMENTOS TURÍSTICOS LOS ARRAYANES | puratichcecilia@gmail.com | ENVIADO | 2026-01-28 12:32:13
+DEPARTAMENTOS TURÍSTICOS MARTITA VARGAS | lmrebolledov@gmail.com | ENVIADO | 2026-01-28 12:32:15
+DEPARTAMENTOS TURISTICOS RÍO CATRICO | aparthotelriocatrico@gmail.com | ENVIADO | 2026-01-28 12:32:18
+EL TORREON DEL CALLE CALLE | licoreriaeltorreon@gmail.com | ENVIADO | 2026-01-28 12:32:20
+CENTRO CAMPESTRE MAVIDAHUE | info@mavidahue.cl | ENVIADO | 2026-01-28 12:32:23
+CASA DE CAMPO SEIS LAGUNAS | minerva.velasquez.cares@gmail.com | ENVIADO | 2026-01-28 12:32:26
+DARKA RESIDENCIAL | darkaresidencial@gmail.com | ENVIADO | 2026-01-28 12:32:28
+DOÑA MELINKA | islachonos.spa@gmail.com | ENVIADO | 2026-01-28 12:32:31
+DOÑA VIRMA | virma.tapera2760@gmail.com | ENVIADO | 2026-01-28 12:32:33
+HOSPEDAJE RESIDENCIAL ATENAS | sotoatenas@gmail.com | ENVIADO | 2026-01-28 12:32:36
+Los Regalones | roxanacaceresvidal@gmail.com | ENVIADO | 2026-01-28 12:32:39
+RESIDENCIAL  ANAIS | aiditacuevaschiguay@gmail.com | ENVIADO | 2026-01-28 12:32:41
+RESIDENCIAL BRISAS DEL SUR | brisasdelsurtortel@gmail.com | ENVIADO | 2026-01-28 12:32:44
+RESIDENCIAL CERO A CERO | ceroacero@gmail.com | ENVIADO | 2026-01-28 12:32:47
+RESIDENCIAL CORDILLERA | residencialcordilleralj@gmail.com | ENVIADO | 2026-01-28 12:32:49
+RESIDENCIAL DON JUANITO | residencialdonjuanito@hotmail.com | ENVIADO | 2026-01-28 12:32:52
+[LOCK] Lock liberado: G://Mi unidad//Personal//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+=== RESUMEN FINAL ===
+Inicio proceso: 2026-01-28 12:10:41
+Fin proceso: 2026-01-28 12:32:55
+Correctos (ENVIADO): 500
+Con error: 0
+Total procesados (OK+ERROR): 500
+Total enviados hoy (INI): 500/500 (2026-01-28)
+Archivo resultado planilla: BDMails_resultado.xlsx
+=== FIN ===

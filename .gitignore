@@ -1,0 +1,6 @@
+# Credenciales locales de Google OAuth
+credentials.json
+token.json
+
+# Archivos temporales de Microsoft Office
+~$*

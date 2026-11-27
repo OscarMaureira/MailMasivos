@@ -1,0 +1,178 @@
+=== LOG DE ENVÍOS MASIVOS (GMAIL API OAuth2) ===
+Inicio: 2026-02-05 09:18:15
+Planilla: BDMails.xlsx
+Remitente (alias): contacto@rpvconstrucciones.com
+HTML: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailBody.html
+OAuth credentials: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//credentials.json
+OAuth token: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//token.json
+Archivo conteo: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//config\countsMails.ini
+Máximo diario: 500
+Lock: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+Nombre Cliente | Correo | Estado | FechaHoraEnvio
+------------------------------------------------------------
+[LOCK] Lock adquirido: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+[INFO] Enviados hoy: 0/500. Restantes disponibles: 500.
+HOTEL ALTO DEL SOL CALAMA | recepcion.calama@hotelaltodelsol.com | ENVIADO | 2026-02-05 09:18:19
+HOTEL ATENAS | hotelatenas1961@hotmail.com | ENVIADO | 2026-02-05 09:18:22
+HOTEL AYELEN EXPRESS | reservas@ayelenhotelexpress.cl | ENVIADO | 2026-02-05 09:18:25
+Hotel Ckapin | herman.aguilera.cyt@gmail.com | ENVIADO | 2026-02-05 09:18:27
+Hotel Diego de Almagro Alto el Loa | gerencia-altoelloa@dahoteles.com | ENVIADO | 2026-02-05 09:18:30
+Hotel Diego de Almagro Calama | recepcion-cjc1@dahoteles.com | ENVIADO | 2026-02-05 09:18:32
+Hotel Diego de Almagro Calama Express | gerencia-calamaexpress@dahoteles.com | ENVIADO | 2026-02-05 09:18:35
+HOTEL DON ALFREDO | reservas@hoteldonalfredo.cl | ENVIADO | 2026-02-05 09:18:38
+HOTEL EL MIRADOR | contacto@hotelmirador.cl | ENVIADO | 2026-02-05 09:18:40
+HOTEL MINERO BY PARK | reservas@parkcalama.cl | ENVIADO | 2026-02-05 09:18:43
+Hotel Modular Express Calama | marcelo.puertas@modularexpress.cl | ENVIADO | 2026-02-05 09:18:45
+Hotel Noi Borde Loa | reservas@hotelbordeloa.cl | ENVIADO | 2026-02-05 09:18:48
+HOTEL OLIMPO | holimpo_@hotmail.com | ENVIADO | 2026-02-05 09:18:51
+Hotel Vicencio | hotel.vicencio@gmail.com | ENVIADO | 2026-02-05 09:18:53
+Kcamuria Muley | kcamuria_muley@yahoo.com | ENVIADO | 2026-02-05 09:18:56
+OASIS HOTEL | reservas@oasishotel.cl | ENVIADO | 2026-02-05 09:18:58
+Park Hotel Calama | reserva@parkcalama.cl | ENVIADO | 2026-02-05 09:19:01
+HOTEL PALERMO | info@hotelpalermocalama.cl | ENVIADO | 2026-02-05 09:19:04
+HOTEL PUNAKORA | punakora@punakora.tie.cl | ENVIADO | 2026-02-05 09:19:06
+Atankalama Hotel Boutique | atankalamahotelboutique@gmail.com | ENVIADO | 2026-02-05 09:19:09
+HOTEL QUITOR | reservas@hotelquitor.cl | ENVIADO | 2026-02-05 09:19:11
+Huaytiquina | huaytiquina2010@hotmail.com | ENVIADO | 2026-02-05 09:19:14
+SOL DEL DESIERTO | contacto@soldeldesierto.cl | ENVIADO | 2026-02-05 09:19:16
+APART HOTEL ASTORE | reservasapart@astore.cl | ENVIADO | 2026-02-05 09:19:19
+APART HOTEL BAHÍA | aparthotelbahia@gmail.com | ENVIADO | 2026-02-05 09:19:22
+APART HOTEL BAHIA CARACOLES | reservas@bahiacaracoles.cl | ENVIADO | 2026-02-05 09:19:24
+Apart Hotel Puerto Varas | reservas@aparthotelpuertovaras.cl | ENVIADO | 2026-02-05 09:19:27
+APART HOTEL RAPALLO | aparthotelrapallo@gmail.com | ENVIADO | 2026-02-05 09:19:29
+ECO APART ANTOFAGASTA | reservas@ecoapartantofagasta.cl | ENVIADO | 2026-02-05 09:19:32
+RQ Antofagasta | reservas@rq.cl | ENVIADO | 2026-02-05 09:19:34
+URBAN SUISTES | contacto@urbanapart.cl | ENVIADO | 2026-02-05 09:19:37
+APARTHORNITO | reservas@aparthornito.cl | ENVIADO | 2026-02-05 09:19:40
+EDIFICIO TEMPORA | clara.rios@astore.cl | ENVIADO | 2026-02-05 09:19:42
+KILLARY APART HOTEL | killaryaparthotel2023@gmail.com | ENVIADO | 2026-02-05 09:19:45
+Studio56 Antofagasta | reservas@studio56apart.cl | ENVIADO | 2026-02-05 09:19:47
+Cabañas Angol | angol.cabanas@gmail.com | ENVIADO | 2026-02-05 09:19:50
+CABAÑAS CALETA HUESO | contacto@caletahueso.cl | ENVIADO | 2026-02-05 09:19:53
+CASA DE HUESPEDES DE MACHUCA | comunidadmachuca2019@gmail.com | ENVIADO | 2026-02-05 09:19:55
+Centro Vacacional Hornitos | hornitos@cajalosandes.cl | ENVIADO | 2026-02-05 09:19:58
+Hostal Di Giorgio | consultas@residencialdgiorgio.cl | ENVIADO | 2026-02-05 09:20:00
+HOSPEDERÍA TALTAL | geraldo1810@gmail.com | ENVIADO | 2026-02-05 09:20:03
+HOSTAL DIXIE | dixie@dixie.cl | ENVIADO | 2026-02-05 09:20:05
+Hostal El Trebol | pedidos@eltrebolrestaurante.cl | ENVIADO | 2026-02-05 09:20:08
+RESIDENCIAL AMERICA | ireneortizrenteria3@gmail.com | ENVIADO | 2026-02-05 09:20:11
+Residencial Costa del Sol | hospedaje_costadelsol@hotmail.com | ENVIADO | 2026-02-05 09:20:13
+Alojamientos Dtitos | yeka.rivera@gmail.com | ENVIADO | 2026-02-05 09:20:16
+RESIDENCIAL COPIAPOA | karina_demoreno@hotmail.com | ENVIADO | 2026-02-05 09:20:18
+ALOJAMIENTO PICTOGRAFIA | nmoralesp@gmail.com | ENVIADO | 2026-02-05 09:20:21
+Pampaloja | cenpronovaltda@gmail.com | ENVIADO | 2026-02-05 09:20:23
+Residencial Atacama | administracion@carloshuertaycia.com | ENVIADO | 2026-02-05 09:20:26
+RESIDENCIAL PUERTO REMANSO | asesoriaefesurchile@gmail.com | ENVIADO | 2026-02-05 09:20:29
+Residencial San Marco | mabarros7@gmail.com | ENVIADO | 2026-02-05 09:20:31
+HOSTAL CRUZ DEL PACIFICO | contacto@hostalcruzdelpacifico.cl | ENVIADO | 2026-02-05 09:20:34
+HOSTAL EL CUERVO | elcuervo_ollague@hotmail.com | ENVIADO | 2026-02-05 09:20:36
+Hostal Aguas Calientes | hostalaguascalientestaltal@gmail.com | ENVIADO | 2026-02-05 09:20:39
+HOSTAL ANTOFAGASTA | reservas@hostalantofagasta.cl | ENVIADO | 2026-02-05 09:20:41
+HOSTAL ATAHUALPA | mabel.anza@gmail.com | ENVIADO | 2026-02-05 09:20:44
+Hostal Baquedano | reservas@residencialbaquedano.cl | ENVIADO | 2026-02-05 09:20:47
+HOSTAL CASA BLANCA | pensionafta@yahoo.com | ENVIADO | 2026-02-05 09:20:49
+HOSTAL EL REY | hostalelreymejillones@gmail.com | ENVIADO | 2026-02-05 09:20:52
+Hostal Iria | hostal.iria.antofagasta@gmail.com | ENVIADO | 2026-02-05 09:20:54
+HOSTAL LAS TRES A | angelita_r20@hotmail.com | ENVIADO | 2026-02-05 09:20:57
+HOSTAL PAY TAMBO | mphmoll@hotmail.com | ENVIADO | 2026-02-05 09:21:00
+HOSTAL QUEPAY | reservashostalquepay@gmail.com | ENVIADO | 2026-02-05 09:21:02
+HOSTAL SANTA EULALIA | hostalsantaeulalia@hotmail.com | ENVIADO | 2026-02-05 09:21:05
+HOSTAL TALINAY | m.liquitay@gmail.com | ENVIADO | 2026-02-05 09:21:07
+HOSTAL VALLE DE LA LUNA | geosol.antofagasta@gmail.com | ENVIADO | 2026-02-05 09:21:10
+Tucupita Hostal | alexmiranda.auditor@gmail.com | ENVIADO | 2026-02-05 09:21:12
+HOSTAL SAN JAVIER | sanjavier@vtr.net | ENVIADO | 2026-02-05 09:21:15
+Hostal Sucre | hotelsucre@gmail.com | ENVIADO | 2026-02-05 09:21:18
+HOTEL ANTA PACAY | cristian_sotoa@hotmail.com | ENVIADO | 2026-02-05 09:21:20
+Tocknar-Turi | hostaltocknarturi.saire@gmail.com | ENVIADO | 2026-02-05 09:21:23
+HOSTAL ALTOS DEL LASCAR TOCONAO | altos.del.lascar@gmail.com | ENVIADO | 2026-02-05 09:21:25
+Hostal Beatriz | inversionesbeatrizspa@gmail.com | ENVIADO | 2026-02-05 09:21:28
+HOSTAL ELIM | cbosco71@hotmail.com | ENVIADO | 2026-02-05 09:21:31
+Hostal Salar Alconcha | urreloelvira@gmail.com | ENVIADO | 2026-02-05 09:21:33
+PAPOSOINN HOSTEL | inmobiliariapaposo@gmail.com | ENVIADO | 2026-02-05 09:21:36
+HOSTERIA TALTAL | hosteriataltal1@gmail.com | ENVIADO | 2026-02-05 09:21:38
+Hostería Piedra Blanca | cafuenzalida@vtr.net | ENVIADO | 2026-02-05 09:21:41
+HOTEL SAN MARCOS | contacto@hotelsanmarcos.cl | ENVIADO | 2026-02-05 09:21:43
+Wyndham Garden Antofagasta Pettra | reservas@wyndhampettra.com | ENVIADO | 2026-02-05 09:21:46
+HOTEL IBIS ANTOFAGASTA | h6940-gm@accor.com | ENVIADO | 2026-02-05 09:21:49
+HOTEL TERRADO SUITES | reservasantofagasta@terrado.cl | ENVIADO | 2026-02-05 09:21:51
+NH Antofagasta | nhantofagasta@nh-hotels.com | ENVIADO | 2026-02-05 09:21:54
+Hotel Antofagasta | cpsilva@hotelantofagasta.cl | ENVIADO | 2026-02-05 09:21:56
+Alto del Sol Latorre | reservas.mejillones@hotelaltodelsol.com | ENVIADO | 2026-02-05 09:21:59
+Alto del Sol Plaza | reservas.plaza@hotelaltodelsol.com | ENVIADO | 2026-02-05 09:22:01
+H&H | hotelhyhmejillones@gmail.com | ENVIADO | 2026-02-05 09:22:04
+Hampton By Hilton | hampton.antofagasta@metro-op.com | ENVIADO | 2026-02-05 09:22:06
+HOTEL ALTOS DEL LOA | coordinador@hotelaltosdelloa.cl | ENVIADO | 2026-02-05 09:22:09
+HOTEL ANCLA INN | recepcion@anclainn.cl | ENVIADO | 2026-02-05 09:22:12
+HOTEL ARRECIFE | hotelarrecife@yahoo.es | ENVIADO | 2026-02-05 09:22:14
+HOTEL ARTELAR | contacto@hotelartelar.cl | ENVIADO | 2026-02-05 09:22:17
+HOTEL ASTORE | reservashotel@astore.cl | ENVIADO | 2026-02-05 09:22:19
+HOTEL ASTORE SUITES | astoresuites@astore.cl | ENVIADO | 2026-02-05 09:22:22
+Hotel Barrio 14 | reservas@hotelbarrio14.cl | ENVIADO | 2026-02-05 09:22:24
+Hotel Cactus | hotelcactus646@gmail.com | ENVIADO | 2026-02-05 09:22:27
+HOTEL CAPITANIA | hotelcapitania@herwal.cl | ENVIADO | 2026-02-05 09:22:29
+Hotel Casablanca | hotelcasablancataltal@gmail.com | ENVIADO | 2026-02-05 09:22:32
+HOTEL CHUNGARA | chungaratocopilla@hotmail.com | ENVIADO | 2026-02-05 09:22:35
+HOTEL COLON | colonantofagasta@gmail.com | ENVIADO | 2026-02-05 09:22:37
+HOTEL COSTA MARFIL | ventas@hotelcostamarfil.cl | ENVIADO | 2026-02-05 09:22:40
+Hotel Costa Marfil II | ventasbaquedano@hotelcostamarfil.cl | ENVIADO | 2026-02-05 09:22:42
+HOTEL COSTA PACIFICO EXPRESS | recepcion@hotelcostapacifico.cl | ENVIADO | 2026-02-05 09:22:45
+HOTEL DEL DESIERTO | recepcionhdd@enjoy.cl | ENVIADO | 2026-02-05 09:22:47
+HOTEL DIEGO DE ALMAGRO ANTOFAGASTA | eventos-anf1@dahoteles.com | ENVIADO | 2026-02-05 09:22:50
+Hotel Diego de Almagro Antofagasta Centro | reservas-anf2@dahoteles.com | ENVIADO | 2026-02-05 09:22:53
+HOTEL GALVARINO | contacto@hotelgalvarino.cl | ENVIADO | 2026-02-05 09:22:55
+Hotel Geotel | pablo.pinuer@ghlhoteles.com | ENVIADO | 2026-02-05 09:22:58
+HOTEL HOLIDAY INN | reservas@talbot.cl | ENVIADO | 2026-02-05 09:23:00
+HOTEL IQUIQUE | c.iquique@hotmail.com | ENVIADO | 2026-02-05 09:23:03
+Hotel LICANTAY | hotel@licantay.cl | ENVIADO | 2026-02-05 09:23:05
+HOTEL MARINA | reservas@hotelmarina.cl | ENVIADO | 2026-02-05 09:23:08
+HOTEL MARLUZ | hotelmarluz2011@hotmail.com | ENVIADO | 2026-02-05 09:23:10
+HOTEL MEJILLONES | reservas@hotelmejillones.cl | ENVIADO | 2026-02-05 09:23:13
+Hotel Mi Tampi | hotelmitampi@hotmail.com | ENVIADO | 2026-02-05 09:23:16
+Hotel Mingshen | hotelmingshen@gmail.com | ENVIADO | 2026-02-05 09:23:18
+HOTEL MIRAMAR | contacto@hotelmiramarmejillones.cl | ENVIADO | 2026-02-05 09:23:21
+Hotel Nikyasan | ignacio@nikyasan.com | ENVIADO | 2026-02-05 09:23:23
+Hotel Nuevo Desierto | contacto@nuevodesierto.cl | ENVIADO | 2026-02-05 09:23:26
+HOTEL OROZCO | hotelorozcoantofagasta@gmail.com | ENVIADO | 2026-02-05 09:23:28
+HOTEL PAOLA | reservasmaipu@hotelpaola.cl | ENVIADO | 2026-02-05 09:23:31
+HOTEL PAOLA | reservas@hotelpaola.cl | ENVIADO | 2026-02-05 09:23:34
+HOTEL PLAZA | marielaorostegui@hotmail.com | ENVIADO | 2026-02-05 09:23:36
+HOTEL PUERTO CALICHE | hotelpuertocaliche@gmail.com | ENVIADO | 2026-02-05 09:23:39
+Hotel Puerto Mayor | hotelpuertomayor2643@gmail.com | ENVIADO | 2026-02-05 09:23:41
+HOTEL ROCOMAR | hotelrocomar@hotmail.com | ENVIADO | 2026-02-05 09:23:44
+HOTEL SAN MARTIN | reservas@sanmartinhotel.cl | ENVIADO | 2026-02-05 09:23:46
+HOTEL SIMON | hotelsimon1@hotmail.cl | ENVIADO | 2026-02-05 09:23:49
+HOTEL SIMON II | hotelsimon2@hotmail.com | ENVIADO | 2026-02-05 09:23:52
+Hotel Spark Suites Antofagasta | operaciones.antofagasta@sparkhoteles.cl | ENVIADO | 2026-02-05 09:23:54
+HOTEL YAKANA | contacto@hotelykana.com | ENVIADO | 2026-02-05 09:23:57
+IBIS STYLES ANTOFAGASTA | pablo.pinuer@accor.com | ENVIADO | 2026-02-05 09:23:59
+MARSAL HOTEL | reservas@hotelmarsal.com | ENVIADO | 2026-02-05 09:24:02
+Nolana Hotel | nolana.hotel@gmail.com | ENVIADO | 2026-02-05 09:24:04
+PACIFIC SUITES I. TOCOPILLA | contacto@pacificsuites.cl | ENVIADO | 2026-02-05 09:24:07
+SAN JOSE | scontrerasy@gmail.com | ENVIADO | 2026-02-05 09:24:10
+ZIGAL HOTEL | reservas@zigal.cl | ENVIADO | 2026-02-05 09:24:12
+Hostal 1127 E.I.R.L. | contacto@hostal1127.cl | ENVIADO | 2026-02-05 09:24:15
+HOTEL 507 INN | sechegoy@hotmail.cl | ENVIADO | 2026-02-05 09:24:17
+HOTEL SAN MARTIN | hotelsanmartin_taltal@hotmail.com | ENVIADO | 2026-02-05 09:24:20
+Victoria Hotel | gerencia@victoria-hotel.cl | ENVIADO | 2026-02-05 09:24:22
+A&H alojamientos | hugouzqueda0@gmail.com | ENVIADO | 2026-02-05 09:24:25
+HOTEL ALTO DEL SOL COSTANERA | aolivera@hotelaltodelsol.com | ENVIADO | 2026-02-05 09:24:27
+Oasis del Desierto | hoteloasisdeldesierto@gmail.com | ENVIADO | 2026-02-05 09:24:30
+AGROCAMPING SAN JOSÉ | sanjoseagrocamping@gmail.com | ENVIADO | 2026-02-05 09:24:33
+CAMPING EL ARRAYÁN | campingelarrayan@gmail.com | ENVIADO | 2026-02-05 09:24:35
+CAMPING EL PROGRESO | campingelprogresosaltosdellaja@gmail.com | ENVIADO | 2026-02-05 09:24:38
+CAMPING LOS RADALES | campinglosradales@gmail.com | ENVIADO | 2026-02-05 09:24:40
+CAMPING TIO PEYO | pablo1414af@gmail.com | ENVIADO | 2026-02-05 09:24:43
+Refugio Silvestre | hola@refugiosilvestre.cl | ENVIADO | 2026-02-05 09:24:45
+HOSTERIA PELLINES | maria-vergara-veliz@hotmail.com | ENVIADO | 2026-02-05 09:24:48
+[LOCK] Lock liberado: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+=== RESUMEN FINAL ===
+Inicio proceso: 2026-02-05 09:18:15
+Fin proceso: 2026-02-05 09:24:51
+Correctos (ENVIADO): 152
+Con error: 0
+Total procesados (OK+ERROR): 152
+Total enviados hoy (INI): 152/500 (2026-02-05)
+Archivo resultado planilla: BDMails_resultado.xlsx
+=== FIN ===

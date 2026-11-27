@@ -1,0 +1,28 @@
+=== LOG DE ENVÍOS MASIVOS (GMAIL API OAuth2) ===
+Inicio: 2026-09-21 18:16:51
+Planilla: BDMails.xlsx
+Remitente (alias): contacto@rpvconstrucciones.com
+HTML: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailBody_calderas_092026.html
+OAuth credentials: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//credentials.json
+OAuth token: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//token.json
+Archivo conteo: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//config\countsMails.ini
+Máximo diario: 771
+Lock: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+Nombre Cliente | Correo | Estado | FechaHoraEnvio
+------------------------------------------------------------
+[LOCK] Lock adquirido: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+[INFO] Enviados hoy: 770/771. Restantes disponibles: 1.
+[WARN] El alias 'contacto@rpvconstrucciones.com' no aparece en Gmail 'Enviar correo como'. Agrega/verifica el alias en la cuenta y vuelve a ejecutar. Se enviará usando la cuenta autenticada.
+CENTRO TURISTICO LOS CHILCOS | oscar.maureira.galvez@gmail.com | ENVIADO | 2026-09-21 18:16:55
+[LOCK] Lock liberado: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+=== RESUMEN FINAL ===
+Inicio proceso: 2026-09-21 18:16:51
+Fin proceso: 2026-09-21 18:16:58
+Correctos (ENVIADO): 1
+Con error: 0
+Total procesados (OK+ERROR): 1
+Total enviados hoy (INI): 771/771 (2026-09-21)
+Archivo resultado planilla: BDMails_resultado.xlsx
+=== FIN ===

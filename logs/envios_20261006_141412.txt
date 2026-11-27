@@ -1,0 +1,29 @@
+=== LOG DE ENVÍOS MASIVOS (GMAIL API OAuth2) ===
+Inicio: 2026-10-06 14:14:12
+Planilla: BDMails.xlsx
+Remitente (alias): contacto@rpvconstrucciones.com
+HTML: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailBody_calderas_092026.html
+OAuth credentials: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//credentials.json
+OAuth token: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//token.json
+Archivo conteo: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//config\countsMails.ini
+Máximo diario: 1000
+Lock: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+Nombre Cliente | Correo | Estado | FechaHoraEnvio
+------------------------------------------------------------
+[LOCK] Lock adquirido: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+[INFO] Enviados hoy: 0/1000. Restantes disponibles: 1000.
+[WARN] El alias 'contacto@rpvconstrucciones.com' no aparece en Gmail 'Enviar correo como'. Agrega/verifica el alias en la cuenta y vuelve a ejecutar. Se enviará usando la cuenta autenticada.
+RPV | oscar.maureira.galvez@gmail.com | ENVIADO | 2026-10-06 14:14:16
+RPV | rpinochetv@rpvconstrucciones.com | ENVIADO | 2026-10-06 14:14:19
+[LOCK] Lock liberado: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+=== RESUMEN FINAL ===
+Inicio proceso: 2026-10-06 14:14:12
+Fin proceso: 2026-10-06 14:14:22
+Correctos (ENVIADO): 2
+Con error: 0
+Total procesados (OK+ERROR): 2
+Total enviados hoy (INI): 2/1000 (2026-10-06)
+Archivo resultado planilla: BDMails_resultado.xlsx
+=== FIN ===

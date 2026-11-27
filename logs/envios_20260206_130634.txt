@@ -1,0 +1,681 @@
+=== LOG DE ENVÍOS MASIVOS (GMAIL API OAuth2) ===
+Inicio: 2026-02-06 13:06:34
+Planilla: BDMails.xlsx
+Remitente (alias): contacto@rpvconstrucciones.com
+HTML: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailBody.html
+OAuth credentials: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//credentials.json
+OAuth token: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//token.json
+Archivo conteo: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//config\countsMails.ini
+Máximo diario: 660
+Lock: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+Nombre Cliente | Correo | Estado | FechaHoraEnvio
+------------------------------------------------------------
+[LOCK] Lock adquirido: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+[INFO] Enviados hoy: 0/660. Restantes disponibles: 660.
+HOSTEL 1760 | luisfuenzalidajazz@gmail.com | ENVIADO | 2026-02-06 13:06:39
+REFUGIO BIOTA MAULE | biotamaule.refugio@gmail.com | ENVIADO | 2026-02-06 13:06:42
+REFUGIO PARQUE GUAIQUIVILO | bienvenidos@parqueguaiquivilo.cl | ENVIADO | 2026-02-06 13:06:44
+ROBLERIA ADVENTURE | robleria.info@gmail.com | ENVIADO | 2026-02-06 13:06:47
+Centro Turístico Inalafken | contacto@turismoantilafken.cl | ENVIADO | 2026-02-06 13:06:49
+Hostel Jessica | gilbert.sepulveda.salazar@gmail.com | ENVIADO | 2026-02-06 13:06:52
+HOSTEL NELMAR | hostelnelmar2014@gmail.com | ENVIADO | 2026-02-06 13:06:55
+ALOJAMIENTO FAMILIAR REENCUENTRO | virginiayanez@gmail.com | ENVIADO | 2026-02-06 13:06:57
+B&B DOÑA ELVIRA | elvira.villagra.c@gmail.com | ENVIADO | 2026-02-06 13:07:00
+CASONA EL SAUCE B&B | contacto@casonaelsauce.cl | ENVIADO | 2026-02-06 13:07:02
+CASONA LAS CATALINAS | casonalascatalinas@gmail.com | ENVIADO | 2026-02-06 13:07:05
+SHAMBALA H.N | gloriashambalahn@gmail.com | ENVIADO | 2026-02-06 13:07:08
+TRALKA | tralkabandb@gmail.com | ENVIADO | 2026-02-06 13:07:10
+Azaleas B&B | contacto@azaleas.cl | ENVIADO | 2026-02-06 13:07:13
+HOSPEDAJE HUENCUECHO NORTE | contacto.huencuechorural@gmail.com | ENVIADO | 2026-02-06 13:07:16
+Restaurant plaza residencial | carlos.pincheirav@gmail.com | ENVIADO | 2026-02-06 13:07:18
+HOSPEDAJE EL ALERO CRIOLLO | elalerocriollo@gmail.com | ENVIADO | 2026-02-06 13:07:21
+Apart Hotel Doña Tatiana | reservastatiana@gmail.com | ENVIADO | 2026-02-06 13:07:23
+APART HOTEL FLORYNISA | contacto@florynisa.cl | ENVIADO | 2026-02-06 13:07:26
+APART HOTEL QUIMEY | inversiones.jusan@yahoo.com | ENVIADO | 2026-02-06 13:07:29
+CABAÑAS EL QUINCHO | elquinchopelluhue@yahoo.es | ENVIADO | 2026-02-06 13:07:31
+CABAÑAS EL PAISA | contlucy@hotmail.com | ENVIADO | 2026-02-06 13:07:34
+Cabañas buena vista Pelluhue | lesnayan@hotmail.com | ENVIADO | 2026-02-06 13:07:37
+Cabañas Lago Vichuquén | parquenativo@gmail.com | ENVIADO | 2026-02-06 13:07:39
+CABAÑAS MARIA ANTONIETA | mariaantonietacabanas@gmail.com | ENVIADO | 2026-02-06 13:07:42
+CABAÑAS VILLA VERDE | villaverde330@gmail.com | ENVIADO | 2026-02-06 13:07:44
+CENTRO TURISTICO SAN SEBASTIAN LOS HUALLES | complejosansebastian@gmail.com | ENVIADO | 2026-02-06 13:07:47
+ECOREFUGIO | info@ecorefugio.cl | ENVIADO | 2026-02-06 13:07:49
+Alojamiento Machicura | alojamientomachicura@gmail.com | ENVIADO | 2026-02-06 13:07:52
+CABAÑA LA CASCADA | cesarpatrix@gmail.com | ENVIADO | 2026-02-06 13:07:55
+Cabaña los Quillayes | roe.adas.11@gmail.com | ENVIADO | 2026-02-06 13:07:57
+CABAÑAS DOÑA LIDA | chupallarcabana@gmail.com | ENVIADO | 2026-02-06 13:08:00
+CABAÑAS ALBACORAS | cvelosoi@gmail.com | ENVIADO | 2026-02-06 13:08:02
+CABAÑAS ALTOANCOA | altoancoa@gmail.com | ENVIADO | 2026-02-06 13:08:05
+CABAÑAS ANDALIKAN | contacto@andalikan.com | ENVIADO | 2026-02-06 13:08:08
+Cabañas Casa blanca | mvidelaayala@gmail.com | ENVIADO | 2026-02-06 13:08:10
+CABAÑAS CIELI | contacto@cieli.cl | ENVIADO | 2026-02-06 13:08:13
+Cabañas Continental | calter.lubricentro@gmail.com | ENVIADO | 2026-02-06 13:08:15
+CABAÑAS DEL RIO | sebastian.h@hotmail.es | ENVIADO | 2026-02-06 13:08:18
+CABAÑAS DON BOSCO | cabanasdonbosco@gmail.com | ENVIADO | 2026-02-06 13:08:21
+CABAÑAS DON RICKY | ricardomaureirat@hotmail.com | ENVIADO | 2026-02-06 13:08:23
+CABAÑAS EL PEÑON | rossyfravegap@gmail.com | ENVIADO | 2026-02-06 13:08:26
+CABAÑAS EL RANCHO DEL TIO | ranchodeltio@gmail.com | ENVIADO | 2026-02-06 13:08:28
+Cabañas el tata | centrodeeventoseltata6@gmail.com | ENVIADO | 2026-02-06 13:08:31
+CABAÑAS JARDINES DEL MAR | c.jardinesdelmar@gmail.com | ENVIADO | 2026-02-06 13:08:34
+Cabañas la Casa del Gallo | osorzu1957@gmail.com | ENVIADO | 2026-02-06 13:08:36
+Cabañas La Montaña | canasherrera77@gmail.com | ENVIADO | 2026-02-06 13:08:39
+CABAÑAS LA PALMA | syc.lapalma@hotmail.com | ENVIADO | 2026-02-06 13:08:41
+CABAÑAS LA PESCA | patydiaz_flores@hotmail.com | ENVIADO | 2026-02-06 13:08:44
+Cabañas La Tatao | miguel.valladarescea@gmail.com | ENVIADO | 2026-02-06 13:08:47
+CABAÑAS LAGO COLBUN | igormundigo@gmail.com | ENVIADO | 2026-02-06 13:08:49
+CABAÑAS LAS PALMAS | laspalmasiloca@gmail.com | ENVIADO | 2026-02-06 13:08:52
+CABAÑAS LAS PAPAYAS | lapapaya@hotmail.com | ENVIADO | 2026-02-06 13:08:54
+CABAÑAS LAS ROCAS | adrianamoragadiaz@gmail.com | ENVIADO | 2026-02-06 13:08:57
+Cabañas Las terrazas de Rari | contacto@lasterrazasderari.cl | ENVIADO | 2026-02-06 13:08:59
+Cabañas Las Tinajas | tinajasdeiloca@gmail.com | ENVIADO | 2026-02-06 13:09:02
+CABAÑAS LAZCANO | lazcanoltda@hotmail.com | ENVIADO | 2026-02-06 13:09:05
+CABAÑAS LIBRA | pubrestaurantelibra@gmail.com | ENVIADO | 2026-02-06 13:09:07
+CABAÑAS LLAFKELEN | soledad.abaca@gmail.com | ENVIADO | 2026-02-06 13:09:10
+Cabañas Los Troncos de Vilches | lostroncosdevilches@gmail.com | ENVIADO | 2026-02-06 13:09:12
+Cabañas Manantial Siete Tazas | contacto@manantialsietetazas.cl | ENVIADO | 2026-02-06 13:09:15
+CABAÑAS MAR DE DUAO | mardeduao@gmail.com | ENVIADO | 2026-02-06 13:09:18
+CABAÑAS MARINA DEL LAGO COLBÚN | info@marinadellago.cl | ENVIADO | 2026-02-06 13:09:20
+CABAÑAS MEDITERRANEO | teresasofia_333@hotmail.com | ENVIADO | 2026-02-06 13:09:23
+Cabañas Místicas | cabanasmisticas@gmail.com | ENVIADO | 2026-02-06 13:09:25
+CABAÑAS MONTSERRAT | mbr.albornoz@gmail.com | ENVIADO | 2026-02-06 13:09:28
+CABAÑAS NUEVA ESPERANZA | ximena5917@hotmail.com | ENVIADO | 2026-02-06 13:09:30
+CABAÑAS PARADOR DEL ÁGUILA | mariaelenaaguirres@gmail.com | ENVIADO | 2026-02-06 13:09:33
+cabañas Pekyblue | smatuspizani@gmail.com | ENVIADO | 2026-02-06 13:09:36
+CABAÑAS PEUÑOMAR | contacto@peunomar.cl | ENVIADO | 2026-02-06 13:09:38
+Cabañas Remanso La Puntilla | remansodelapuntilla@hotmail.com | ENVIADO | 2026-02-06 13:09:41
+CABAÑAS RUKAS LICANTÉN | cabanaslicanten@hotmail.cl | ENVIADO | 2026-02-06 13:09:43
+CABAÑAS SANDY POINT | deptopelluhue@gmail.com | ENVIADO | 2026-02-06 13:09:46
+CABAÑAS SANTA MARTA | edunavnav@hotmail.com | ENVIADO | 2026-02-06 13:09:49
+CABAÑAS SANTELICES | rsantelices@gmail.com | ENVIADO | 2026-02-06 13:09:51
+CABAÑAS TRAYEN ILOCA | xsilva@trayenpropiedades.cl | ENVIADO | 2026-02-06 13:09:54
+Cabañas Villa María Curanipe | oparrarios@gmail.com | ENVIADO | 2026-02-06 13:09:56
+CABAÑAS Y CABALGATAS DON PEPE | ccdonpepe@gmail.com | ENVIADO | 2026-02-06 13:09:59
+Centro de esparcimiento y recreación Poliken | mariacarolina.aldunateclark@gmail.com | ENVIADO | 2026-02-06 13:10:02
+Complejo Turistico Rayen | fvlcontador@gmail.com | ENVIADO | 2026-02-06 13:10:04
+El Refugio de Pejerrey Cabañas | carmengloriag@hotmail.com | ENVIADO | 2026-02-06 13:10:07
+KOMUTUN SPA99 | casa.komutun@gmail.com | ENVIADO | 2026-02-06 13:10:09
+LOMAS DE SOL PELLUHUE | jaimeytere@gmail.com | ENVIADO | 2026-02-06 13:10:12
+Riberas del Achibueno centro turistico | jlavin6581@gmail.com | ENVIADO | 2026-02-06 13:10:14
+RIVERA DEL MAULE | riveradelmaule@gmail.com | ENVIADO | 2026-02-06 13:10:17
+Cabañas Jardines de Quivolgo | cjardinesdequivolgo@gmail.com | ENVIADO | 2026-02-06 13:10:20
+Vichuquén Lodge y Marina | vichulodge@gmail.com | ENVIADO | 2026-02-06 13:10:22
+CABAÑAS DEL CERRO | danielleivaletelier@hotmail.com | ENVIADO | 2026-02-06 13:10:25
+CABAÑAS RANCURA | casasrancura@hotmail.com | ENVIADO | 2026-02-06 13:10:27
+CABAÑAS SOL NACIENTE | kattysanmartinmartinez@gmail.com | ENVIADO | 2026-02-06 13:10:30
+CABAÑAS TIO OMAR | miriamsj@gmail.com | ENVIADO | 2026-02-06 13:10:33
+complejo turistico llenquen | llenquen@gmail.com | ENVIADO | 2026-02-06 13:10:35
+Posada Paso Nevado | posadapasonevado@gmail.com | ENVIADO | 2026-02-06 13:10:38
+TURISMO ENTRE SANTOS | turismoentresantos@gmail.com | ENVIADO | 2026-02-06 13:10:40
+CABAÑAS DON RENE | cgandrade64@hotmail.com | ENVIADO | 2026-02-06 13:10:43
+cabañas iloca duao | teresadelunares@gmail.com | ENVIADO | 2026-02-06 13:10:46
+CABAÑAS MAC-ALENATY SPA | rosaaravena2108@gmail.com | ENVIADO | 2026-02-06 13:10:48
+Camping Las Torcacitas | jescoba08@gmail.com | ENVIADO | 2026-02-06 13:10:51
+El Bagual | complejoelbagual@gmail.com | ENVIADO | 2026-02-06 13:10:53
+CABAÑAS EL NATIVO | pilarberendsen@gmail.com | ENVIADO | 2026-02-06 13:10:56
+Cabañas Rancho Mujica | alfonso.mujica.scheel@gmail.com | ENVIADO | 2026-02-06 13:10:58
+CABAÑAS RINCON DEL LAGO | evefermuz@gmail.com | ENVIADO | 2026-02-06 13:11:01
+CABAÑAS TURISMO CURALEMU | curalemu@gmail.com | ENVIADO | 2026-02-06 13:11:04
+CABAÑAS WIRKALEUFU | contacto.claudiaeventos@gmail.com | ENVIADO | 2026-02-06 13:11:06
+TURISMO DON AMBROSIO | turismo.donambrosio@gmail.com | ENVIADO | 2026-02-06 13:11:09
+CABAÑAS PARQUE SALTO DEL LAJA | saltodellaja@saltodellajachile.cl | ENVIADO | 2026-02-06 13:11:11
+CABAÑAS VISTA AL LAGO | b.cespedp@gmail.com | ENVIADO | 2026-02-06 13:11:14
+Cabañas Nelkewue | gasparfuentesh@gmail.com | ENVIADO | 2026-02-06 13:11:17
+ANTUCALHUE MOUNTAIN RESORT | contacto@antucalhue.cl | ENVIADO | 2026-02-06 13:11:19
+CABAÑAS CHAN CHAN | carlosmarfil@gmail.com | ENVIADO | 2026-02-06 13:11:22
+CABAÑAS DON GERMÁN | germanmtg@gmail.com | ENVIADO | 2026-02-06 13:11:24
+CABAÑAS LAS VIOLETAS DEL SUR | marianelarodriguezvenegas@gmail.com | ENVIADO | 2026-02-06 13:11:27
+CABAÑAS MI CASA | fresbravo@gmail.com | ENVIADO | 2026-02-06 13:11:30
+CABAÑAS PANAMERICANO | panacano1@gmail.com | ENVIADO | 2026-02-06 13:11:32
+CABAÑAS ALTO LOS BAGRES | cabanaslosbagres@gmail.com | ENVIADO | 2026-02-06 13:11:35
+Cabañas Antiquitral Sur | antiquitralsur@gmail.com | ENVIADO | 2026-02-06 13:11:37
+CABAÑAS BAHIA DE COLIUMO | y_magdalena@hotmail.com | ENVIADO | 2026-02-06 13:11:40
+Cabañas Benavides | cabanasbenavideslebu@gmail.com | ENVIADO | 2026-02-06 13:11:42
+CABAÑAS BORDEMAR TOME | fhenriquez@multitiendassayeh.cl | ENVIADO | 2026-02-06 13:11:45
+CABAÑAS CAMINO DEL SUR | cabanascaminodelsur@hotmail.com | ENVIADO | 2026-02-06 13:11:48
+cabañas chivilingo | nayadefloresvalle@gmail.com | ENVIADO | 2026-02-06 13:11:50
+CABAÑAS COSTA MAR | joarsadi@gmail.com | ENVIADO | 2026-02-06 13:11:53
+CABAÑAS DON ÁNGEL | angelsaltodellaja@gmail.com | ENVIADO | 2026-02-06 13:11:56
+Cabañas el Canelo de Saltos del Laja | miriamsepulveda04@gmail.com | ENVIADO | 2026-02-06 13:11:58
+CABAÑAS EL MAITÉN | claudiomelo77@gmail.com | ENVIADO | 2026-02-06 13:12:01
+CABAÑAS EL MANZANITO | rfernandezcerro@gmail.com | ENVIADO | 2026-02-06 13:12:03
+CABAÑAS EL MIRADOR | elmiradordichato@gmail.com | ENVIADO | 2026-02-06 13:12:06
+CABAÑAS EL MIRADOR DE RIO CLARO | loretomarin9920@gmail.com | ENVIADO | 2026-02-06 13:12:09
+CABAÑAS EL PEDREGAL CONTULMO | elpedregalcontulmo@yahoo.com | ENVIADO | 2026-02-06 13:12:11
+CABAÑAS EL RINCÓN DEL MIRADOR | elmiradordelsalto@gmail.com | ENVIADO | 2026-02-06 13:12:14
+CABAÑAS EL SAUCE | elsaucequidico@gmail.com | ENVIADO | 2026-02-06 13:12:16
+CABAÑAS ENTRE CIPRECES | severoandreshernandezalarcon@gmail.com | ENVIADO | 2026-02-06 13:12:19
+CABAÑAS ESTACION CURANILAHUE | cabanasestacioncuranilahue@gmail.com | ENVIADO | 2026-02-06 13:12:21
+CABAÑAS GRANDON | cabanasgrandon.saltosdellaja@gmail.com | ENVIADO | 2026-02-06 13:12:24
+CABAÑAS HUERTOS DE MONTENEGRO | olobosster@gmail.com | ENVIADO | 2026-02-06 13:12:27
+Cabañas Jardín Salto del Laja | prismercado@gmail.com | ENVIADO | 2026-02-06 13:12:29
+CABAÑAS LA BARCAZA | maxu_590@hotmail.com | ENVIADO | 2026-02-06 13:12:32
+CABAÑAS LA CHINITA | lachinitasaltosdellaja@gmail.com | ENVIADO | 2026-02-06 13:12:34
+CABAÑAS LA CHINITA, SALTOS DEL LAJA | migueljarav@hotmail.com | ENVIADO | 2026-02-06 13:12:37
+CABAÑAS LAS ARAUCARIAS DEL LAGO | araucariasdellago@gmail.com | ENVIADO | 2026-02-06 13:12:40
+CABAÑAS LAS CORRIENTES | consultas@cabanasaltosdellaja.cl | ENVIADO | 2026-02-06 13:12:42
+CABAÑAS LAS ROSAS | balsypinillas@hotmail.com | ENVIADO | 2026-02-06 13:12:45
+CABAÑAS LAS VERTIENTES | laxteos@hotmail.com | ENVIADO | 2026-02-06 13:12:47
+Cabañas Las Vertientes | enriquebriones@hotmail.cl | ENVIADO | 2026-02-06 13:12:50
+Cabañas Las Victorias | esilvav@hotmail.cl | ENVIADO | 2026-02-06 13:12:53
+Cabañas Leylita | adelitahernandez@hotmail.es | ENVIADO | 2026-02-06 13:12:55
+CABAÑAS LITRIL | mparedes@udd.cl | ENVIADO | 2026-02-06 13:12:58
+CABAÑAS LOS COIHUES | campingloscoigues@gmail.com | ENVIADO | 2026-02-06 13:13:00
+CABAÑAS LOS NOTROS | miguelsaezm@yahoo.es | ENVIADO | 2026-02-06 13:13:03
+CABAÑAS LUCANTO | info@lucantodichato.com | ENVIADO | 2026-02-06 13:13:06
+CABAÑAS MAPULHUE | cabanasmupulhue6@gmail.com | ENVIADO | 2026-02-06 13:13:08
+CABAÑAS MARINA DEL SUR | c.marinadelsur@hotmail.com | ENVIADO | 2026-02-06 13:13:11
+CABAÑAS MELIPAL | lmanzom@gmail.com | ENVIADO | 2026-02-06 13:13:13
+Cabañas Nehuen Antü | pabla.tobar@gmail.com | ENVIADO | 2026-02-06 13:13:16
+CABAÑAS PALO ALTO | joeltapiab@gmail.com | ENVIADO | 2026-02-06 13:13:18
+Cabañas Peumayen | aampuero@mahuidaltda.cl | ENVIADO | 2026-02-06 13:13:21
+CABAÑAS PICHI TRAYEN | liliana.medinacuevas@gmail.com | ENVIADO | 2026-02-06 13:13:23
+CABAÑAS PURO CAMPO | pvenegas2709@gmail.com | ENVIADO | 2026-02-06 13:13:26
+CABAÑAS QUELLAITUN | fojedacha@gmail.com | ENVIADO | 2026-02-06 13:13:28
+Cabañas Rancho Las Araucarias de Tinajón | rancholasaraucarias@gmail.com | ENVIADO | 2026-02-06 13:13:31
+CABAÑAS RAPA | cabanasrapa@gmail.com | ENVIADO | 2026-02-06 13:13:34
+Cabañas Rayenko | juanavilunir1@gmail.com | ENVIADO | 2026-02-06 13:13:36
+CABAÑAS RUCALHUE, SALTOS DEL LAJA | turismorucalhue@gmail.com | ENVIADO | 2026-02-06 13:13:39
+CABAÑAS RÜY KÜN | contacto@turismoruykun.cl | ENVIADO | 2026-02-06 13:13:41
+CABAÑAS SAN LUIS | cabaniassanluis@gmail.com | ENVIADO | 2026-02-06 13:13:44
+CABAÑAS SAN PEDRO DE LA PAZ | dpadilla@csac.cl | ENVIADO | 2026-02-06 13:13:46
+CABAÑAS SANTA SOFIA | edgardo_pizani@hotmail.com | ENVIADO | 2026-02-06 13:13:49
+CABAÑAS TERRAZAS DE LANALHUE | elisa.salazarm@gmail.com | ENVIADO | 2026-02-06 13:13:52
+CABAÑAS TIRUA SUR | vigacomi@gmail.com | ENVIADO | 2026-02-06 13:13:54
+CABAÑAS VALLE HERMOSO | tatyanaferrada@gmail.com | ENVIADO | 2026-02-06 13:13:57
+CABAÑAS VILLA LANALHUE | cnnessrallah@gmail.com | ENVIADO | 2026-02-06 13:13:59
+CABAÑAS VILLA RIVAS | elinitafierro@gmail.com | ENVIADO | 2026-02-06 13:14:02
+CABAÑAS VISTA HERMOSA | vistahermosaquidico@hotmail.com | ENVIADO | 2026-02-06 13:14:05
+CABAÑAS VISTA RIO | contacto@vista-rio.cl | ENVIADO | 2026-02-06 13:14:08
+Casas Selman | antonioselman@tie.cl | ENVIADO | 2026-02-06 13:14:10
+Centro recreativo los aromos | mabava2014@gmail.com | ENVIADO | 2026-02-06 13:14:13
+FAS | fasdichato@gmail.com | ENVIADO | 2026-02-06 13:14:15
+la cabaña del cordero | delcorderolacabana@gmail.com | ENVIADO | 2026-02-06 13:14:18
+Ruka Kimün | mirjucara@gmail.com | ENVIADO | 2026-02-06 13:14:20
+Tercer Tiempo | cristianastorgayumbel@gmail.com | ENVIADO | 2026-02-06 13:14:23
+TURISMO ELICURA | cheuquelao@gmail.com | ENVIADO | 2026-02-06 13:14:26
+TURISMO HUILLINCO | reservas@turismohuillinco.cl | ENVIADO | 2026-02-06 13:14:28
+Turismo Roma | novoa_rodemil@yahoo.cl | ENVIADO | 2026-02-06 13:14:31
+Achibueno Camping Los Tres Antonios | p.cerda.m1@gmail.com | ENVIADO | 2026-02-06 13:14:33
+CAMPING EL RECODO | turismoelrecodo@gmail.com | ENVIADO | 2026-02-06 13:14:36
+CAMPING LOS GALPONES | campingalpones@hotmail.com | ENVIADO | 2026-02-06 13:14:38
+Camping Aguas Cálidas | camping.aguascalidas@gmail.com | ENVIADO | 2026-02-06 13:14:41
+CAMPING EL PEÑON | rossyfravegop@gmail.com | ENVIADO | 2026-02-06 13:14:44
+CAMPING EL PUENTE | campingelpuente2012@gmail.com | ENVIADO | 2026-02-06 13:14:46
+Camping Isla del Bajo | parv.andrea.campos@gmail.com | ENVIADO | 2026-02-06 13:14:49
+CAMPING LA JOC | lajoc@gmail.com | ENVIADO | 2026-02-06 13:14:52
+CAMPING LAS ISLAS | dablee01@yahoo.es | ENVIADO | 2026-02-06 13:14:54
+CAMPING LAS LAJAS | contacto@fundacionbetania.cl | ENVIADO | 2026-02-06 13:14:57
+CAMPING LAS LUCIERNAGAS | luciernagascamping@gmail.com | ENVIADO | 2026-02-06 13:14:59
+CAMPING LAS VERTIENTES | g.barrientos.ven@gmail.com | ENVIADO | 2026-02-06 13:15:02
+Camping Los Castaños | campingloscastanos2016@gmail.com | ENVIADO | 2026-02-06 13:15:04
+Camping Los Nogales | angela_insu@hotmail.com | ENVIADO | 2026-02-06 13:15:07
+CAMPING LOS PAPAYOS | campinglospapayos@gmail.com | ENVIADO | 2026-02-06 13:15:09
+CAMPING LOS PEUMOS | lagosaranguiz@yahoo.com | ENVIADO | 2026-02-06 13:15:12
+Camping Mora | camping.morasa@gmail.com | ENVIADO | 2026-02-06 13:15:15
+CAMPING RAIGUEN | camping.raiguen@administrativo.com | ENVIADO | 2026-02-06 13:15:17
+Camping Raúl Mora | javieramartinez.martinez@hotmail.com | ENVIADO | 2026-02-06 13:15:20
+CAMPING SANTA BÁRBARA | santabarbaracamping@gmail.com | ENVIADO | 2026-02-06 13:15:23
+CAMPING SUEÑO DE VERANO | campingiloca@gmail.com | ENVIADO | 2026-02-06 13:15:25
+CAMPING TRAPICHE SAN MANUEL | patricioherreragalaz@gmail.com | ENVIADO | 2026-02-06 13:15:28
+CAMPING TRES PALOS | matiasseptima@hotmail.com | ENVIADO | 2026-02-06 13:15:30
+CAMPING VICHUQUEN | campingvichuquen@yahoo.es | ENVIADO | 2026-02-06 13:15:33
+El Refugio de Pejerrey Camping | carmengloria@hotmail.com | ENVIADO | 2026-02-06 13:15:35
+LA POZA DE PANIMAVIDA | lapozapanimavida@gmail.com | ENVIADO | 2026-02-06 13:15:38
+Radal 7 Tazas | turismoradal7tazas@gmail.com | ENVIADO | 2026-02-06 13:15:41
+Sirenazo Camping | sirenazohostal@gmail.com | ENVIADO | 2026-02-06 13:15:43
+CAMPING INTERNACIONAL MARINA COLBUN | reservas@lagocolbun.cl | ENVIADO | 2026-02-06 13:15:46
+CAMPING Y CABAÑAS VISTA HERMOSA | info@campingvistahermosa.cl | ENVIADO | 2026-02-06 13:15:48
+CAMPING ZONA FRIA | carloslabraj@zonafria.net | ENVIADO | 2026-02-06 13:15:51
+Camping Tricahues | campingrefugiotricahue@gmail.com | ENVIADO | 2026-02-06 13:15:54
+Nabo Camp | contacto@nabocamp.cl | ENVIADO | 2026-02-06 13:15:56
+Vado Azul | campingvadoazul@gmail.com | ENVIADO | 2026-02-06 13:15:59
+Camping Quinta El Durazno | quintaturistica.ldp@gmail.com | ENVIADO | 2026-02-06 13:16:01
+Camping Rocas Basalticas | ehernandez@valdokko.com | ENVIADO | 2026-02-06 13:16:04
+Camping y Refugios Jemaresdagu | jemaresdagu.camping@gmail.com | ENVIADO | 2026-02-06 13:16:06
+Kurü | kurucamping@gmail.com | ENVIADO | 2026-02-06 13:16:09
+CAMPING TROMPELHUENO DE QUILACO | emilio.matamala.1987@gmail.com | ENVIADO | 2026-02-06 13:16:12
+CAMPING LA PATAGUA DE LO NIEVE | pozosrs@gmail.com | ENVIADO | 2026-02-06 13:16:14
+CAMPING FUENTE DE AGUA | campingfuentedeagua@gmail.com | ENVIADO | 2026-02-06 13:16:17
+CAMPING LA PATAGUA DE LO NIEVE | turismoangeloapeleo@gmail.com | ENVIADO | 2026-02-06 13:16:20
+Agroturismo Entre Bosques | entrebosques.tome@gmail.com | ENVIADO | 2026-02-06 13:16:22
+CAMPING EL ENCANTO | nitzis@hotmail.com | ENVIADO | 2026-02-06 13:16:25
+CAMPING LOS AROMOS | xelox_1986@hotmail.com | ENVIADO | 2026-02-06 13:16:27
+Camping Puente Cupaño | ramirezalvialemilia@gmail.com | ENVIADO | 2026-02-06 13:16:30
+AGROCAMPING BELLAVISTA | campingbellavista@gmail.com | ENVIADO | 2026-02-06 13:16:32
+AGROCAMPING EL ENCANTO AGRESTE | encantoagreste@gmail.com | ENVIADO | 2026-02-06 13:16:35
+Agroturismo Pemulemu | pemulemuspa@gmail.com | ENVIADO | 2026-02-06 13:16:38
+CAMPING  SANTA ADELA | proyectoscampingaguada@gmail.com | ENVIADO | 2026-02-06 13:16:40
+CAMPING AGUAS VERDES | marianabarramontoya@gmail.com | ENVIADO | 2026-02-06 13:16:43
+Camping conumo | valenz.natalia00@gmail.com | ENVIADO | 2026-02-06 13:16:45
+CAMPING DONDE JOAQUIN | joaquinreneescobar@gmail.com | ENVIADO | 2026-02-06 13:16:48
+CAMPING EL CORRALITO | lauriemili@hotmail.com | ENVIADO | 2026-02-06 13:16:50
+CAMPING EL GIRASOL | elgirasol.saltosdellaja@gmail.com | ENVIADO | 2026-02-06 13:16:53
+CAMPING EL RINCONCITO | campingelrinconcito@hotmail.com | ENVIADO | 2026-02-06 13:16:56
+CAMPING EL TUNEL | campingeltunel@gmail.com | ENVIADO | 2026-02-06 13:16:58
+CAMPING HUEQUECURA | campinghuequecura@gmail.com | ENVIADO | 2026-02-06 13:17:01
+CAMPING LA MARAVILLA | elcirabravo.cartez@gmail.com | ENVIADO | 2026-02-06 13:17:03
+Camping Las Rocas de Pitrilon | camping.lasrocaspitrilon@gmail.com | ENVIADO | 2026-02-06 13:17:06
+CAMPING LAS VERTIENTES | lasvertientessaltodellaja@gmail.com | ENVIADO | 2026-02-06 13:17:08
+CAMPING LOS ARRAYANES | camping_losarrayanes@hotmail.com | ENVIADO | 2026-02-06 13:17:11
+CAMPING LOS COIHUES | loscoihuescamping@hotmail.com | ENVIADO | 2026-02-06 13:17:14
+CAMPING LOS CRUCEROS | luisaravena548@gmail.com | ENVIADO | 2026-02-06 13:17:16
+CAMPING LOS LAGOS  - SALTOS DEL LAJA | campingloslagos@gmail.com | ENVIADO | 2026-02-06 13:17:19
+Camping Los Túneles | miriamsepulvedagajardo@gmail.com | ENVIADO | 2026-02-06 13:17:21
+CAMPING PARAGUAY | campingparaguay.saltosdellaja@gmail.com | ENVIADO | 2026-02-06 13:17:24
+Camping Pitrilon | camping.pitrilon@gmail.com | ENVIADO | 2026-02-06 13:17:27
+CAMPING PUERTO EL CISNE | marisolthiele371@gmail.com | ENVIADO | 2026-02-06 13:17:29
+CAMPING RAYENCO | rucacultural@gmail.com | ENVIADO | 2026-02-06 13:17:32
+CAMPING RIO BUENO | gloriacidr@gmail.com | ENVIADO | 2026-02-06 13:17:34
+CAMPING RÍO LAJA | campingriolaja@gmail.com | ENVIADO | 2026-02-06 13:17:37
+CAMPING SAN ENRIQUE | c.salazar1954@gmail.com | ENVIADO | 2026-02-06 13:17:39
+CAMPING SANTA ROSA | campingsantarosa.saltosdellaja@gmail.com | ENVIADO | 2026-02-06 13:17:42
+CAMPING TIO WILLY | josemanuelpb21@hotmail.com | ENVIADO | 2026-02-06 13:17:45
+CAMPING VALLE LINDO | karla.gatica@gmail.com | ENVIADO | 2026-02-06 13:17:47
+COMPLEJO TURISTICO TROMPELHUENO | ctrompelhueno@gmail.com | ENVIADO | 2026-02-06 13:17:50
+Huequecura Explorer | mariadolores@huequecuraexplorer.cl | ENVIADO | 2026-02-06 13:17:52
+CAMPING LLANO VERDE | yanetbeltrane@hotmail.com | ENVIADO | 2026-02-06 13:17:55
+CAMPING PEREZOSO | inversol@gmail.com | ENVIADO | 2026-02-06 13:17:57
+CAMPING RÍO RUCUE | camping.rucue@hotmail.es | ENVIADO | 2026-02-06 13:18:00
+CAMPING LOMAS DEL RIO LIA | bernadobenitezb@gmail.com | ENVIADO | 2026-02-06 13:18:03
+CAMPING LOS ALAMOS | campinglosalamos3@gmail.com | ENVIADO | 2026-02-06 13:18:06
+CAMPING NAHUELBUTA | camping.nahuelbuta@live.com | ENVIADO | 2026-02-06 13:18:08
+CAMPING PLAYA BLANCA | raimancamilo7@gmail.com | ENVIADO | 2026-02-06 13:18:11
+CAMPING PLAYA CALIBORO | playacaliboro@gmail.com | ENVIADO | 2026-02-06 13:18:13
+CAMPING PUERTAS AL SUR | ramirobastiascornely@gmail.com | ENVIADO | 2026-02-06 13:18:16
+CAMPING TREN TREN | jreinao@yahoo.es | ENVIADO | 2026-02-06 13:18:19
+El Maiten | paulina.ester.g@gmail.com | ENVIADO | 2026-02-06 13:18:21
+CAMPING DIGUIN MAPU | juanhuenchucancurriao@gmail.com | ENVIADO | 2026-02-06 13:18:24
+CAMPING LA FAMILIA | irmitaescobar788@gmail.com | ENVIADO | 2026-02-06 13:18:26
+EL  PINO | monicadiazcif@gmail.com | ENVIADO | 2026-02-06 13:18:29
+TABONKO | daniela@tabonko.cl | ENVIADO | 2026-02-06 13:18:31
+ACHIBUENO LODGE | reservas@achibueno.cl | ENVIADO | 2026-02-06 13:18:34
+CHEZ L HABITANT | reservas@lodgecolbun.com | ENVIADO | 2026-02-06 13:18:37
+LA CASA CHUECA | casachueca@trekkingchile.com | ENVIADO | 2026-02-06 13:18:39
+LODGE CASA VIEJA | contacto@lodgecasavieja.cl | ENVIADO | 2026-02-06 13:18:42
+LOS QUEÑES RIVER LODGE & CABAÑAS | toddericson@gmail.com | ENVIADO | 2026-02-06 13:18:44
+MAPUYAMPAY LODGE GASTRONOMICO | yampay@mapuyampay.cl | ENVIADO | 2026-02-06 13:18:47
+Turismo Las Brujas | lodgelasbrujas@gmail.com | ENVIADO | 2026-02-06 13:18:49
+PURA LODGE | contacto@puralodge.cl | ENVIADO | 2026-02-06 13:18:52
+Lodge Punta del Saco | contacto@isla-mocha.cl | ENVIADO | 2026-02-06 13:18:54
+San  Cristobal Lodge | sancristoballodgeantuco@gmail.com | ENVIADO | 2026-02-06 13:18:57
+Domos Loncopangue | domosloncopangue@gmail.com | ENVIADO | 2026-02-06 13:19:00
+EL BOSQUE DE LIPIMÁVIDA | elbosquelipimavida@gmail.com | ENVIADO | 2026-02-06 13:19:02
+TERMAS DE QUINAMAVIDA | reservas@termasdequinamavida.cl | ENVIADO | 2026-02-06 13:19:05
+AGUAS DEL MONTE | jgarrido@aguasdelmonte.cl | ENVIADO | 2026-02-06 13:19:07
+CENTRO TURISTICO INALAFKEN | contactoinalafken@gmail.com | ENVIADO | 2026-02-06 13:19:10
+CENTRO TURÍSTICO TÍO LUCHO | ls0743914@gmail.com | ENVIADO | 2026-02-06 13:19:12
+OLAS DE CAMPO | arquitecubb@gmail.com | ENVIADO | 2026-02-06 13:19:15
+Camping El Campeón | acamtika@gmail.com | ENVIADO | 2026-02-06 13:19:18
+DEPARTAMENTOS PEUÑOMAR | nelsonleal@hotmail.com | ENVIADO | 2026-02-06 13:19:20
+DEPARTAMENTOS TURÍSTICOS SOLYMAR | jmunoz@gmail.com | ENVIADO | 2026-02-06 13:19:23
+Deptos Pleamar E.I.R.L. | pleamardeptos@gmail.com | ENVIADO | 2026-02-06 13:19:25
+APART HOTEL LAS RASTRAS | apartlasrastras@gmail.com | ENVIADO | 2026-02-06 13:19:28
+Departamentos Mar del Maule | larrybenitezl@gmail.com | ENVIADO | 2026-02-06 13:19:30
+Hostal Las Tinajas | anitamarinnavarro@gmail.com | ENVIADO | 2026-02-06 13:19:33
+APARTAMENTO BUENA VISTA | josemiguelgonzaferreira@gmail.com | ENVIADO | 2026-02-06 13:19:35
+ECOAPART CONCEPCION | aneumannlira@gmail.com | ENVIADO | 2026-02-06 13:19:38
+Departamentos Turísticos J&M | v_lagos_herrera@hotmail.com | ENVIADO | 2026-02-06 13:19:41
+MANROS | cabanasmanrosdichato@gmail.com | ENVIADO | 2026-02-06 13:19:43
+Concepcion Suites | m_urcelay_tapia@hotmail.com | ENVIADO | 2026-02-06 13:19:46
+DEPARTAMENTOS TURÍSTICOS RUCAHUE | kortiz2@hotmail.com | ENVIADO | 2026-02-06 13:19:49
+LOS MAGNOLIOS | aparthotel.losmagnolios@gmail.com | ENVIADO | 2026-02-06 13:19:52
+NM DEPARTAMENTOS EJECUTIVOS | contacto@neuromanagementchile.cl | ENVIADO | 2026-02-06 13:19:54
+Rukalafquen | ilichalexis@hotmail.com | ENVIADO | 2026-02-06 13:19:57
+Motel Las Tranqueras | cfuentespe2312@gmail.com | ENVIADO | 2026-02-06 13:19:59
+CASA SAN ALBERTO HURTADO | lsepulveda@fundacionbetania.cl | ENVIADO | 2026-02-06 13:20:02
+HACIENDA ECUESTRE LA ESPERANZA | info@haciendaecuestre.cl | ENVIADO | 2026-02-06 13:20:05
+HACIENDA VIÑA MIGUEL TORRES | ibriones@migueltorres.cl | ENVIADO | 2026-02-06 13:20:07
+La Casa de María | lacasademaria2171@gmail.com | ENVIADO | 2026-02-06 13:20:10
+RESIDENCIAL LAS MALVINAS | ananorambuenaavila@hotmail.com | ENVIADO | 2026-02-06 13:20:12
+CASA DE HOSPEDAJE GEMMITA | gemmita40@hotmail.com | ENVIADO | 2026-02-06 13:20:15
+Hospedaje Ahumada | hospedajeahumada@gmail.com | ENVIADO | 2026-02-06 13:20:17
+HOSPEDERIA 24 HORAS | profesor_cabello@yahoo.es | ENVIADO | 2026-02-06 13:20:20
+LOS TRES MOSQUETEROS | residencial_manuel@hotmail.com | ENVIADO | 2026-02-06 13:20:23
+Pensión Henry | delaida-@hotmail.com | ENVIADO | 2026-02-06 13:20:25
+RESIDENCIAL ANYKEN | kfloresbravo@gmail.com | ENVIADO | 2026-02-06 13:20:28
+RESIDENCIAL CALQUIN | korn3300@hotmail.com | ENVIADO | 2026-02-06 13:20:31
+RESIDENCIAL DEL MAULE | aaasaid@gmail.com | ENVIADO | 2026-02-06 13:20:33
+RESIDENCIAL DON SANTIAGO | residencialdonsantiago@gmail.com | ENVIADO | 2026-02-06 13:20:36
+Residencial el Quincho de Putu | felixsair@gmail.com | ENVIADO | 2026-02-06 13:20:38
+RESIDENCIAL LA ESQUINA | emmy_yanez@hotmail.com | ENVIADO | 2026-02-06 13:20:41
+RESIDENCIAL LA REINA | lukasrocio@gmail.com | ENVIADO | 2026-02-06 13:20:43
+RESIDENCIAL LAS CAMELIAS | mleyton@gmail.com | ENVIADO | 2026-02-06 13:20:46
+RESIDENCIAL LAS TAZAS | las7tazas@elpehuenche.com | ENVIADO | 2026-02-06 13:20:49
+RESIDENCIAL LILA | residencial_lila@hotmail.com | ENVIADO | 2026-02-06 13:20:51
+RESIDENCIAL MAIPU | contacto@residencialmaipu.cl | ENVIADO | 2026-02-06 13:20:54
+RESIDENCIAL MARILLA | andreacamposll@hotmail.com | ENVIADO | 2026-02-06 13:20:56
+RESIDENCIAL MOLINA | jpablovergara@gmail.com | ENVIADO | 2026-02-06 13:20:59
+RESIDENCIAL NUVY | residencialnuvy@hotmail.com | ENVIADO | 2026-02-06 13:21:01
+RESIDENCIAL SUMMERTIME | residencialnarvaez@gmail.com | ENVIADO | 2026-02-06 13:21:04
+RESIDENCIAL TÍA LORETO | residencialtialoreto@gmail.com | ENVIADO | 2026-02-06 13:21:06
+RESIDENCIAL VICTORIA SAID | residencialvictoriasaid@hotmail.com | ENVIADO | 2026-02-06 13:21:09
+TIA LLAQUE | pension1197@gmail.com | ENVIADO | 2026-02-06 13:21:12
+HOSTAL REFUGIO DE LA COSTA | refugiodelacosta@gmail.com | ENVIADO | 2026-02-06 13:21:14
+RESIDENCIAL ANASTASIA | monospub89@gmail.com | ENVIADO | 2026-02-06 13:21:17
+RESIDENCIAL EL AROMO | manuelmancillanarvaez@hotmail.com | ENVIADO | 2026-02-06 13:21:19
+Residencial Fabricio Constitucion | jaranatordj@gmail.com | ENVIADO | 2026-02-06 13:21:22
+RESIDENCIAL LA NEGRITA | rbravo@gmail.com | ENVIADO | 2026-02-06 13:21:24
+RESIDENCIAL MARGARITA | mmorac29@gmail.com | ENVIADO | 2026-02-06 13:21:27
+RESIDENCIAL MARIESTER | residencialmariaester@gmail.com | ENVIADO | 2026-02-06 13:21:31
+RESIDENCIAL PALOMA | denissemolina83@gmail.com | ENVIADO | 2026-02-06 13:21:33
+La Rosita Residencial | larositaresidencial@gmail.com | ENVIADO | 2026-02-06 13:21:36
+RESIDENCIAL COMO EN CASA | adamontecinoc@hotmail.com | ENVIADO | 2026-02-06 13:21:38
+RESIDENCIAL SAN MARCOS | socmac@gmail.com | ENVIADO | 2026-02-06 13:21:41
+Casa Cecilia | casa.cecilia.residencial@gmail.com | ENVIADO | 2026-02-06 13:21:44
+EL RINCONCITO | el.rinconcito.monteaguila@gmail.com | ENVIADO | 2026-02-06 13:21:46
+HOSPEDAJE INAJ | cristian.arratiarivas@gmail.com | ENVIADO | 2026-02-06 13:21:49
+LAUTARO | p.benavides.montoya@gmail.com | ENVIADO | 2026-02-06 13:21:52
+PENSION DON PIRO | elsa.navarretecartes@gmail.com | ENVIADO | 2026-02-06 13:21:54
+PENSIÓN Y HOSPEDAJE LA ESPERANZA | cristianurrea92@gmail.com | ENVIADO | 2026-02-06 13:21:57
+RESIDENCIAL 21 | guillermoismael@gmail.com | ENVIADO | 2026-02-06 13:21:59
+RESIDENCIAL A LA SUERTE DE LA OLLA | alasuertedelaolla348@gmail.com | ENVIADO | 2026-02-06 13:22:02
+RESIDENCIAL BENJAMIN | cplacenciap@gmail.com | ENVIADO | 2026-02-06 13:22:05
+Residencial Central | mandrade.escalona@gmail.com | ENVIADO | 2026-02-06 13:22:07
+RESIDENCIAL DONDE NURIA | restaurantdondenuria@gmail.com | ENVIADO | 2026-02-06 13:22:10
+RESIDENCIAL EL RANCHO | mangelica_matm@hotmail.com | ENVIADO | 2026-02-06 13:22:13
+RESIDENCIAL EVITA | blanca_olate@hotmail.com | ENVIADO | 2026-02-06 13:22:15
+RESIDENCIAL JIMENA | josselin_oh@hotmail.com | ENVIADO | 2026-02-06 13:22:18
+RESIDENCIAL LLEU LLEU | marcela.pinto@selgesur.cl | ENVIADO | 2026-02-06 13:22:20
+RESIDENCIAL MAR Y SOL | megarridod@gmail.com | ENVIADO | 2026-02-06 13:22:23
+Residencial Ohiggins | camiloacuna744@gmail.com | ENVIADO | 2026-02-06 13:22:26
+Residencial Pangalito | arayaalarcona@gmail.com | ENVIADO | 2026-02-06 13:22:28
+Residencial Riveros | eugenia.riveros.g@hotmail.cl | ENVIADO | 2026-02-06 13:22:31
+RESIDENCIAL SAN MARY | ingrid.seguel76@gmail.com | ENVIADO | 2026-02-06 13:22:34
+RESIDENCIAL SAN PEDRO | sanpedroresidencial@gmail.com | ENVIADO | 2026-02-06 13:22:37
+RESIDENCIAL SANDBECERR | claudiasandovalbecerra@gmail.com | ENVIADO | 2026-02-06 13:22:40
+RESIDENCIAL SANTA LAURA | residencialsantalaura@gmail.com | ENVIADO | 2026-02-06 13:22:42
+RESIDENCIAL SANTA MARIA DE LOS ANGELES | puntobraek88@gmail.com | ENVIADO | 2026-02-06 13:22:45
+RESIDENCIAL SONA31 | pensionsona31@gmail.com | ENVIADO | 2026-02-06 13:22:47
+SABORES DE MI TIERRA | gracielaisabel.antinao@gmail.com | ENVIADO | 2026-02-06 13:22:50
+El Maná | tierrajavi@hotmail.com | ENVIADO | 2026-02-06 13:22:53
+Residencial  Alexito | psanchezmhh@gmail.com | ENVIADO | 2026-02-06 13:22:55
+RESIDENCIAL DONDE QUETO | dondequetoproducciones@gmail.com | ENVIADO | 2026-02-06 13:22:58
+RESIDENCIAL GM | cecimedelaravena@gmail.com | ENVIADO | 2026-02-06 13:23:01
+RESIDENCIAL MILENIO | residencialmilenioncto@gmail.com | ENVIADO | 2026-02-06 13:23:03
+Residencial Rosita | rosita.residencial@gmail.com | ENVIADO | 2026-02-06 13:23:06
+Residencial Comida casera Tia Karin | kunzt18@hotmail.com | ENVIADO | 2026-02-06 13:23:08
+Residencial El Despertar | bulnesvallejosc@gmail.com | ENVIADO | 2026-02-06 13:23:11
+HOSTAL CASA NACHITA | tiarositavaldes@hotmail.com | ENVIADO | 2026-02-06 13:23:14
+Hostal Casona del Cerro | hoteldelcerro@gmail.com | ENVIADO | 2026-02-06 13:23:17
+HOSTAL COSTA MORA | hostalcostamora@gmail.com | ENVIADO | 2026-02-06 13:23:19
+HOSTAL DEL RIO | recepcion@hostaldelrio.cl | ENVIADO | 2026-02-06 13:23:22
+HOSTAL EMPRESARIAL | comercial@hostalempresarial.cl | ENVIADO | 2026-02-06 13:23:24
+Hostal Puerto Madera Pelluhue | patasconluto@gmail.com | ENVIADO | 2026-02-06 13:23:27
+PICAPIEDRAS HOSTAL | ivan_picapiedras@hotmail.com | ENVIADO | 2026-02-06 13:23:30
+ALOJAMIENTOS SAN SEBASTIAN | pau.orvio@gmail.com | ENVIADO | 2026-02-06 13:23:32
+ALTUE HOSTAL | reservas@altuehostal.cl | ENVIADO | 2026-02-06 13:23:35
+HOSTAL  KENA MELENDEZ | quenamelendez@gmail.com | ENVIADO | 2026-02-06 13:23:37
+HOSTAL AKUTUN | contacto@hostalakutun.com | ENVIADO | 2026-02-06 13:23:40
+HOSTAL ALAMEDA | alameda734@hotmail.com | ENVIADO | 2026-02-06 13:23:43
+HOSTAL ALAMEDA | residencialalamedatalca@gmail.com | ENVIADO | 2026-02-06 13:23:46
+HOSTAL ALBORADA | h.alborada@hotmail.com | ENVIADO | 2026-02-06 13:23:48
+HOSTAL BOULEVARD | nildagrinberg32@hotmail.com | ENVIADO | 2026-02-06 13:23:51
+HOSTAL CASA AMARILLA | casaamarilla-ecopackers-hostel@outlook.com | ENVIADO | 2026-02-06 13:23:54
+HOSTAL CASA AZUL | casaazultalca@gmail.com | ENVIADO | 2026-02-06 13:23:56
+HOSTAL CASA MUTRUN | hostalcasamutrun@gmail.com | ENVIADO | 2026-02-06 13:23:59
+HOSTAL CENTRO | hostalcentroencurico@gmail.com | ENVIADO | 2026-02-06 13:24:01
+HOSTAL COFFEE-PAC | hostalcoffenen@gmail.com | ENVIADO | 2026-02-06 13:24:04
+HOSTAL COLONIAL | resicolonial@gmail.com | ENVIADO | 2026-02-06 13:24:07
+Hostal Colonial Iloca | hostalcolonial.iloca@gmail.com | ENVIADO | 2026-02-06 13:24:09
+Hostal del ingles | gloriamu27@yahoo.es | ENVIADO | 2026-02-06 13:24:12
+HOSTAL DEL PUENTE | hoteldelpuente@gmail.com | ENVIADO | 2026-02-06 13:24:15
+HOSTAL DEL SUR | hostaldelsur@vrt.net | ENVIADO | 2026-02-06 13:24:17
+HOSTAL DO BRASIL | hostaldobrasil@gmail.com | ENVIADO | 2026-02-06 13:24:20
+HOSTAL EL MAUCHO | hostal.maucho448@gmail.com | ENVIADO | 2026-02-06 13:24:22
+HOSTAL EL REENCUENTRO | elreencuentro_teno@hotmail.com | ENVIADO | 2026-02-06 13:24:25
+HOSTAL LA MONTAÑA EMPEDRADO | juangutierrez7@gmail.com | ENVIADO | 2026-02-06 13:24:29
+HOSTAL LAS TINAJAS | luisbelmar77@hotmail.com | ENVIADO | 2026-02-06 13:24:32
+HOSTAL LICANTÉN | poblete34@yahoo.com.ar | ENVIADO | 2026-02-06 13:24:34
+HOSTAL MAULE | njara52@gmail.com | ENVIADO | 2026-02-06 13:24:37
+HOSTAL MOHOR | hostal.mohor@gmail.com | ENVIADO | 2026-02-06 13:24:40
+Hostal Mohor | mcmohor@gmail.com | ENVIADO | 2026-02-06 13:24:42
+HOSTAL NATIVOS | hostalnativos@hotmail.cl | ENVIADO | 2026-02-06 13:24:45
+HOSTAL PANIHOUSE | panihouseltda@gmail.com | ENVIADO | 2026-02-06 13:24:48
+HOSTAL PEHUEN | hostalpehuen@hostalpehuen.cl | ENVIADO | 2026-02-06 13:24:50
+HOSTAL PEHUENCHE | hostalpehuenche@hotmail.com | ENVIADO | 2026-02-06 13:24:53
+HOSTAL PLAZA | hostalpla@gmail.com | ENVIADO | 2026-02-06 13:24:56
+HOSTAL QUECHEREGUAS | hostalrestorantquechereguas@gmail.com | ENVIADO | 2026-02-06 13:24:58
+HOSTAL SEÑORA MARIA | hostalmaria.maule@gmail.com | ENVIADO | 2026-02-06 13:25:01
+HOSTAL TAHITI NUI | tahitinui.hotel@gmail.com | ENVIADO | 2026-02-06 13:25:04
+HOSTAL TERMINAL | hostalterminal18@gmail.com | ENVIADO | 2026-02-06 13:25:06
+HOSTAL TIA HERMINDA | hermindadelcarmen@hotmail.com | ENVIADO | 2026-02-06 13:25:09
+Hostal Turismo Aventura | luisnavarrocanales@gmail.com | ENVIADO | 2026-02-06 13:25:12
+Hostal Valverde | luisvalverdetobar@gmail.com | ENVIADO | 2026-02-06 13:25:14
+HOSTAL VELOZ | acatalinamorales@hotmail.com | ENVIADO | 2026-02-06 13:25:17
+Hostería Pelluhue | recidencialpellehue@gmail.com | ENVIADO | 2026-02-06 13:25:20
+Hotel Santa Maria de Panimavida | cjadue@hotelsm.cl | ENVIADO | 2026-02-06 13:25:22
+LA CASONA SOLARIEGA | aliciatapia@lacasonasolariega.net | ENVIADO | 2026-02-06 13:25:25
+NATIRIS | natiris.spa@gmail.com | ENVIADO | 2026-02-06 13:25:28
+RESTAURANT Y RESIDENCIAL JUANITA | juanitaevalenzuela@hotmail.com | ENVIADO | 2026-02-06 13:25:30
+EL FOGON DE RIO CLARO | myriam.navarro777@gmail.com | ENVIADO | 2026-02-06 13:25:33
+TALCA HOSTAL | talcahostal@gmail.com | ENVIADO | 2026-02-06 13:25:36
+HOSTAL CURICO | paula@curicohostal.cl | ENVIADO | 2026-02-06 13:25:38
+Hostal los nietos | jtbv2011@hotmail.com | ENVIADO | 2026-02-06 13:25:41
+HOSTAL LUCERNA I | hosterialucerna@gmail.com | ENVIADO | 2026-02-06 13:25:44
+HOSTAL LUIS RICHARDS | vrichards@gmail.com | ENVIADO | 2026-02-06 13:25:46
+HOSTAL PLAZA MAULE | contacto@hostalplazamaule.cl | ENVIADO | 2026-02-06 13:25:49
+Hostal Ibiza | reservas@hostalibiza.cl | ENVIADO | 2026-02-06 13:25:52
+Hostal París | hostalparis.talca@gmail.com | ENVIADO | 2026-02-06 13:25:54
+JOEL ALEJANDRO RODRIGO CASTRO FLORES HOSTAL MADRID EIRL | hostalmadrid2023@gmail.com | ENVIADO | 2026-02-06 13:25:57
+ORIENTE HOTEL BOUTIQUE | oriente.hoteles@gmail.com | ENVIADO | 2026-02-06 13:26:00
+HOSPEDAJE LANALHUE | hospedajelanalhue@gmail.com | ENVIADO | 2026-02-06 13:26:02
+Hostal 1862 | contacto@hostal1862.cl | ENVIADO | 2026-02-06 13:26:05
+HOSTAL AYIWUN | hostalayiwun@gmail.com | ENVIADO | 2026-02-06 13:26:08
+HOSTAL HDQ | davidquiero@gmail.com | ENVIADO | 2026-02-06 13:26:10
+Hostal Lebu | hermosillarosario24@gmail.com | ENVIADO | 2026-02-06 13:26:13
+Nueva Pergola | pergola.sanandres2016@gmail.com | ENVIADO | 2026-02-06 13:26:15
+ALTA FRONTERA HOSTAL | altafronterahostal@gmail.com | ENVIADO | 2026-02-06 13:26:18
+Alto Tomé | noemi_rut_cuevas@hotmail.com | ENVIADO | 2026-02-06 13:26:21
+CASA TRILLAT | contacto.casatrillat@gmail.com | ENVIADO | 2026-02-06 13:26:23
+DI ROSSY HOSTAL | rossylanalhue@yahoo.es | ENVIADO | 2026-02-06 13:26:26
+EL HELECHO | comercialelhelecho@gmail.com | ENVIADO | 2026-02-06 13:26:29
+Hospedaje Donde La Pilo | hospedajedondelapilo@gmail.com | ENVIADO | 2026-02-06 13:26:31
+HOSPEDAJE EL CIERVO | sibilaf51@gmail.com | ENVIADO | 2026-02-06 13:26:34
+HOSPEDAJE LOS COPIHUES | juanitamarianavarrete@gmail.com | ENVIADO | 2026-02-06 13:26:36
+HOSPEDAJE STILO | mburgosalas@gmail.com | ENVIADO | 2026-02-06 13:26:39
+Hostal Altos del Maule | reservas@hostalcoronel.cl | ENVIADO | 2026-02-06 13:26:42
+HOSTAL B&B | hostalboutiqueconcepcion@gmail.com | ENVIADO | 2026-02-06 13:26:44
+Hostal Bianca | reservas@hostalbianca.cl | ENVIADO | 2026-02-06 13:26:47
+Hostal Buró | reservas@hostalburo.cl | ENVIADO | 2026-02-06 13:26:50
+Hostal Carrera Sur | cinthiaquezada.nut@gmail.com | ENVIADO | 2026-02-06 13:26:52
+HOSTAL CHILOÉ | jbarrientos@gmail.com | ENVIADO | 2026-02-06 13:26:55
+HOSTAL COLLAO | hostalcollao@gmail.com | ENVIADO | 2026-02-06 13:26:58
+HOSTAL COLO COLO | residencialcolocolo750@gmail.com | ENVIADO | 2026-02-06 13:27:00
+Hostal Concepción | javuribemarin@gmail.com | ENVIADO | 2026-02-06 13:27:03
+HOSTAL CUMBRES DE ANTUCO | gloriaabdala168@gmail.com | ENVIADO | 2026-02-06 13:27:06
+HOSTAL DOÑA AGUSTINA | pensiontina@gmail.com | ENVIADO | 2026-02-06 13:27:08
+HOSTAL ITAF | itafesa@hotmail.com | ENVIADO | 2026-02-06 13:27:11
+HOSTAL JUNGE | hrodriguez216@gmail.com | ENVIADO | 2026-02-06 13:27:14
+HOSTAL LA CASONA | hostalacasonadecanete@gmail.com | ENVIADO | 2026-02-06 13:27:16
+Hostal La Torre | catamar14@gmail.com | ENVIADO | 2026-02-06 13:27:19
+HOSTAL MARIVENT | hostal@marivent.cl | ENVIADO | 2026-02-06 13:27:22
+Hostal Mi Segundo Hogar | hostalmisegundohogar@gmail.com | ENVIADO | 2026-02-06 13:27:24
+HOSTAL NOMADE | hostalnomadeconcepcion@gmail.com | ENVIADO | 2026-02-06 13:27:27
+HOSTAL SAN MARTIN | info@hostalsanmartin.cl | ENVIADO | 2026-02-06 13:27:30
+HOSTAL SUOMI | heikki.nylund@hotmail.com | ENVIADO | 2026-02-06 13:27:32
+Hostal Tía Verito | cocineriatiaverito@gmail.com | ENVIADO | 2026-02-06 13:27:35
+HOSTAL VALD CABRERO | reinaldovaldeb@gmail.com | ENVIADO | 2026-02-06 13:27:37
+Hostel VM | hostelvmlosangeles@gmail.com | ENVIADO | 2026-02-06 13:27:40
+PERLA DEL SUR | hostalperladelsur@gmail.com | ENVIADO | 2026-02-06 13:27:43
+POSADA SANTA ANA | posadastaana@hotmail.com | ENVIADO | 2026-02-06 13:27:45
+EL VIAJERO ERRANTE | mercedessrp@gmail.com | ENVIADO | 2026-02-06 13:27:48
+HOSTAL  LOS ABEDULES | residencialabedules@gmail.com | ENVIADO | 2026-02-06 13:27:51
+HOSTAL CARAMPANGUE | comercial.garnei.ltda@gmail.com | ENVIADO | 2026-02-06 13:27:53
+HOSTERIA LA CHEPITA | jotarivera68@hotmail.com | ENVIADO | 2026-02-06 13:27:56
+HOSTERIA MIRAMAR | hosteria.miramar@gmail.com | ENVIADO | 2026-02-06 13:27:58
+HOSTERIA EL MOLINO | elmolino@vdhwines.cl | ENVIADO | 2026-02-06 13:28:01
+Hostería Estelita | contacto@estelita.cl | ENVIADO | 2026-02-06 13:28:04
+HOSTERIA BRISAS DEL MAR | dgajardo@gmail.com | ENVIADO | 2026-02-06 13:28:06
+HOSTERIA COSTA AZUL | cabanascosta-azul@hotmail.com | ENVIADO | 2026-02-06 13:28:09
+HOSTERÍA CURANIPE | carloscuranipe@hotmail.com | ENVIADO | 2026-02-06 13:28:11
+HOSTERÍA DE TURISMO DONDE NINO | seba-jbb@hotmail.com | ENVIADO | 2026-02-06 13:28:14
+HOSTERIA DOÑA TELLO | hosteria_tello@hotmail.com | ENVIADO | 2026-02-06 13:28:17
+HOSTERIA EL BOSQUE | info@elbosquerestaurante.cl | ENVIADO | 2026-02-06 13:28:20
+HOSTERIA HUALAÑE | sergioretamal@gmail.com | ENVIADO | 2026-02-06 13:28:22
+HOSTERÍA ILOCA | hosteriailoca@gmail.com | ENVIADO | 2026-02-06 13:28:25
+HOSTERIA MIRA MAR | enbajoma@hotmail.com | ENVIADO | 2026-02-06 13:28:28
+HOSTERÍA NO ME OLVIDES | ramirez.ruzjaime@gmail.com | ENVIADO | 2026-02-06 13:28:30
+HOSTERIA PLAZA | ada.andradeperez@hotmail.com | ENVIADO | 2026-02-06 13:28:33
+HOSTERIA SANTELICES | mfarias@gmail.com | ENVIADO | 2026-02-06 13:28:36
+LA PICA DE SAN DIEGO | lapicadesandiego@gmail.com | ENVIADO | 2026-02-06 13:28:38
+LOMAS DEL MAR HOSTERIA | rinconjuvenillomasdelmar@gmail.com | ENVIADO | 2026-02-06 13:28:41
+Hostal Eben Ezer | valee_215@hotmail.com | ENVIADO | 2026-02-06 13:28:44
+HOSTERIA BRAVO | gbravo@gmail.com | ENVIADO | 2026-02-06 13:28:46
+CABAÑAS AMAYA | cabanasamaya.pelluhue@gmail.com | ENVIADO | 2026-02-06 13:28:49
+HOSTERIA ARAUCO | hosteria.arauco@gmail.com | ENVIADO | 2026-02-06 13:28:52
+HOSTERIA EL CALEUCHE | caleuche_98@hotmail.com | ENVIADO | 2026-02-06 13:28:54
+HOSTERIA DONDE ANITA | anaquirimamoralesaraneda@gmail.com | ENVIADO | 2026-02-06 13:28:57
+HOSTERIA MARICE | cjerezmendez@hotmail.cl | ENVIADO | 2026-02-06 13:28:59
+HOSTERIA NACIMIENTO | hosteria.nacimiento@gmail.com | ENVIADO | 2026-02-06 13:29:02
+Hosteria Piedra Cruz | m.jose.prieto.g@gmail.com | ENVIADO | 2026-02-06 13:29:05
+HOSTERIA VIPS | hosteriavipscanete@gmail.com | ENVIADO | 2026-02-06 13:29:08
+HOSTERIA PEUMA MALEN | peumamalen@gmail.com | ENVIADO | 2026-02-06 13:29:10
+LA TERRAZA CENTRAL | laterrazaderuben@gmail.com | ENVIADO | 2026-02-06 13:29:13
+ECO HOTEL | reservas@ecohotel.cl | ENVIADO | 2026-02-06 13:29:16
+HOTEL BOUTIQUE SWEET DREAMS | nevenka.andereya@gmail.com | ENVIADO | 2026-02-06 13:29:18
+Hotel Los Artesanos | losartesanoshotelrestaurant@gmail.com | ENVIADO | 2026-02-06 13:29:21
+A HOTEL BOUTIQUE PELLUHUE | ahotelbp@gmail.com | ENVIADO | 2026-02-06 13:29:23
+EURO CHARLES CLUB | info@eurocharlesclub.com | ENVIADO | 2026-02-06 13:29:26
+HOTEL BLANCA REYES | hotelblancareyes@yahoo.com | ENVIADO | 2026-02-06 13:29:29
+HOTEL CORDILLERA | reservas@cordillerahotel.cl | ENVIADO | 2026-02-06 13:29:31
+HOTEL CURAPALIHUE | hotelcurapalihue@tie.cl | ENVIADO | 2026-02-06 13:29:34
+HOTEL DIEGO DE ALMAGRO TALCA | gerencia-tlx@dahoteles.com | ENVIADO | 2026-02-06 13:29:36
+HOTEL LOS CAULLES | info@loscaulles.cl | ENVIADO | 2026-02-06 13:29:39
+HOTEL PARADA | marketinghotel@hotelparadalinares.com | ENVIADO | 2026-02-06 13:29:42
+NUEVO HOTEL CONSTITUCION | reservas@nhconstitucion.cl | ENVIADO | 2026-02-06 13:29:44
+Posada la Piedra | jmlocuciones@gmail.com | ENVIADO | 2026-02-06 13:29:47
+ABUNDIA HOTEL RESTORAN | mbello@hotelabundia.cl | ENVIADO | 2026-02-06 13:29:50
+CASA BOUCHON | casabouchon@jbouchon.cl | ENVIADO | 2026-02-06 13:29:52
+Casa Hotel Trocha Angosta | contacto@casahoteltrochaangosta.cl | ENVIADO | 2026-02-06 13:29:55
+HOTEL ANTILLANCA | hotel@villanca.cl | ENVIADO | 2026-02-06 13:29:58
+HOTEL BAVIERA CHILE | info@villabaviera.cl | ENVIADO | 2026-02-06 13:30:00
+Hotel Boutique Casona Oriente | administracion@hotelcasonaoriente.cl | ENVIADO | 2026-02-06 13:30:03
+HOTEL BOUTIQUE LAS AZUCENAS | inforhotellasazucenas@gmail.com | ENVIADO | 2026-02-06 13:30:05
+HOTEL BOUTIQUE RAICES | recepcion@hotelraices.cl | ENVIADO | 2026-02-06 13:30:08
+HOTEL BOUTIQUE WINCAYAREN | hostalwincayaren@gmail.com | ENVIADO | 2026-02-06 13:30:11
+HOTEL BRESCIA | reservas@hotelbrescia.cl | ENVIADO | 2026-02-06 13:30:14
+Hotel Capelli Talca | administracion@hotelcapellitalca.cl | ENVIADO | 2026-02-06 13:30:16
+HOTEL CASINO TALCA | contacto@hotelcasinotalca.cl | ENVIADO | 2026-02-06 13:30:19
+HOTEL COMERCIO | reservas@hotelcomercio.cl | ENVIADO | 2026-02-06 13:30:22
+HOTEL DE CAMPO | hostalpelarco@gmail.com | ENVIADO | 2026-02-06 13:30:24
+HOTEL DE PIEDRA | reservashoteldepiedra@gmail.com | ENVIADO | 2026-02-06 13:30:27
+HOTEL DEL RIO | administracion@hoteldelrio.cl | ENVIADO | 2026-02-06 13:30:30
+HOTEL DIEGO DE ALMAGRO CURICÓ | gerencia-curico@dahoteles.com | ENVIADO | 2026-02-06 13:30:32
+HOTEL DON ALEJANDRO | requerimientos@inversionesmass.cl | ENVIADO | 2026-02-06 13:30:35
+HOTEL DON ALEJANDRO | contacto@donalejandro.cl | ENVIADO | 2026-02-06 13:30:37
+HOTEL ILOCA | srsbpa@yahoo.es | ENVIADO | 2026-02-06 13:30:40
+HOTEL INSIGNE | contacto@hotelinsigne.cl | ENVIADO | 2026-02-06 13:30:43
+HOTEL ISLA BELLA | hotelislabellatalca@gmail.com | ENVIADO | 2026-02-06 13:30:45
+HOTEL KOLPING SAN AMBROSIO | hoskol_linares@123mail.cl | ENVIADO | 2026-02-06 13:30:48
+Hotel La Casona Talpen | roberto.palma.riveros@gmail.com | ENVIADO | 2026-02-06 13:30:51
+HOTEL LINARES | hotelsantamarialinares@gmail.com | ENVIADO | 2026-02-06 13:30:53
+Hotel Madero Talca | contacto@hotelmaderotalca.cl | ENVIADO | 2026-02-06 13:30:56
+HOTEL MARCOS GAMERO | reservas@marcosgamero.cl | ENVIADO | 2026-02-06 13:30:59
+HOTEL MAULE | flavio.sobarzo@gmail.com | ENVIADO | 2026-02-06 13:31:01
+HOTEL MONTT PLAZA | hmonttplaza@gmail.com | ENVIADO | 2026-02-06 13:31:04
+HOTEL NOGAL | contactohotelnogal@gmail.com | ENVIADO | 2026-02-06 13:31:07
+HOTEL PARADOR COLBUN | adm@emca.cl | ENVIADO | 2026-02-06 13:31:09
+HOTEL PARADOR VICHUQUEN | reservas@paradorvichuquen.cl | ENVIADO | 2026-02-06 13:31:12
+HOTEL PIEDRA NEGRA | hotelpiedranegra@gmail.com | ENVIADO | 2026-02-06 13:31:15
+HOTEL PLAYA EL CABLE | playaelcable@gmail.com | ENVIADO | 2026-02-06 13:31:17
+HOTEL PUERTO VIEJO | mtoral@puertoviejollico.cl | ENVIADO | 2026-02-06 13:31:20
+Hotel Punta Sirena | reservas@puntasirena.com | ENVIADO | 2026-02-06 13:31:23
+HOTEL PURAMAR | info@puramar.cl | ENVIADO | 2026-02-06 13:31:25
+HOTEL RESTAURANT TROPICAL | ema.hotel.tropical@hotmail.com | ENVIADO | 2026-02-06 13:31:28
+HOTEL SANDY POINT | hotelsandypoint@gmail.com | ENVIADO | 2026-02-06 13:31:31
+HOTEL VICTORIA SAID | alarconh@outlook.com | ENVIADO | 2026-02-06 13:31:33
+Hotel Villa el Descanso | ventas@villaeldescanso.com | ENVIADO | 2026-02-06 13:31:36
+HOTEL VILLA EL DESCANSO CENTRO | contacto@villaeldescanso.com | ENVIADO | 2026-02-06 13:31:39
+LAGAR HOTEL | contacto@lagarhotel.com | ENVIADO | 2026-02-06 13:31:41
+MALAGA HOTEL | malaga_ah@hotmail.com | ENVIADO | 2026-02-06 13:31:44
+MARINA VICHUQUÉN | reservas@marinavichuquen.com | ENVIADO | 2026-02-06 13:31:47
+RADISSON HOTEL CURICÓ | reservas@radissoncurico.cl | ENVIADO | 2026-02-06 13:31:49
+ROCAS DE BAHIA | rockmol81@hotmail.com | ENVIADO | 2026-02-06 13:31:52
+HOTEL REAL | reservas@hotelreal.cl | ENVIADO | 2026-02-06 13:31:55
+Comalle Party Hotel & Resort | antonieta.caris@gmail.com | ENVIADO | 2026-02-06 13:32:17
+DE LUXE | fernandoherreraciudad@gmail.com | ENVIADO | 2026-02-06 13:32:19
+HOTEL DE TALCA | solodeexportacion@gmail.com | ENVIADO | 2026-02-06 13:32:22
+HOTELERA MONTE BLANCO | hotel.mb.linares@gmail.com | ENVIADO | 2026-02-06 13:32:25
+COMPLEJO TURISTICO Y RECREACIONAL FLOR DEL LLANO | cfernandez@pacifor.cl | ENVIADO | 2026-02-06 13:32:27
+Refugio Andino | contacto@refugioandino.com | ENVIADO | 2026-02-06 13:32:30
+HOTEL DELA COSTA | delacostatomehotel@gmail.com | ENVIADO | 2026-02-06 13:32:33
+HOTEL DIEGO DE ALMAGRO LOMAS VERDES | reservas-lomasverdes@dahoteles.com | ENVIADO | 2026-02-06 13:32:35
+HOTEL DON MATIAS | reserva@hoteldonmatias.cl | ENVIADO | 2026-02-06 13:32:38
+HOTEL EL ARAUCANO | reservas@hotelaraucano.cl | ENVIADO | 2026-02-06 13:32:41
+HOTEL EL DORADO | reservas@heldorado.cl | ENVIADO | 2026-02-06 13:32:43
+HOTEL LARAQUETE | hotelaraquete@gmail.com | ENVIADO | 2026-02-06 13:32:46
+Hotel Pehuen | info@cabanaspehuen.cl | ENVIADO | 2026-02-06 13:32:49
+HOTEL PLAZA LEBU | hotelplazalebu@gmail.com | ENVIADO | 2026-02-06 13:32:51
+Hotel Rarinco | hotelbiorarinco@gmail.com | ENVIADO | 2026-02-06 13:32:54
+HOTEL SALTO DEL LAJA | info@saltodellaja.cl | ENVIADO | 2026-02-06 13:32:57
+ISNELDA HOTEL | isneldahotel@gmail.com | ENVIADO | 2026-02-06 13:32:59
+Le Petit Hotel | contacto@lepetithotel.cl | ENVIADO | 2026-02-06 13:33:02
+Nevada | gerencia@econohotel.cl | ENVIADO | 2026-02-06 13:33:04
+NEVADA INN | contacto@nevadainn.cl | ENVIADO | 2026-02-06 13:33:07
+WYNDHAM CONCEPCIÓN PETTRA | mvaldivia@wymdhampettra.com | ENVIADO | 2026-02-06 13:33:10
+AURELIO HOTEL & APART | reservas@aureliohotel.cl | ENVIADO | 2026-02-06 13:33:12
+HOTEL ALBORADA | juanriba@hotelalborada.cl | ENVIADO | 2026-02-06 13:33:15
+HOTEL ALONSO DE ERCILLA | contacto@hotelalonsodeercilla.cl | ENVIADO | 2026-02-06 13:33:18
+HOTEL ANTIYAL | contacto.antiyal@gmail.com | ENVIADO | 2026-02-06 13:33:20
+HOTEL ANTULAFKEN | antulafken@yahoo.com | ENVIADO | 2026-02-06 13:33:23
+HOTEL ARAUCO | reservas@hotelarauco.cl | ENVIADO | 2026-02-06 13:33:26
+HOTEL AVELLANO | correohotelavellano@gmail.com | ENVIADO | 2026-02-06 13:33:28
+HOTEL BUSINESS | blanca.aguayo1@gmail.com | ENVIADO | 2026-02-06 13:33:31
+HOTEL COMERCIO | hotelcomerciomulchen@gmail.com | ENVIADO | 2026-02-06 13:33:34
+HOTEL CONCEPCION | recepcionhotelconcepcion@gmail.com | ENVIADO | 2026-02-06 13:33:36
+HOTEL COSTA ARAUCO | reservashotelcostaarauco@gmail.com | ENVIADO | 2026-02-06 13:33:39
+HOTEL CRUZ DEL SUR | hotelcruzdelsur@vtr.net | ENVIADO | 2026-02-06 13:33:42
+HOTEL DE LA COSTA | contactohostaldelacosta@gmail.com | ENVIADO | 2026-02-06 13:33:44
+HOTEL DIEGO DE ALMAGRO | recepcion-ccp1@dahoteles.com | ENVIADO | 2026-02-06 13:33:47
+HOTEL DIEGO DE ALMAGRO LOS ÁNGELES | gerencia-lsq@dahoteles.com | ENVIADO | 2026-02-06 13:33:50
+HOTEL DIKRAN | felipemanukian@gmail.com | ENVIADO | 2026-02-06 13:33:53
+HOTEL DOÑA ISIDORA | jgelabert218@gmail.com | ENVIADO | 2026-02-06 13:33:55
+HOTEL DUSSELDORF | hotel.talcahuano@live.cl | ENVIADO | 2026-02-06 13:33:58
+HOTEL EL ARRIERO | arrierohotel@gmail.com | ENVIADO | 2026-02-06 13:34:01
+HOTEL EMPRESARIAL | contacto@hotelempresarial.cl | ENVIADO | 2026-02-06 13:34:04
+HOTEL ETNICO BIO BIO | contacto@etnicobiobio.cl | ENVIADO | 2026-02-06 13:34:06
+HOTEL FISH | amunoz@agmaquinas.cl | ENVIADO | 2026-02-06 13:34:09
+HOTEL GAJARDO | hotelgajardo@gmail.com | ENVIADO | 2026-02-06 13:34:12
+HOTEL HOLIDAY INN EXPRESS | front.ccp@talbot.cl | ENVIADO | 2026-02-06 13:34:14
+HOTEL ITALIA | hotelitalia_38@hotmail.com | ENVIADO | 2026-02-06 13:34:17
+HOTEL LOS MAITENES DE VILLALÓN | juanmarcosdiaz@hotmail.com | ENVIADO | 2026-02-06 13:34:20
+HOTEL MARY | hotelmarylaja1@gmail.com | ENVIADO | 2026-02-06 13:34:22
+HOTEL MIRA RIO | hotel@mira-rio.cl | ENVIADO | 2026-02-06 13:34:25
+HOTEL MOL | hotelmol817@gmail.com | ENVIADO | 2026-02-06 13:34:27
+HOTEL MONT SUITE | hotelmontsuite@gmail.com | ENVIADO | 2026-02-06 13:34:30
+HOTEL MOSUL | administracion@hotelmosul.cl | ENVIADO | 2026-02-06 13:34:33
+HOTEL NOVA VIDA | hoteleranovavida@gmail.com | ENVIADO | 2026-02-06 13:34:35
+HOTEL PLAZA CONCEPCION | recepcion@hotelplazaconcepcion.cl | ENVIADO | 2026-02-06 13:34:38
+HOTEL PLAZA LOS LEONES | dananias1@gmail.com | ENVIADO | 2026-02-06 13:34:41
+HOTEL PLAZA PINTO | hotelplazapinto@gmail.com | ENVIADO | 2026-02-06 13:34:43
+HOTEL ROMANO | ingris.sepulveda@gmail.com | ENVIADO | 2026-02-06 13:34:46
+Hotel Saint Denis | reservashotelsaintdenis@gmail.com | ENVIADO | 2026-02-06 13:34:49
+HOTEL SAN MARTIN | hotelsanmartincabrero@gmail.com | ENVIADO | 2026-02-06 13:34:51
+HOTEL SANTA ROSA | santarosahotel@gmail.com | ENVIADO | 2026-02-06 13:34:54
+HOTEL SANTA SOFIA | reservas.santasofia@gmail.com | ENVIADO | 2026-02-06 13:34:57
+HOTEL TERRAMAR | recepcion@hotelterramar.cl | ENVIADO | 2026-02-06 13:34:59
+HOTEL TERRANO | reservas@hotelterrano.cl | ENVIADO | 2026-02-06 13:35:02
+HOTEL TERRASUR | recepcion@hotelterrasur.cl | ENVIADO | 2026-02-06 13:35:05
+HOTEL VALLE DEL BIOBÍO | valledelbiobio@gmail.com | ENVIADO | 2026-02-06 13:35:07
+HOTEL VIENTO DEL SUR | hotelvientodelsur@gmail.com | ENVIADO | 2026-02-06 13:35:10
+RUTA HOTEL ALTO LA CRUZ | contacto@rutahotelaltolacruz.cl | ENVIADO | 2026-02-06 13:35:13
+Yankatu Hotel | yankatuspa@gmail.com | ENVIADO | 2026-02-06 13:35:15
+HOTEL EL FARO DEL ALTO BIOBIO | richarddelaveau@gmail.com | ENVIADO | 2026-02-06 13:35:18
+HOTEL GILOS | gresanro7@hotmail.com | ENVIADO | 2026-02-06 13:35:20
+HOTEL LA TURBINA | reservas@laturbina.cl | ENVIADO | 2026-02-06 13:35:23
+HOTEL PLAZA TUCAPEL | gustavoseguelrambaldi@gmail.com | ENVIADO | 2026-02-06 13:35:26
+HOTEL SERRANO | lirecabal@hotmail.com | ENVIADO | 2026-02-06 13:35:29
+las torres | omorales.r60@gmail.com | ENVIADO | 2026-02-06 13:35:31
+HOTEL TERMAS DE CATILLO | comercial@termasdecatillo.cl | ENVIADO | 2026-02-06 13:35:34
+[LOCK] Lock liberado: G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//mailer.lock
+------------------------------------------------------------
+=== RESUMEN FINAL ===
+Inicio proceso: 2026-02-06 13:06:34
+Fin proceso: 2026-02-06 13:35:37
+Correctos (ENVIADO): 655
+Con error: 0
+Total procesados (OK+ERROR): 655
+Total enviados hoy (INI): 655/660 (2026-02-06)
+Archivo resultado planilla: BDMails_resultado.xlsx
+=== FIN ===
