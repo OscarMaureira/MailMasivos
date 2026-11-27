@@ -1,6 +1,11 @@
 # Credenciales locales de Google OAuth
 credentials.json
 token.json
+config/smtp.ini
 
 # Archivos temporales de Microsoft Office
 ~$*
+
+# Caché local de Python
+__pycache__/
+*.py[cod]

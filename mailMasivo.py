@@ -1,26 +1,21 @@
-# pip install pandas openpyxl google-api-python-client google-auth google-auth-oauthlib google-auth-httplib2
+# pip install pandas openpyxl
 
 import os
 import time
 import socket
+import smtplib
+import ssl
 import configparser
 from datetime import date, datetime, timedelta
-import base64
 from email.message import EmailMessage
 
 import pandas as pd
 
-from googleapiclient.discovery import build
-from googleapiclient.errors import HttpError
-from google.auth.transport.requests import Request
-from google.auth.exceptions import RefreshError
-from google.oauth2.credentials import Credentials
-from google_auth_oauthlib.flow import InstalledAppFlow
-
 # =========================
 # CONFIG GENERAL
 # =========================
-PATH = r"BDMails.xlsx"              # Nombre de planilla con datos de correo
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+PATH = os.path.join(BASE_DIR, "BDMails.xlsx")
 SHEET_NAME = "Mail-Correctos"       # Nombre de la hoja
 IS_CSV = False                      # True si usas CSV
 
@@ -34,14 +29,8 @@ MESSAGE_MAIL = "Calefacción Sustentable para su emprendimiento | "
 LOGO_URL = "https://drive.google.com/open?id=189UNMpQDoerwqEZyNo2OX57b5Uls3ovK"
 DELAY = 2  # segundos por envío
 
-# =========================
-# RUTAS (BASE)
-# =========================
-BASE_DIR = r"G://Mi unidad//Personal//Proyectos//RPV-Construcciones//MailMasivos//"
-
-# OAuth files
-CREDENTIALS_FILE = os.path.join(BASE_DIR, "credentials.json")
-TOKEN_FILE = os.path.join(BASE_DIR, "token.json")
+# Configuración SMTP local (ignorada por Git)
+SMTP_CONFIG_FILE = os.path.join(BASE_DIR, "config", "smtp.ini")
 
 # HTML externo del cuerpo del correo
 MAIL_BODY_FILE = os.path.join(BASE_DIR, "mailBody_calderas_092026.html")
@@ -71,19 +60,6 @@ LOCK_ACQUIRE_WAIT_SEC = 10
 # =========================
 SEND_MAX_RETRIES = 3
 SEND_RETRY_BASE_WAIT = 3.0  # 3, 6, 12...
-RETRY_ON_HTTP_CODES = {429, 500, 502, 503, 504}  # típicos transitorios
-
-# =========================
-# OAuth SCOPES
-# - gmail.send: enviar correos
-# - gmail.settings.basic: (opcional) validar alias "Send mail as"
-# =========================
-SCOPES = [
-    "https://www.googleapis.com/auth/gmail.send",
-    "https://www.googleapis.com/auth/gmail.settings.basic",
-]
-
-
 # =========================
 # UTILIDADES
 # =========================
@@ -268,100 +244,97 @@ def build_text_fallback(nombre: str) -> str:
 
 
 # =========================
-# GMAIL API (OAuth2)
+# SMTP CPANEL
 # =========================
-def gmail_service():
-    """
-    Crea el servicio Gmail API usando OAuth2.
-    - credentials.json: OAuth Client (Desktop)
-    - token.json: se crea en el primer run
-    """
-    if not os.path.exists(CREDENTIALS_FILE):
-        raise FileNotFoundError(f"No existe {CREDENTIALS_FILE}. Descarga OAuth Client (Desktop) y guárdalo ahí.")
+def load_smtp_settings() -> dict:
+    if not os.path.exists(SMTP_CONFIG_FILE):
+        raise FileNotFoundError(f"No existe la configuración SMTP local: {SMTP_CONFIG_FILE}")
 
-    creds = None
-    if os.path.exists(TOKEN_FILE):
-        creds = Credentials.from_authorized_user_file(TOKEN_FILE, SCOPES)
+    cfg = configparser.ConfigParser()
+    cfg.read(SMTP_CONFIG_FILE, encoding="utf-8")
+    if "SMTP" not in cfg:
+        raise ValueError(f"Falta la sección [SMTP] en {SMTP_CONFIG_FILE}")
 
-    if not creds or not creds.valid:
-        if creds and creds.expired and creds.refresh_token:
-            try:
-                creds.refresh(Request())
-            except RefreshError as e:
-                # invalid_grant suele indicar token revocado/expirado en Google.
-                # Eliminamos token local para forzar reautenticación limpia.
-                write_log_line(f"[AUTH][WARN] Refresh token inválido. Se regenerará token OAuth. Detalle: {e}")
-                if os.path.exists(TOKEN_FILE):
-                    os.remove(TOKEN_FILE)
-                flow = InstalledAppFlow.from_client_secrets_file(CREDENTIALS_FILE, SCOPES)
-                creds = flow.run_local_server(port=0)  # abre navegador para autorizar
-        else:
-            flow = InstalledAppFlow.from_client_secrets_file(CREDENTIALS_FILE, SCOPES)
-            creds = flow.run_local_server(port=0)  # abre navegador para autorizar
-        ensure_dir_exists(TOKEN_FILE)
-        with open(TOKEN_FILE, "w", encoding="utf-8") as token:
-            token.write(creds.to_json())
-
-    return build("gmail", "v1", credentials=creds)
+    section = cfg["SMTP"]
+    settings = {
+        "host": section.get("host", "").strip(),
+        "port": section.getint("port", fallback=465),
+        "security": section.get("security", "ssl").strip().lower(),
+        "username": section.get("username", "").strip(),
+        "password": os.getenv("RPV_SMTP_PASSWORD", section.get("password", "")).strip(),
+    }
+    missing = [key for key in ("host", "username", "password") if not settings[key]]
+    if missing:
+        raise ValueError(f"Faltan valores SMTP requeridos: {', '.join(missing)}")
+    if settings["security"] not in {"ssl", "starttls"}:
+        raise ValueError("SMTP security debe ser 'ssl' o 'starttls'.")
+    return settings
 
 
-def ensure_alias_exists(service, alias_email: str) -> None:
-    """
-    Valida que el alias exista como 'Send mail as'. Si no existe, lanza error claro.
-    (Requiere scope gmail.settings.basic)
-    """
+def create_smtp_client(settings: dict):
+    context = ssl.create_default_context()
+    if settings["security"] == "ssl":
+        client = smtplib.SMTP_SSL(
+            settings["host"], settings["port"], timeout=30, context=context
+        )
+    else:
+        client = smtplib.SMTP(settings["host"], settings["port"], timeout=30)
+        client.ehlo()
+        client.starttls(context=context)
+        client.ehlo()
+    client.login(settings["username"], settings["password"])
+    return client
+
+
+def close_smtp_client(client) -> None:
+    if client is None:
+        return
     try:
-        result = service.users().settings().sendAs().list(userId="me").execute()
-        aliases = [x.get("sendAsEmail", "").lower() for x in result.get("sendAs", [])]
-        if alias_email.lower() not in aliases:
-            raise RuntimeError(
-                f"El alias '{alias_email}' no aparece en Gmail 'Enviar correo como'. "
-                f"Agrega/verifica el alias en la cuenta y vuelve a ejecutar."
-            )
-    except HttpError as e:
-        # Si fallara por permisos, lo informamos
-        raise RuntimeError(f"No se pudo validar alias vía API (HttpError): {e}")
+        client.quit()
+    except Exception:
+        try:
+            client.close()
+        except Exception:
+            pass
 
 
-def create_mime_message(to_email: str, subject: str, html_body: str, text_body: str, from_email: str = "") -> str:
+def create_mime_message(to_email: str, subject: str, html_body: str, text_body: str, from_email: str) -> EmailMessage:
     msg = EmailMessage()
-
-    # From con alias (si no está configurado en Gmail, se omite y Gmail usa la cuenta autenticada)
-    if from_email:
-        msg["From"] = f"{DISPLAY_NAME} <{from_email}>"
+    msg["From"] = f"{DISPLAY_NAME} <{from_email}>"
     msg["To"] = to_email
     msg["Subject"] = subject
 
     msg.set_content(text_body)
     msg.add_alternative(html_body, subtype="html")
-
-    raw = base64.urlsafe_b64encode(msg.as_bytes()).decode("utf-8")
-    return raw
+    return msg
 
 
-def gmail_send_message(service, raw_message: str) -> dict:
-    return service.users().messages().send(userId="me", body={"raw": raw_message}).execute()
-
-
-def send_with_retry(service, raw_message: str, to_email: str) -> dict:
+def send_with_retry(client, settings: dict, message: EmailMessage, to_email: str):
     last_exc = None
     for attempt in range(1, SEND_MAX_RETRIES + 1):
         try:
-            return gmail_send_message(service, raw_message)
-        except HttpError as e:
+            if client is None:
+                client = create_smtp_client(settings)
+            client.send_message(message, from_addr=EMAIL_FROM, to_addrs=[to_email])
+            return client
+        except smtplib.SMTPResponseException as e:
             last_exc = e
-            status = getattr(e.resp, "status", None)
+            status = e.smtp_code
             wait_s = SEND_RETRY_BASE_WAIT * (2 ** (attempt - 1))
-            if status in RETRY_ON_HTTP_CODES and attempt < SEND_MAX_RETRIES:
-                write_log_line(f"[RETRY] {to_email} intento {attempt}/{SEND_MAX_RETRIES} HttpError {status}: {e}. Esperando {wait_s:.1f}s")
+            if 400 <= status < 500 and attempt < SEND_MAX_RETRIES:
+                write_log_line(f"[RETRY] {to_email} intento {attempt}/{SEND_MAX_RETRIES} SMTP {status}. Esperando {wait_s:.1f}s")
+                close_smtp_client(client)
+                client = None
                 time.sleep(wait_s)
                 continue
             raise
-        except (socket.timeout, OSError) as e:
+        except (smtplib.SMTPServerDisconnected, socket.timeout, OSError) as e:
             last_exc = e
             wait_s = SEND_RETRY_BASE_WAIT * (2 ** (attempt - 1))
             if attempt < SEND_MAX_RETRIES:
                 write_log_line(f"[RETRY] {to_email} intento {attempt}/{SEND_MAX_RETRIES} error: {e}. Esperando {wait_s:.1f}s")
+                close_smtp_client(client)
+                client = None
                 time.sleep(wait_s)
                 continue
             raise
@@ -376,13 +349,12 @@ def main():
     start_ts = start_dt.strftime("%Y-%m-%d %H:%M:%S")
 
     ensure_dir_exists(LOG_FILE)
-    write_log_line("=== LOG DE ENVÍOS MASIVOS (GMAIL API OAuth2) ===")
+    write_log_line("=== LOG DE ENVÍOS MASIVOS (SMTP CPANEL) ===")
     write_log_line(f"Inicio: {start_ts}")
     write_log_line(f"Planilla: {PATH}")
     write_log_line(f"Remitente (alias): {EMAIL_FROM}")
     write_log_line(f"HTML: {MAIL_BODY_FILE}")
-    write_log_line(f"OAuth credentials: {CREDENTIALS_FILE}")
-    write_log_line(f"OAuth token: {TOKEN_FILE}")
+    write_log_line(f"Configuración SMTP: {SMTP_CONFIG_FILE}")
     write_log_line(f"Archivo conteo: {COUNTS_INI}")
     write_log_line(f"Máximo diario: {MAX_PER_DAY}")
     write_log_line(f"Lock: {LOCK_FILE}")
@@ -400,6 +372,7 @@ def main():
     sent_ok = 0
     failed = 0
     out_path = None
+    smtp_client = None
 
     try:
         sent_today = get_sent_today(COUNTS_INI)
@@ -418,18 +391,12 @@ def main():
         df = load_contacts(PATH)
         template = load_html_template()
 
-        # Servicio Gmail API
-        service = gmail_service()
-
-        # Validar alias (si no existe, seguimos con cuenta autenticada para no frenar el envío masivo)
-        use_alias = True
-        try:
-            ensure_alias_exists(service, EMAIL_FROM)
-        except RuntimeError as e:
-            use_alias = False
-            warn = f"[WARN] {e} Se enviará usando la cuenta autenticada."
-            print(warn)
-            write_log_line(warn)
+        smtp_settings = load_smtp_settings()
+        smtp_client = create_smtp_client(smtp_settings)
+        write_log_line(
+            f"[SMTP] Autenticado en {smtp_settings['host']}:{smtp_settings['port']} "
+            f"como {smtp_settings['username']}"
+        )
 
         for idx, row in df.iterrows():
             if sent_ok >= remaining:
@@ -452,14 +419,16 @@ def main():
             text_body = build_text_fallback(nombre)
 
             try:
-                raw = create_mime_message(
+                message = create_mime_message(
                     to_email,
                     subject,
                     html_body,
                     text_body,
-                    EMAIL_FROM if use_alias else ""
+                    EMAIL_FROM
                 )
-                send_with_retry(service, raw, to_email)
+                smtp_client = send_with_retry(
+                    smtp_client, smtp_settings, message, to_email
+                )
 
                 df.at[idx, "Estado"] = "ENVIADO"
                 sent_ok += 1
@@ -481,6 +450,7 @@ def main():
         df.to_excel(out_path, index=False)
 
     finally:
+        close_smtp_client(smtp_client)
         release_lock(LOCK_FILE)
 
     end_ts = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
