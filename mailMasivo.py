@@ -33,7 +33,7 @@ DELAY = 2  # segundos por envío
 SMTP_CONFIG_FILE = os.path.join(BASE_DIR, "config", "smtp.ini")
 
 # HTML externo del cuerpo del correo
-MAIL_BODY_FILE = os.path.join(BASE_DIR, "mailBody_calderas_092026.html")
+MAIL_BODY_FILE = os.path.join(BASE_DIR, "mailBody.html")
 
 # INI conteos diarios
 CONFIG_DIR = os.path.join(BASE_DIR, "config")

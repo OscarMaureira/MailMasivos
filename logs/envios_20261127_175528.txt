@@ -1,0 +1,28 @@
+=== LOG DE ENVÍOS MASIVOS (SMTP CPANEL) ===
+Inicio: 2026-11-27 17:55:28
+Planilla: c:\Proyectos\RPV\MailMasivos\BDMails.xlsx
+Remitente (alias): contacto@rpvconstrucciones.com
+HTML: c:\Proyectos\RPV\MailMasivos\mailBody_calderas_092026.html
+Configuración SMTP: c:\Proyectos\RPV\MailMasivos\config\smtp.ini
+Archivo conteo: c:\Proyectos\RPV\MailMasivos\config\countsMails.ini
+Máximo diario: 1000
+Lock: c:\Proyectos\RPV\MailMasivos\mailer.lock
+------------------------------------------------------------
+Nombre Cliente | Correo | Estado | FechaHoraEnvio
+------------------------------------------------------------
+[LOCK] Lock adquirido: c:\Proyectos\RPV\MailMasivos\mailer.lock
+[INFO] Enviados hoy: 2/1000. Restantes disponibles: 998.
+[SMTP] Autenticado en mail.rpvconstrucciones.com:465 como contacto@rpvconstrucciones.com
+RPV | oscar.maureira.galvez@gmail.com | ENVIADO | 2026-11-27 17:55:30
+RPV | rpinochetv@rpvconstrucciones.com | ENVIADO | 2026-11-27 17:55:33
+[LOCK] Lock liberado: c:\Proyectos\RPV\MailMasivos\mailer.lock
+------------------------------------------------------------
+=== RESUMEN FINAL ===
+Inicio proceso: 2026-11-27 17:55:28
+Fin proceso: 2026-11-27 17:55:36
+Correctos (ENVIADO): 2
+Con error: 0
+Total procesados (OK+ERROR): 2
+Total enviados hoy (INI): 4/1000 (2026-11-27)
+Archivo resultado planilla: c:\Proyectos\RPV\MailMasivos\BDMails_resultado.xlsx
+=== FIN ===

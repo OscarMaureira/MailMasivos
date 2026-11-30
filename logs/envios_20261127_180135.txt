@@ -1,0 +1,247 @@
+=== LOG DE ENVÍOS MASIVOS (SMTP CPANEL) ===
+Inicio: 2026-11-27 18:01:35
+Planilla: c:\Proyectos\RPV\MailMasivos\BDMails.xlsx
+Remitente (alias): contacto@rpvconstrucciones.com
+HTML: c:\Proyectos\RPV\MailMasivos\mailBody.html
+Configuración SMTP: c:\Proyectos\RPV\MailMasivos\config\smtp.ini
+Archivo conteo: c:\Proyectos\RPV\MailMasivos\config\countsMails.ini
+Máximo diario: 1000
+Lock: c:\Proyectos\RPV\MailMasivos\mailer.lock
+------------------------------------------------------------
+Nombre Cliente | Correo | Estado | FechaHoraEnvio
+------------------------------------------------------------
+[LOCK] Lock adquirido: c:\Proyectos\RPV\MailMasivos\mailer.lock
+[INFO] Enviados hoy: 9/1000. Restantes disponibles: 991.
+[SMTP] Autenticado en mail.rpvconstrucciones.com:465 como contacto@rpvconstrucciones.com
+RPV | oscar.maureira.galvez@gmail.com | ENVIADO | 2026-11-27 18:01:36
+RPV | rpinochetv@rpvconstrucciones.com | ENVIADO | 2026-11-27 18:01:39
+RPV | rpinochet14@gmail.com | ENVIADO | 2026-11-27 18:01:41
+MERCED 88 | admin@merced88.cl | ENVIADO | 2026-11-27 18:01:44
+DACIN II | administracion@dacin.cl | ENVIADO | 2026-11-27 18:01:47
+Hotel Boston | administracion@hotelboston.cl | ENVIADO | 2026-11-27 18:01:50
+MATIC APARTMENTS | 123ingeco@123.cl | ENVIADO | 2026-11-27 18:01:53
+HOTEL 21 DE MAYO | 21demayo@ctcinternet.cl | ENVIADO | 2026-11-27 18:01:56
+25 NUDOS | 25nudoslodge@gmail.com | ENVIADO | 2026-11-27 18:01:58
+Cabañas Matavai | 3matavai@gmail.com | ENVIADO | 2026-11-27 18:02:01
+CABAÑAS SILVIA | 57silviagonzalez@gmail.com | ENVIADO | 2026-11-27 18:02:04
+620 Hospedaje | 620hospedaje@gmail.com | ENVIADO | 2026-11-27 18:02:06
+Cabañas Costanera | a.aliciam13@gmail.com | ENVIADO | 2026-11-27 18:02:09
+HOTEL LOS TRONCOS | a.almarza@lostroncoshotel.cl | ENVIADO | 2026-11-27 18:02:12
+ÑAMKU LODGE | a.bottinelli@gmail.com | ENVIADO | 2026-11-27 18:02:15
+Cabañas Casa Blanca | a.casablanca.2017@gmail.com | ENVIADO | 2026-11-27 18:02:17
+Cabañas Refugio Huillinco | a.jaimeparra@gmail.com | ENVIADO | 2026-11-27 18:02:20
+HOSPEDAJE LAS CAMELIAS | a.vasquez.otey@gmail.com | ENVIADO | 2026-11-27 18:02:22
+HOTEL AYSEN PATAGONIA | a_gillibrand@hotmail.com | ENVIADO | 2026-11-27 18:02:25
+RESIDENCIAL DEL MAULE | aaasaid@gmail.com | ENVIADO | 2026-11-27 18:02:28
+BLACKCAT HOSTAL | aaballay@blackcathostal.com | ENVIADO | 2026-11-27 18:02:30
+CABAÑAS JANEQUEO | aaessmann@hotmail.com | ENVIADO | 2026-11-27 18:02:33
+Cabañas Peumayen | aampuero@mahuidaltda.cl | ENVIADO | 2026-11-27 18:02:35
+Hotel Copiapo Suites | aba669@hotmail.com | ENVIADO | 2026-11-27 18:02:39
+Cabañas Reimiro | abahotu@gmail.com | ENVIADO | 2026-11-27 18:02:41
+RESIDENCIAL ALAMEDA | abarraza_veliz@hotmail.com | ENVIADO | 2026-11-27 18:02:44
+DEPARTAMENTOS QUILACAN | abdonvelasco1973@gmail.com | ENVIADO | 2026-11-27 18:02:46
+PIRAMIDE HOSTAL | abelgonzalezojeda@gmail.com | ENVIADO | 2026-11-27 18:02:49
+HOTEL ROYAL VICTORIA | abelreyne@gmail.com | ENVIADO | 2026-11-27 18:02:52
+HOTEL ORURO | abelruyh@gmail.com | ENVIADO | 2026-11-27 18:02:54
+HOSPEDAJE TREFF | abelulloasalazar@gmail.com | ENVIADO | 2026-11-27 18:02:57
+Hostal Aires del Sur | abitaosorio@hotmail.com | ENVIADO | 2026-11-27 18:03:00
+Cabañas Aquila D´Arroscia | aborgerf@yahoo.com | ENVIADO | 2026-11-27 18:03:02
+La Villa Sueca | abugueno@tricam.cl | ENVIADO | 2026-11-27 18:03:05
+Camping Baumbach | abwer2008@hotmail.com | ENVIADO | 2026-11-27 18:03:08
+RESIDENCIAL LA CABAÑA | acabreramata@gmail.com | ENVIADO | 2026-11-27 18:03:10
+Camping El Campeón | acamtika@gmail.com | ENVIADO | 2026-11-27 18:03:13
+HOSTAL VELOZ | acatalinamorales@hotmail.com | ENVIADO | 2026-11-27 18:03:15
+ACHIBUENO CAMPING | achibuenolodge@gmail.com | ENVIADO | 2026-11-27 18:03:18
+Hotel La Magia Del Sur | acidlopez862@gmail.com | ENVIADO | 2026-11-27 18:03:21
+[RETRY] aconcagua@hotelpunakora.cl intento 1/3 error: {'aconcagua@hotelpunakora.cl': (451, b'Temporary local problem - please try later')}. Esperando 3.0s
+[RETRY] aconcagua@hotelpunakora.cl intento 2/3 error: {'aconcagua@hotelpunakora.cl': (451, b'Temporary local problem - please try later')}. Esperando 6.0s
+HOTEL PUNAKORA ACONCAGUA | aconcagua@hotelpunakora.cl | ERROR: {'aconcagua@hotelpunakora.cl': (451, b'Temporary local problem - please try later')} | 2026-11-27 18:03:24
+[RETRY] acunaydonosoac@gmail.com intento 1/3 error: please run connect() first. Esperando 3.0s
+Acuña & Donoso Apartamentos Centro | acunaydonosoac@gmail.com | ENVIADO | 2026-11-27 18:04:08
+CAFE & HOSTAL ACURRUKA | acurruka.cafeteria@gmail.com | ENVIADO | 2026-11-27 18:04:14
+HOSTERIA PLAZA | ada.andradeperez@hotmail.com | ENVIADO | 2026-11-27 18:04:19
+RESIDENCIAL COMO EN CASA | adamontecinoc@hotmail.com | ENVIADO | 2026-11-27 18:04:21
+[RETRY] adebia@administradorapacifico.cl intento 1/3 error: {'adebia@administradorapacifico.cl': (550, b'The mail server could not deliver mail to adebia@administradorapacifico.cl.\nThe account or domain may not exist, they may be blacklisted, or missing\nthe proper dns entries.')}. Esperando 3.0s
+[RETRY] adebia@administradorapacifico.cl intento 2/3 error: {'adebia@administradorapacifico.cl': (550, b'The mail server could not deliver mail to adebia@administradorapacifico.cl.\nThe account or domain may not exist, they may be blacklisted, or missing\nthe proper dns entries.')}. Esperando 6.0s
+ADMINISTRADORA PACIFICO | adebia@administradorapacifico.cl | ERROR: {'adebia@administradorapacifico.cl': (550, b'The mail server could not deliver mail to adebia@administradorapacifico.cl.\nThe account or domain may not exist, they may be blacklisted, or missing\nthe proper dns entries.')} | 2026-11-27 18:04:24
+[RETRY] adelitahernandez@hotmail.es intento 1/3 error: please run connect() first. Esperando 3.0s
+Cabañas Leylita | adelitahernandez@hotmail.es | ENVIADO | 2026-11-27 18:04:38
+AD LEWFU (VISTA AL LAGO) | adlewfu@lagobudi.cl | ENVIADO | 2026-11-27 18:04:44
+CASA DE RETIRO CASTRO CHILOE | adm.obispado.ancud@gmail.com | ENVIADO | 2026-11-27 18:04:47
+Refugio Coyoacan | adm.refugiocoyoacan@gmail.com | ENVIADO | 2026-11-27 18:04:51
+RESIDENCIAL TORRE 10 | adm.restaurantetorre10@gmail.com | ENVIADO | 2026-11-27 18:04:54
+[RETRY] adm.santiago@thehostelchile.com intento 1/3 error: {'adm.santiago@thehostelchile.com': (550, b'The mail server could not deliver mail to adm.santiago@thehostelchile.com.\nThe account or domain may not exist, they may be blacklisted, or missing\nthe proper dns entries.')}. Esperando 3.0s
+[RETRY] adm.santiago@thehostelchile.com intento 2/3 error: {'adm.santiago@thehostelchile.com': (550, b'The mail server could not deliver mail to adm.santiago@thehostelchile.com.\nThe account or domain may not exist, they may be blacklisted, or missing\nthe proper dns entries.')}. Esperando 6.0s
+The Hostel | adm.santiago@thehostelchile.com | ERROR: {'adm.santiago@thehostelchile.com': (550, b'The mail server could not deliver mail to adm.santiago@thehostelchile.com.\nThe account or domain may not exist, they may be blacklisted, or missing\nthe proper dns entries.')} | 2026-11-27 18:04:56
+[RETRY] adm.vallenar@solaris.cl intento 1/3 error: please run connect() first. Esperando 3.0s
+Hotel Solaris Vallenar | adm.vallenar@solaris.cl | ENVIADO | 2026-11-27 18:05:10
+HOTEL PARADOR COLBUN | adm@emca.cl | ENVIADO | 2026-11-27 18:05:17
+HOTEL ALBERTO DE AGOSTINI | admdagostini@gmail.com | ENVIADO | 2026-11-27 18:05:20
+BUENAVISTA PUCON | admin@buenavistapucon.cl | ENVIADO | 2026-11-27 18:05:23
+DAS DORF HOTEL | admin@dasdorf.cl | ENVIADO | 2026-11-27 18:05:26
+Del Mar | admin@delmarpichilemu.com | ENVIADO | 2026-11-27 18:05:29
+Hostal Providencia | admin@hostalprovidencia.com | ENVIADO | 2026-11-27 18:05:31
+MILODGE LAS TRANCAS | admin@milodge.com | ENVIADO | 2026-11-27 18:05:34
+Hotel Vai moana | admin@vaimoana.cl | ENVIADO | 2026-11-27 18:05:37
+HOTEL BARLOVENTO | admin2018@gmail.com | ENVIADO | 2026-11-27 18:05:40
+Parador Loberias del Sur Puerto Bertrand | adminbertrand@loberiasdelsur.cl | ENVIADO | 2026-11-27 18:05:43
+202 HOTEL BOUTIQUE | administracion@202hotel.cl | ENVIADO | 2026-11-27 18:05:45
+Alternativo Hostales | administracion@alternativohostales.cl | ENVIADO | 2026-11-27 18:05:48
+apart hotel b | administracion@aparthotelb.cl | ENVIADO | 2026-11-27 18:05:51
+DEPARTAMENTOS BACARIS | administracion@bacaris.cl | ENVIADO | 2026-11-27 18:05:54
+CASA CALFU | administracion@casacalfu.cl | ENVIADO | 2026-11-27 18:05:57
+CasaDeTodos B&B boutique | administracion@casadetodos.com | ENVIADO | 2026-11-27 18:06:00
+[RETRY] administracion@donairene.cl intento 1/3 error: {'administracion@donairene.cl': (550, b'The mail server could not deliver mail to administracion@donairene.cl.  The\naccount or domain may not exist, they may be blacklisted, or missing the\nproper dns entries.')}. Esperando 3.0s
+[RETRY] administracion@donairene.cl intento 2/3 error: {'administracion@donairene.cl': (550, b'The mail server could not deliver mail to administracion@donairene.cl.  The\naccount or domain may not exist, they may be blacklisted, or missing the\nproper dns entries.')}. Esperando 6.0s
+Hostal Doña Irene | administracion@donairene.cl | ERROR: {'administracion@donairene.cl': (550, b'The mail server could not deliver mail to administracion@donairene.cl.  The\naccount or domain may not exist, they may be blacklisted, or missing the\nproper dns entries.')} | 2026-11-27 18:06:02
+[RETRY] administracion@elcoolodge.com intento 1/3 error: please run connect() first. Esperando 3.0s
+El Coo Lodge | administracion@elcoolodge.com | ENVIADO | 2026-11-27 18:06:16
+[RETRY] administracion@hostalhudson.cl intento 1/3 error: {'administracion@hostalhudson.cl': (550, b'The mail server could not deliver mail to administracion@hostalhudson.cl.\nThe account or domain may not exist, they may be blacklisted, or missing\nthe proper dns entries.')}. Esperando 3.0s
+[RETRY] administracion@hostalhudson.cl intento 2/3 error: {'administracion@hostalhudson.cl': (550, b'The mail server could not deliver mail to administracion@hostalhudson.cl.\nThe account or domain may not exist, they may be blacklisted, or missing\nthe proper dns entries.')}. Esperando 6.0s
+Hostal Hudson | administracion@hostalhudson.cl | ERROR: {'administracion@hostalhudson.cl': (550, b'The mail server could not deliver mail to administracion@hostalhudson.cl.\nThe account or domain may not exist, they may be blacklisted, or missing\nthe proper dns entries.')} | 2026-11-27 18:06:23
+[RETRY] administracion@hostallitoral.cl intento 1/3 error: please run connect() first. Esperando 3.0s
+Hostal Litoral | administracion@hostallitoral.cl | ENVIADO | 2026-11-27 18:06:37
+Hotel Boutique Acontraluz | administracion@hotelacontraluz.cl | ENVIADO | 2026-11-27 18:06:43
+Hotel Alcala del Rio | administracion@hotelalcala.cl | ENVIADO | 2026-11-27 18:06:46
+Hotel Capelli Talca | administracion@hotelcapellitalca.cl | ENVIADO | 2026-11-27 18:06:50
+HOTEL CASONA DE LOS RIOS | administracion@hotelcasonadelosrios.cl | ENVIADO | 2026-11-27 18:06:53
+Hotel Boutique Casona Oriente | administracion@hotelcasonaoriente.cl | ENVIADO | 2026-11-27 18:06:56
+HOTEL DE CASTRO | administracion@hoteldecastro.cl | ENVIADO | 2026-11-27 18:06:59
+HOTEL DEL RIO | administracion@hoteldelrio.cl | ENVIADO | 2026-11-27 18:07:02
+Hotel Elun | administracion@hotelelun.cl | ENVIADO | 2026-11-27 18:07:05
+Hotel H9 | administracion@hotelh9.com | ENVIADO | 2026-11-27 18:07:08
+HOTEL LIMARI | administracion@hotellimari.cl | ENVIADO | 2026-11-27 18:07:11
+Guest House Mery - Hotel Mery | administracion@hotelmery.cl | ENVIADO | 2026-11-27 18:07:14
+HOTEL MOSUL | administracion@hotelmosul.cl | ENVIADO | 2026-11-27 18:07:17
+Hotel Manso de Velasco | administracion@hotelmv.cl | ENVIADO | 2026-11-27 18:07:19
+HOTEL PATAGONIA INSULAR | administracion@hotelpatagoniainsular.cl | ENVIADO | 2026-11-27 18:07:22
+HOTEL ULTRAMAR | administracion@hotelultramar.com | ENVIADO | 2026-11-27 18:07:25
+LODGE DESEADO | administracion@lodgedeseado.com | ENVIADO | 2026-11-27 18:07:28
+CABAÑAS LOMITA QUEBRADA | administracion@lomitaquebrada.cl | ENVIADO | 2026-11-27 18:07:30
+Hostal Micalvi | administracion@micalvihouse.com | ENVIADO | 2026-11-27 18:07:33
+HOTEL PUKU VAI | administracion@pukuvaihotel.com | ENVIADO | 2026-11-27 18:07:36
+HOTEL SERENA DREAM | administracion@serenadreamhotel.cl | ENVIADO | 2026-11-27 18:07:40
+The Patagonian Lodge | administracion@thepatagonianlodge.cl | ENVIADO | 2026-11-27 18:07:44
+HOSTAL BALMACEDA | administracion@zmc.cl | ENVIADO | 2026-11-27 18:07:46
+HOTEL HR | administrador@hoteldelrey.cl | ENVIADO | 2026-11-27 18:07:49
+NEVADOS DE CHILLAN -VALLE HERMOSO | administrativovh@nevadosdechillan.com | ENVIADO | 2026-11-27 18:07:52
+CABAÑAS RILAMAR | admirilamar@gmail.com | ENVIADO | 2026-11-27 18:07:55
+APART HOTEL VALLE EXPLORADORES | admn.exploradores@gmail.com | ENVIADO | 2026-11-27 18:07:57
+ANGELMONTT | admtrespuertos@gmail.com | ENVIADO | 2026-11-27 18:08:00
+B&B Patio Ferreiro | adolfoaranda@gmail.com | ENVIADO | 2026-11-27 18:08:03
+RESIDENCIAL BACIAN - MAMIÑA | adrian_14729@hotmail.com | ENVIADO | 2026-11-27 18:08:06
+CABAÑAS LAS ROCAS | adrianamoragadiaz@gmail.com | ENVIADO | 2026-11-27 18:08:09
+CABAÑAS PULIWEN | aecarrenog@hotmail.com | ENVIADO | 2026-11-27 18:08:12
+HOSTAL ALEMANA | aflackk@gmail.com | ENVIADO | 2026-11-27 18:08:14
+DOMO RAYEN | aflorescaceres@gmail.com | ENVIADO | 2026-11-27 18:08:17
+AGROCAMPING OLMUE NATIVO | ag.marianaosorio@hotmail.com | ENVIADO | 2026-11-27 18:08:19
+SMALL HOTEL GOBLIN´S HOUSE | agecomltda@gmail.com | ENVIADO | 2026-11-27 18:08:22
+Chiloe travel | agencia@chiloetravel.cl | ENVIADO | 2026-11-27 18:08:24
+CABAÑAS VAI HA´ARI | agenciacarlosramirezpate@hotmail.com | ENVIADO | 2026-11-27 18:08:27
+Hotel Casa Madero Boutique | agipspa.1@gmail.com | ENVIADO | 2026-11-27 18:08:30
+Hostal Curitambo | agomez923@gmail.com | ENVIADO | 2026-11-27 18:08:32
+LA QUINTA BY WYNDHAM | agonzalez@wyndhamsantiagoaeropuerto.com | ENVIADO | 2026-11-27 18:08:35
+Agrocamping Don Antonio | agrocampingdonantonio@gmail.com | ENVIADO | 2026-11-27 18:08:38
+CABAÑAS MELITA | agrocampingmelita@gmail.com | ENVIADO | 2026-11-27 18:08:40
+CABAÑAS AGROJARDIN DEL LAGO | agrojardin98@gmail.com | ENVIADO | 2026-11-27 18:08:43
+KILA LEUFU, HOSTAL | agrokilaleufu@gmail.com | ENVIADO | 2026-11-27 18:08:45
+Agroturismo Dos Hermanas | agroturismodoshermanas@hotmail.com | ENVIADO | 2026-11-27 18:08:48
+AGROCAMPING EL VIEJO ROBLE | agroturismoelviejoroble@gmail.com | ENVIADO | 2026-11-27 18:08:51
+Estancia Kaitien | agroturismokaitien@gmail.com | ENVIADO | 2026-11-27 18:08:54
+AGROTURISMO  LOS ULMOS | agroturismolosulmos@gmail.com | ENVIADO | 2026-11-27 18:08:56
+COMPLEJO TURISTICO PAMPA VERDE | agroturismopampaverde@gmail.com | ENVIADO | 2026-11-27 18:08:59
+AGROTURISMO SAN ANTONIO | agroturismosanantonio@gmail.com | ENVIADO | 2026-11-27 18:09:02
+Agua Buena B&B y Granja Biodinámica | aguabuenachile@gmail.com | ENVIADO | 2026-11-27 18:09:04
+Camping y Cabañas  Agua de la Piedra | aguadelapiedra12@gmail.com | ENVIADO | 2026-11-27 18:09:07
+VICMAR | aguamar57@hotmail.com | ENVIADO | 2026-11-27 18:09:12
+CABAÑAS AGUA MARINA | aguamarina2500@gmail.com | ENVIADO | 2026-11-27 18:09:14
+CABAÑAS AGUANIEVE | aguanieve2@live.cl | ENVIADO | 2026-11-27 18:09:17
+CABAÑAS AGUAS CLARAS | aguasclaraspinto@gmail.com | ENVIADO | 2026-11-27 18:09:20
+Centro de Eventos y Cabañas Aguasmarinas | aguasmarinas@serbima.cl | ENVIADO | 2026-11-27 18:09:22
+HOTEL AGUAS VERDES | aguasverdes.lv@gmail.com | ENVIADO | 2026-11-27 18:09:25
+Cabañas San José | aguilcpa@yahoo.es | ENVIADO | 2026-11-27 18:09:28
+Cabañas el ermitaño | aguirrevergara.ae@gmail.com | ENVIADO | 2026-11-27 18:09:30
+HOSTAL DONDE LUPE | agustin.hector45@gmail.com | ENVIADO | 2026-11-27 18:09:33
+Apart Hotel Endurance | ahendurance@gmail.com | ENVIADO | 2026-11-27 18:09:35
+AHINCO SUITES | ahincosuites@gmail.com | ENVIADO | 2026-11-27 18:09:38
+A HOTEL BOUTIQUE PELLUHUE | ahotelbp@gmail.com | ENVIADO | 2026-11-27 18:09:40
+Ni-Newen Hotel & Lodge | ahuberman@gmail.com | ENVIADO | 2026-11-27 18:09:43
+Hotel Kennedy | ahughes@hotelkennedy.cl | ENVIADO | 2026-11-27 18:09:46
+HOSTAL MIRAMAR | aibanjou@hotmail.com | ENVIADO | 2026-11-27 18:09:49
+Cabañas Alen Mapu | aicecabezas@hotmail.com | ENVIADO | 2026-11-27 18:09:51
+RESIDENCIAL  ANAIS | aiditacuevaschiguay@gmail.com | ENVIADO | 2026-11-27 18:09:54
+CABAÑAS EL RALE | aiglesis@gmail.com | ENVIADO | 2026-11-27 18:09:57
+aiken ayun departamentos | aikenayun@gmail.com | ENVIADO | 2026-11-27 18:09:59
+hospedaje werner | aines52@hotmail.com | ENVIADO | 2026-11-27 18:10:02
+TERRAL HOTEL & SPA | ainostroza@terralhotel.cl | ENVIADO | 2026-11-27 18:10:05
+ALBERGO PUNTA DE CHOROS | ainserrato@gmail.com | ENVIADO | 2026-11-27 18:10:08
+HOSPEDAJE AIRE PATAGON | aire.patagon@gmail.com | ENVIADO | 2026-11-27 18:10:11
+Aire de Los Molles | airedelosmolles@gmail.com | ENVIADO | 2026-11-27 18:10:14
+CABAÑAS AIRES PATAGONICOS | airespatagonicos.cl@gmail.com | ENVIADO | 2026-11-27 18:10:16
+CABAÑAS AITUE | aituefutaleufu@gmail.com | ENVIADO | 2026-11-27 18:10:19
+AKAPACHA ALPINAS - CUISAMA | akapachalpinas@gmail.com | ENVIADO | 2026-11-27 18:10:21
+Centro turístico paraíso Campestral | akelyherrera@gmail.com | ENVIADO | 2026-11-27 18:10:24
+AKITESPERO (GUANAQUEROS) | akitespero2435@gmail.com | ENVIADO | 2026-11-27 18:10:27
+Cabañas Akui | akui.island@gmail.com | ENVIADO | 2026-11-27 18:10:29
+ALABAMA MONROE GUEST HOUSE | alabamamonroeguesthouse@gmail.com | ENVIADO | 2026-11-27 18:10:32
+HOSTAL ALAMEDA | alameda734@hotmail.com | ENVIADO | 2026-11-27 18:10:34
+CABAÑAS PAILLAHUE | alamiroandrade@gmail.com | ENVIADO | 2026-11-27 18:10:37
+CABAÑAS EL ALAMO | alamo_valdivia@hotmail.com | ENVIADO | 2026-11-27 18:10:39
+Departamento Indigo Puerto Varas | alanrodrigo8@gmail.com | ENVIADO | 2026-11-27 18:10:42
+CABAÑAS VILLA ALEGRE | alarcon2612@hotmail.cl | ENVIADO | 2026-11-27 18:10:45
+HOTEL VICTORIA SAID | alarconh@outlook.com | ENVIADO | 2026-11-27 18:10:47
+COMPLEJO TURISTICO EL UNIVERSO | alarpatricia@gmail.com | ENVIADO | 2026-11-27 18:10:50
+RESIDENCIAL A LA SUERTE DE LA OLLA | alasuertedelaolla348@gmail.com | ENVIADO | 2026-11-27 18:10:52
+Hospedaje Puerto Williams | albalemustapia@gmail.com | ENVIADO | 2026-11-27 18:10:55
+Camping Onde Paulino | albasegovia57@gmail.com | ENVIADO | 2026-11-27 18:10:58
+Camping Chabela | albertinahueitra@gmail.com | ENVIADO | 2026-11-27 18:11:00
+CABAÑAS SANTA CAROLINA | alberto.vidal.farias@gmail.com | ENVIADO | 2026-11-27 18:11:03
+The Hip | alberto_agostini@ghutca.com | ENVIADO | 2026-11-27 18:11:06
+SOCIEDAD LODGE LOS COIHUES LTDA | alcganiffo@gmail.com | ENVIADO | 2026-11-27 18:11:09
+Cabañas El Avellano | aldalidiaespinozagallardo@gmail.com | ENVIADO | 2026-11-27 18:11:11
+Aldea Experience | aldea.colch.exp@gmail.com | ENVIADO | 2026-11-27 18:11:14
+CABAÑAS PLAYA LECHAGUA | aldomar.urrutia@gmail.com | ENVIADO | 2026-11-27 18:11:16
+HOSTERIA PUERTO BERTRAND | alegriaosses@hotmail.com | ENVIADO | 2026-11-27 18:11:19
+Cabañas Torupoki | alejandra.valdes@conaf.cl | ENVIADO | 2026-11-27 18:11:22
+[RETRY] alejandra@finisterrahotel.com intento 1/3 error: {'alejandra@finisterrahotel.com': (451, b'Temporary local problem - please try later')}. Esperando 3.0s
+[RETRY] alejandra@finisterrahotel.com intento 2/3 error: {'alejandra@finisterrahotel.com': (451, b'Temporary local problem - please try later')}. Esperando 6.0s
+Departamentos turísticos FINISTERRA | alejandra@finisterrahotel.com | ERROR: {'alejandra@finisterrahotel.com': (451, b'Temporary local problem - please try later')} | 2026-11-27 18:11:24
+[RETRY] alejandraoviedosarmiento@gmail.com intento 1/3 error: please run connect() first. Esperando 3.0s
+Verde Madera | alejandraoviedosarmiento@gmail.com | ENVIADO | 2026-11-27 18:12:14
+CABAÑAS EL ESPIGON | alejara0503@gmail.com | ENVIADO | 2026-11-27 18:12:21
+CABAÑAS ANAKENA | alejo.rapu@gmx.de | ENVIADO | 2026-11-27 18:12:23
+El Alemán de Farellones | alemandefarellones@gmail.com | ENVIADO | 2026-11-27 18:12:26
+HOTEL CARIBE | alexandra911@msn.com | ENVIADO | 2026-11-27 18:12:29
+HOSPEDAJE BILBAO | alexschrammsolari@hotmail.com | ENVIADO | 2026-11-27 18:12:31
+Hospedaje Ayelen | alfa_271@hotmail.com | ENVIADO | 2026-11-27 18:12:34
+Los Abedules | alfoinsa@gmail.com | ENVIADO | 2026-11-27 18:12:36
+Cabañas Rancho Mujica | alfonso.mujica.scheel@gmail.com | ENVIADO | 2026-11-27 18:12:39
+Cabañas Pucon Oriente | alfredo.goldammer@gmail.com | ENVIADO | 2026-11-27 18:12:42
+CABAÑAS LOS REFUGIOS | alfredosalasr42@gmail.com | ENVIADO | 2026-11-27 18:12:44
+Apart-Hotal Lipangue | algarrobolipangue@gmail.com | ENVIADO | 2026-11-27 18:12:47
+Sea Lodge | algarrobosealodge@gmail.com | ENVIADO | 2026-11-27 18:12:50
+HOSTAL  EL GAUCHO | ali_labbe@hotmail.es | ENVIADO | 2026-11-27 18:12:52
+Cabañas Rústica | alibhm@hotmail.com | ENVIADO | 2026-11-27 18:12:55
+Camping Doña Martina | alicandra@gmail.com | ENVIADO | 2026-11-27 18:12:57
+EL SALMON | alicia.cardenasf@hotmail.com | ENVIADO | 2026-11-27 18:13:00
+Cabañas Makohe | alicia@rapamusic.com | ENVIADO | 2026-11-27 18:13:03
+Hacienda 3R | alicia@sierra-baguales.com | ENVIADO | 2026-11-27 18:13:06
+CABAÑAS ORILLA DEL LAGO | aliciaaramo@gmail.com | ENVIADO | 2026-11-27 18:13:09
+hospedaje el cruce | aliciajaramillosaid@hotmail.com | ENVIADO | 2026-11-27 18:13:11
+CAMPING EL ARROYO | aliciameragarcia@gmail.com | ENVIADO | 2026-11-27 18:13:14
+ALIMAR APART HOTEL | alimaraparthotel@gmail.com | ENVIADO | 2026-11-27 18:13:17
+CABAÑAS ALIN PATAGONIA | alin.patagonia@gmail.com | ENVIADO | 2026-11-27 18:13:19
+Hostal Inalcar | alisbuschklein@gmail.com | ENVIADO | 2026-11-27 18:13:22
+Alojamiento Alma | alma.fernandez.2011@gmail.com | ENVIADO | 2026-11-27 18:13:24
+HOSPEDAJE RURAL  ALMA GAUCHA | almagauchaturismo@gmail.com | ENVIADO | 2026-11-27 18:13:27
+[LOCK] Lock liberado: c:\Proyectos\RPV\MailMasivos\mailer.lock
+------------------------------------------------------------
+=== RESUMEN FINAL ===
+Inicio proceso: 2026-11-27 18:01:35
+Fin proceso: 2026-11-27 18:13:30
+Correctos (ENVIADO): 197
+Con error: 6
+Total procesados (OK+ERROR): 203
+Total enviados hoy (INI): 206/1000 (2026-11-27)
+Archivo resultado planilla: c:\Proyectos\RPV\MailMasivos\BDMails_resultado.xlsx
+=== FIN ===
